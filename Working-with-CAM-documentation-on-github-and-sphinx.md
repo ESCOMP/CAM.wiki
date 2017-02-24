@@ -22,7 +22,10 @@ path to the sphinx-build script. On the mac, the default location for this scrip
 > python-packages/bin/sphinx-build
 
   > make html
-  
+ 
+* For Windows (to perform the make):   
+> sphinx-build -b html sourcedir builddir 
+
 * view your changes in a local browser window using::
 
   > open ~/CAM/doc/build/html/index.html
