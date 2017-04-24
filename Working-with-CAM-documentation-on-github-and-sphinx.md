@@ -53,7 +53,9 @@ this resets the generated html to whatever it was on the remote
 * Do the following in rapid succession to avoid conflicts:
 
   > git pull
+
   > make html
+
   > git push
 
 ***
