@@ -12,17 +12,24 @@ Here are the steps for working with the NCAR/CAM documentation:
 
 * make sure sphinx is installed on your local machine. See [Installing sphinx] (http://www.sphinx-doc.org/en/stable/install.html) for details.
 
-**IMPORTANT** - Sphinx is loaded on the CGD Linux machines, but users must "module load lang/python/2.7.11
+* **IMPORTANT** - Sphinx is loaded on the CGD Linux machines, but users must load the updated python for it to work properly: 
+ 
+  > module load lang/python/2.7.11
 
-* clone the gh-pages branch to your local machine
+* clone the gh-pages branch to your local machine.  The following command will create a CAM_docs directory for you.  Note that you only need to do this one time, unless you delete the directory between edit sessions.
 
-  >  git clone -b gh-pages https://github.com/NCAR/CAM.git
+  >  git clone -b gh-pages https://github.com/NCAR/CAM.git CAM_docs
+
+--------------  Start here if you have a previous CAM_docs directory  ------------
+* Make sure your directory is up-to-date
+ 
+  > git pull
 
 * edit the *.rst pages of interest in the ~/CAM/doc/source directory
 
-* generate the html pages using sphinx by running make in the ~/CAM/doc directory
-Note: you may need to update your PATH environment variable to include the 
-path to the sphinx-build script. On the mac, the default location for this script is python-packages/bin/sphinx-build
+* generate the html pages using sphinx by running make in the ~/CAM/doc directory. Do not commit the regenerated html. This will avoid conflicts in the generated html (see below for commit steps).
+
+  Note: you may need to update your PATH environment variable to include the path to the sphinx-build script. On the mac, the default location for this script is python-packages/bin/sphinx-build
 
   > make html
  
@@ -32,7 +39,9 @@ path to the sphinx-build script. On the mac, the default location for this scrip
 
 * view your changes in a local browser window using::
 
-  > open ~/CAM/doc/build/html/index.html
+  > open ~/CAM/doc/build/html/index.html  -OR-
+    firefox ~/CLM_Doc/doc/build/html/index.html 
+    konqueror ~/CLM_Doc/doc/build/html/index.html
 
 * push just changes back to the github gh-pages branch.
 
