@@ -25,7 +25,7 @@ Here are the steps for working with the NCAR/CAM documentation:
  
   > git pull
 
-* edit the *.rst pages of interest in the ~/CAM/doc/source directory
+* edit the *.rst pages of interest in the ~/CAM_docs/doc/source directory
 
 * generate the html pages using sphinx by running make in the ~/CAM/doc directory. Do not commit the regenerated html. This will avoid conflicts in the generated html (see below for commit steps).
 
@@ -39,13 +39,13 @@ Here are the steps for working with the NCAR/CAM documentation:
 
 * view your changes in a local browser window using::
 
-  > open ~/CAM/doc/build/html/index.html  -OR-
+  > open ~/CAM_docs/doc/build/html/index.html  -OR-
 
-  >  firefox ~/CLM_Doc/doc/build/html/index.html -OR-
+  >  firefox ~/CAM_docs/doc/build/html/index.html -OR-
   
-  >  konqueror ~/CLM_Doc/doc/build/html/index.html
+  >  konqueror ~/CAM_docs/doc/build/html/index.html
 
-* When you're finished with your changes, from the top level directory do the following to reset the generated html to whatever it was on the remote:
+* When you're finished with your changes, from directory which contains the Makefile, do the following to reset the generated html to whatever it was on the remote:
 
   > make clean
   
@@ -53,7 +53,7 @@ Here are the steps for working with the NCAR/CAM documentation:
   
   > git checkout -- doc/build
 
-* Make sure that you are still up to date with repo:
+* Make sure that you are still up-to-date with repo:
   > git pull
 
 * Check for the status of your files:
@@ -91,13 +91,18 @@ The URL with the snapshot of html generated pages is:
 * Remove the current modified html
    > make clean
 
-* Do the following in rapid succession to avoid conflicts.  Note that generating the html from scratch takes significantly more time after executing the make clean:
+* Do the following in rapid succession to avoid conflicts.  Note that generating the html from scratch takes significantly more time since you are starting from scratch after the make clean:
 
       git pull
       make html
-      git add ...
+      git add .
       git commit -m "Update html"
       git push
+
+
+The URL with the snapshot of html generated pages is:
+
+[https://ncar.github.io/CAM/doc/build/html/index.html] (https://ncar.github.io/CAM/doc/build/html/index.html)
 
 ***
 
