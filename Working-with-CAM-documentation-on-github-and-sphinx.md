@@ -80,7 +80,9 @@ You have now successfully committed your changes to the documentation.
 
 ## Updating the html and doing so in a way to avoid conflicts
 
-* After you have committed your .rst changes above, you may do the following to commit the html (Making these commits in two separate steps, allows you to clearly see the .rst files which you have directly modified from the massive number of html generated files)
+After you have committed your .rst changes above, you may want to update the html so that the web page reflects your changes.  Otherwise, they will be posted whenever someone updates the html.  
+
+It is suggested that you make the html commits separate from the .rst commits.  This allows you to clearly see the small number of files which you have directly modified (committed above) separate from the massive number of html-generated files (committed below)
 
 * Move to the doc directory
   > cd ~/CAM_docs/doc
@@ -88,7 +90,7 @@ You have now successfully committed your changes to the documentation.
 * Remove the current modified html
    > make clean
 
-* Do the following in rapid succession to avoid conflicts.  Note that generating the html from scratch takes significantly more time since you are starting from scratch after the make clean:
+* Do the following in rapid succession to avoid conflicts.  Note that generating the html at this stage takes significantly more time since you are starting from scratch after the make clean:
 
       git pull
       make html
