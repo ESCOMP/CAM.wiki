@@ -27,7 +27,7 @@ Here are the steps for working with the NCAR/CAM documentation:
 
 * edit the *.rst pages of interest in the ~/CAM_docs/doc/source directory
 
-* generate the html pages using sphinx by running make in the ~/CAM/doc directory. Do not commit the regenerated html. This will avoid conflicts in the generated html (see below for commit steps).
+* generate the html pages using sphinx by running make in the ~/CAM_docs/doc directory. Do not commit the regenerated html. This will avoid conflicts in the generated html (see below for committing the html).
 
   Note: you may need to update your PATH environment variable to include the path to the sphinx-build script. On the mac, the default location for this script is python-packages/bin/sphinx-build
 
@@ -45,7 +45,7 @@ Here are the steps for working with the NCAR/CAM documentation:
   
   >  konqueror ~/CAM_docs/doc/build/html/index.html
 
-* When you're finished with your changes, from directory which contains the Makefile, do the following to reset the generated html to whatever it was on the remote:
+* When you're finished with your changes, from the directory which contains the Makefile, do the following to reset the generated html to whatever it was on the remote:
 
   > make clean
   
