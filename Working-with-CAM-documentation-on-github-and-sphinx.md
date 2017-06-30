@@ -77,8 +77,6 @@ Here are the steps for working with the NCAR/CAM documentation:
 
 You have now successfully committed your changes to the documentation.
 
-The URL with the snapshot of html generated pages is:
-(https://ncar.github.io/CAM/doc/build/html/index.html)
 
 ## Updating the html and doing so in a way to avoid conflicts
 
@@ -100,8 +98,7 @@ The URL with the snapshot of html generated pages is:
 
 
 The URL with the snapshot of html generated pages is:
-
-[https://ncar.github.io/CAM/doc/build/html/index.html] (https://ncar.github.io/CAM/doc/build/html/index.html)
+(https://ncar.github.io/CAM/doc/build/html/index.html)
 
 ***
 
