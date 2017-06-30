@@ -12,6 +12,8 @@ Here are the steps for working with the NCAR/CAM documentation:
 
 * make sure sphinx is installed on your local machine. See [Installing sphinx] (http://www.sphinx-doc.org/en/stable/install.html) for details.
 
+**IMPORTANT** - Sphinx is loaded on the CGD Linux machines, but users must "module load lang/python/2.7.11
+
 * clone the gh-pages branch to your local machine
 
   >  git clone -b gh-pages https://github.com/NCAR/CAM.git
