@@ -12,15 +12,15 @@ Here are the steps for working with the NCAR/CAM documentation:
 
 * make sure sphinx is installed on your local machine. See [Installing sphinx] (http://www.sphinx-doc.org/en/stable/install.html) for details.
 
-* **IMPORTANT** - Sphinx is loaded on the CGD Linux machines, but users must load the updated python for it to work properly: 
- 
-  > module load lang/python/2.7.11
-
 * clone the gh-pages branch to your local machine.  The following command will create a CAM_docs directory for you.  Note that you only need to do this one time, unless you delete the directory between edit sessions.
 
   >  git clone -b gh-pages https://github.com/NCAR/CAM.git CAM_docs
 
 --------------  Start here if you have a previous CAM_docs directory  ------------
+* **IMPORTANT** - Sphinx is loaded on the CGD Linux machines, but users must load the updated python for it to work properly: 
+ 
+  > module load lang/python/2.7.11
+
 * Make sure your directory is up-to-date
  
   > git pull
@@ -40,28 +40,58 @@ Here are the steps for working with the NCAR/CAM documentation:
 * view your changes in a local browser window using::
 
   > open ~/CAM/doc/build/html/index.html  -OR-
-    firefox ~/CLM_Doc/doc/build/html/index.html 
-    konqueror ~/CLM_Doc/doc/build/html/index.html
+
+  >  firefox ~/CLM_Doc/doc/build/html/index.html -OR-
+  
+  >  konqueror ~/CLM_Doc/doc/build/html/index.html
+
+* When you're finished with your changes, from the top level directory do the following to reset the generated html to whatever it was on the remote:
+
+  > make clean
+  
+  > cd .. (to go back to the top level directory assuming you are in the doc subdirectory)
+  
+  > git checkout -- doc/build
+
+* Make sure that you are still up to date with repo:
+  > git pull
+
+* Check for the status of your files:
+
+  > git status
+
+* You will need to stage each of the identified files for your commit (they will be identified as either "Changes not staged for commit" or as "Untracked files" if they are new files) by doing this, e.g.:
+
+  > git add doc/source/users_guide/building-and-running-cam.rst
+
+* Check the status once again for your files to make sure you got all of them
+
+  > git status
+
+* Commit your changes:
+  > git commit -m "I fixed some things"
 
 * push just changes back to the github gh-pages branch.
 
   > git push origin gh-pages
 
-The resulting URL with the html generated pages is:
+You have now successfully committed your changes to the documentation.
+
+The URL with the snapshot of html generated pages is:
 
 [https://ncar.github.io/CAM/doc/build/html/index.html] (https://ncar.github.io/CAM/doc/build/html/index.html)
 
-## Avoiding Conflicts
+## Updating the html and doing so in a way to avoid conflicts
 
-* Feel free to generate the html locally as often as you want, but do not commit the regenerated html yet
+* After you have committed your .rst changes above, you may do the following to commit the html (Making these commits in two separate steps, allows you to clearly see the .rst files which you have directly modified from the massive number of html generated files)
 
-* When you're finished with your changes, from the doc subdirectory:
+* Move to the doc directory
+  > cd ~/CAM_docs/doc
 
-      git checkout -- doc/build
+* Remove the current modified html
+   > make clean
 
-this resets the generated html to whatever it was on the remote
-
-* Do the following in rapid succession to avoid conflicts:
+* Do the following in rapid succession to avoid conflicts.  Note that generating the html from scratch takes significantly more time after executing the make clean:
 
       git pull
       make html
