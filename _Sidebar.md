@@ -12,3 +12,4 @@
 
 * [CAM6 development](http://www.cesm.ucar.edu/working_groups/Atmosphere/development/)
 * [CESM2 development simulations](http://www.cesm.ucar.edu/working_groups/Atmosphere/development/cesm1_5/)
+* [CAM7 development simulations](https://github.com/NCAR/CAM/wiki/CAM7-development)
