@@ -3,8 +3,9 @@
 * [Home](https://github.com/NCAR/CAM/wiki)
 
 **CAM Documentation**
-* [CAM6 Documentation Structure](https://github.com/NCAR/CAM/wiki/CAM-documentation-structure)
+
 * [Working with CAM documentation on github and sphinx](https://github.com/NCAR/CAM/wiki/Working-with-CAM-documentation-on-github-and-sphinx)
+* [CAM6 Documentation Structure](https://github.com/NCAR/CAM/wiki/CAM-documentation-structure)
 
 
 **CAM Development**
