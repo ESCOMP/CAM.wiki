@@ -1,10 +1,9 @@
 This is a test of putting together a webpage for development
 
-1> Table
-Can I create a table ?
+1> Table of Simulation
 
 
-| Left-aligned | Center-aligned | Right-aligned |
-| :---         |     :---:      |          ---: |
+| ID           | Case Description | ATM | OCN | ICE | LND | Comments|
+| :---         |    ---:          | :---: |  :---: | :---: |  :---: |      ---:          |   
 | git status   | git status     | git status    |
 | git diff     | git diff       | git diff      |
