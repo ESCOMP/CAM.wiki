@@ -1,5 +1,3 @@
-## Welcome to the CAM wiki!
-
 
 #
 ## CAM documentation
