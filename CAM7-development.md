@@ -9,9 +9,8 @@ This is a test of putting together a webpage for development
 | 01     |  This is the first CAM7 simulation | atm diags|  ocn diags| ice diags | lnd diags| Ready ? Get set. GO !  |  
 
 
-| ID     
-| Case Description 
-| ATM   
+| ID     | 
+Case Description | ATM   
 | OCN    
 | ICE   
 | LND    
