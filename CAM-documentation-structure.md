@@ -1,1 +1,1 @@
-Test 1
+# Proposed CAM6 Documentation Structure
