@@ -1,15 +1,17 @@
 # Proposed CAM6 Documentation Structure
 ## What do we keep?
 * Dynamics (SE and FV)
-* CAM3/4 physics keep in CAM documentation
+* CAM3/4 physics keep in CAM5 documentation
 * Make WACCM and chemistry more visible
-* Simple models
+* Simple models (standalone section)
+* Surface fluxes
 * Slab ocean model (only CAM Scientists care about it)
+* Get rid of sea ice
 
 ## Remove 'chapter' file names
 ### Proposed File Name List (separating out physics schemes and dy-cores into different files)
-introduction.rst \
 acknowledge.rst \
+introduction.rst \
 coupling_p2d.rst \
 dynamics.rst 
 
@@ -21,6 +23,8 @@ physics.rst
 * deep_convection.rst 
 * microphysics.rst
 * radiation.rst 
+* aerosols.rst
+
 
 
 
