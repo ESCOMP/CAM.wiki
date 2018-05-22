@@ -32,7 +32,14 @@ cam_extensions.rst
 * chemistry.rst
 * waccm.rst
 
+simple_models.rst
+* dy_core.rst
+* scam.rst
+* slab_ocean.rst
 
+cam_datasets.rst
+* initial_data.rst
+* boundary_data.rst
 
 
 
