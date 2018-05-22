@@ -6,10 +6,12 @@
 
 * Dynamics (SE and FV)
 * CAM3/4 physics keep in CAM5 documentation
+* SPCAM?
 * Make WACCM and chemistry more visible
 * Simple models (dy-core, SCAM, Slab)
 * Surface fluxes
 * Get rid of sea ice
+
 
 ## Remove 'chapter' file names
 ### Proposed File Name List (separating out physics schemes and dy-cores into different files)
