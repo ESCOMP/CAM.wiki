@@ -2,7 +2,7 @@
 ## What do we keep?
 * Keep separate copy of CAM5 documentation (Mariana did the work)
 * Use smaller files
-* Great to us github issues and wiki \
+* Great to us github issues and wiki . 
 
 * Dynamics (SE and FV)
 * CAM3/4 physics keep in CAM5 documentation
