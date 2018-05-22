@@ -7,9 +7,8 @@
 * Dynamics (SE and FV)
 * CAM3/4 physics keep in CAM5 documentation
 * Make WACCM and chemistry more visible
-* Simple models (standalone section)
+* Simple models (dy-core, SCAM, Slab)
 * Surface fluxes
-* Slab ocean model (only CAM Scientists care about it)
 * Get rid of sea ice
 
 ## Remove 'chapter' file names
@@ -28,6 +27,10 @@ physics.rst
 * microphysics.rst
 * radiation.rst 
 * aerosols.rst
+
+cam_extensions.rst
+* chemistry.rst
+* waccm.rst
 
 
 
