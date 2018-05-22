@@ -8,11 +8,12 @@ dynamics.rst \
 
 * dyn_fv.rst \
 * dyn_se.rst \
+
 physics.rst \
-   moist_turbulence.rst \
-   deep_convection.rst \
-   microphysics.rst
-   radiation.rst \
+* moist_turbulence.rst \
+* deep_convection.rst \
+* microphysics.rst
+* radiation.rst \
 
 
 
