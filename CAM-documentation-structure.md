@@ -6,8 +6,8 @@ acknowledge.rst \
 coupling_p2d.rst \
 dynamics.rst \
 
-   dyn_fv.rst \
-   dyn_se.rst \
+* dyn_fv.rst \
+* dyn_se.rst \
 physics.rst \
    moist_turbulence.rst \
    deep_convection.rst \
