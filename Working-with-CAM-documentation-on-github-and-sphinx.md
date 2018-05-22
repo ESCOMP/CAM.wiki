@@ -29,7 +29,7 @@ Here are the steps for working with the NCAR/CAM documentation:
 
 * generate the html pages using sphinx by running make in the ~/CAM_docs/doc directory. Do not commit the regenerated html. This will avoid conflicts in the generated html (see below for committing the html).
 
-* For the scientific documentation you will need an installation of latex on your machine
+* For the scientific documentation you will need an installation of [latex](https://www.latex-project.org/) on your machine in order to interpret latex embedded equations
 
   Note: you may need to update your PATH environment variable to include the path to the sphinx-build script. On the mac, the default location for this script is python-packages/bin/sphinx-build
 
