@@ -22,17 +22,22 @@ dynamics.rst
 
 * dyn_fv.rst 
 * dyn_se.rst 
+* nudging.rst
 
 physics.rst 
 * moist_turbulence.rst 
 * deep_convection.rst 
-* microphysics.rst
+* cloud_microphysics.rst
 * radiation.rst 
-* aerosols.rst
+* drag.rst
+* upper_atmosphere.rst (elec field)
 
-cam_extensions.rst
+constituents.rst
 * chemistry.rst
-* waccm.rst
+* aerosols.rst 
+* mol_diffusion.rst
+
+other_capabilities.rst
 
 simple_models.rst
 * dy_core.rst
@@ -43,5 +48,6 @@ cam_datasets.rst
 * initial_data.rst
 * boundary_data.rst
 
+waccmx.rst
 
 
