@@ -98,7 +98,7 @@ It is suggested that you make the html commits separate from the .rst commits.  
       make html
       git add .
       git commit -m "Update html"
-      git push
+      git push origin gh-pages
 
 
 The URL with the snapshot of html generated pages is:
