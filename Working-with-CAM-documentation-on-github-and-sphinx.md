@@ -118,7 +118,7 @@ For Mac users with Macports (CGD folks, IS will install it for you if you don't 
 
 ## Editing the CAM6 Science Guide (until it is released to the public)
 
-You will be able to edit the CAM6 Science Guide as before, but to see the html, you will need to edit the file: doc/source/index.rst. 
+You will be able to edit the CAM6 Science Guide and commit your .rst changes as before, but to see the html, you will need to edit the file: doc/source/index.rst. 
 
 Inside this file you'll see a commented out line :
 .. cam6_scientific_guide/index.rst
