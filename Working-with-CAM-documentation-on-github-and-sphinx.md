@@ -115,3 +115,15 @@ Here are some resources for learning markup with reStructuredText and using Sphi
 
 For Mac users with Macports (CGD folks, IS will install it for you if you don't already have it), I recommend:
 > sudo port install py27-sphinx
+
+## Editing the CAM6 Science Guide (until it is released to the public)
+
+You will be able to edit the CAM6 Science Guide as before, but to see the html, you will need to edit the file: doc/source/index.rst. 
+
+Inside this file you'll see a commented out line :
+.. cam6_scientific_guide/index.rst
+
+Remove the .. and when you 'make html' you will end up with a second link to CAM6 Scientific Guide when you view your local html page.
+
+MAKE SURE YOU DON'T COMMIT THE index.rst file with the comment removed as the public will see the Draft CAM6 Scientific Guide if you do so.
+
