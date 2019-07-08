@@ -82,7 +82,7 @@ This page contains the standard workflow for development and/or bug fixes for th
 
 14.  SE will perform code review, and add comments to any changes that are necessary.
 
-15.  Developer makes requested changes to personal fork (via git commit/push on local repo).
+15.  Make requested changes to personal branch (via git commit/push on local repo).
 
 16.  Finally, PR will be merged with upstream branch (e.g. "dev_branch").  Testing will be done, and if all 
      is ok, the changes will be merged into the release branch.
