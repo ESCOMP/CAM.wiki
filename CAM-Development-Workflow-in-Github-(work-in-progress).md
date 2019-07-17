@@ -5,7 +5,7 @@ This page contains the standard workflow for development and/or bug fixes for th
 ## This page is a work in progress, and will likely be edited frequently over the next several weeks/months. 
  Please use any recommendations here with caution until the workflow is finalized and becomes "official".
 
-## Set-up development environment.
+## How to set-up development environment
 
 1.  Set-up personal github account (if one does not already exist):
 
@@ -41,6 +41,8 @@ This page contains the standard workflow for development and/or bug fixes for th
         git pull upstream/dev_branch
         git checkout -b <new_branch_name>
 
+## How to add modifications to CAM fork
+
 8.  Make modifications or changes as you see fit.
 
 9.  Commit new changes to local git clone, e.g.:
@@ -74,6 +76,8 @@ This page contains the standard workflow for development and/or bug fixes for th
         NOTE:  This assumes the cloned remote/forked repo is labeled "origin"
 
         git push --force origin
+
+## How to add modifications to official CAM repo
 
 13. Submit a pull request from your new fork branch to the NCAR/CAM development branch, along with the required ChangeLog form (need to create form).
 
