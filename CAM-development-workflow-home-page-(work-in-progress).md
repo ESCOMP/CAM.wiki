@@ -1,5 +1,3 @@
-# CAM Development Workflow in Github (work in progress)
-
 This page contains links to different sections of the standard workflow for development and/or bug fixes for the NCAR Community Atmosphere Model (CAM) using Github.
 
 ## This page is a work in progress, and will likely be edited frequently over the next several weeks/months.
