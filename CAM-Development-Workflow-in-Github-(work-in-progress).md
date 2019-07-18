@@ -34,7 +34,8 @@ This page contains the standard workflow for development and/or bug fixes for th
 
 7.  Check-out branch of interest, if it exists (likely development branch):
 
-        NOTE:  This assumes there is a main NCAR development branch called "dev_branch".
+        NOTE:  This assumes there is a main NCAR development branch called "dev_branch",
+               and that cloned forked repo remote is labeled "origin".
   
         git checkout --track origin/dev_branch 
 
@@ -73,9 +74,11 @@ This page contains the standard workflow for development and/or bug fixes for th
 
   Otherwise, wait until all other development is done before re-basing.
 
-12. Push changes back to CAM Fork (needs to be "forced" due to the re-base):
+12. Push changes back to CAM Fork:
 
-        NOTE:  This assumes the cloned remote/forked repo is labeled "origin"
+        git push --set-upstream origin <new_branch_name>
+
+    If pushed branch already exists on fork then do:   
 
         git push --force origin
 
