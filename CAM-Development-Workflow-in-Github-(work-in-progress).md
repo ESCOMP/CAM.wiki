@@ -28,7 +28,7 @@ This page contains the standard workflow for development and/or bug fixes for th
 5.  Configure your local git repo to prevent future problems (Copy from CTSM or CIME instructions?  For example:
         [https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup](https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup))
 
-6.  Add up-stream remote to local clone (NOTE:  Does forking doe this automatically?):
+6.  Add up-stream remote to local clone (NOTE:  Does forking do this automatically?):
 
         git remote add -f upstream https://github.com/NCAR/CAM.git
 
@@ -61,7 +61,7 @@ This page contains the standard workflow for development and/or bug fixes for th
 
         NOTE:  Not sure if this step is necessary, or if everything should always be re-based.  Also there are other methods, like "git diff", which might be better than doing a dry-run, which might depend on tagging and other additions to the upstream branch.
 
-    If there are no changes, then skip ahead to step 12.
+   If there are no changes, then skip ahead to step 12.
 
 11. If changes are present, and no other developers are working on your forked branch, then re-base:
 
