@@ -9,3 +9,5 @@ I.  [How to set-up development environment](https://github.com/NCAR/CAM/wiki/CAM
 II.  [How to add modifications to CAM fork](https://github.com/NCAR/CAM/wiki/CAM-Development-Workflow-in-Github-(work-in-progress)#how-to-add-modifications-to-cam-fork)
 
 III.  [How to add modifications to official CAM repo](https://github.com/NCAR/CAM/wiki/CAM-Development-Workflow-in-Github-(work-in-progress)#how-to-add-modifications-to-official-cam-repo)
+
+IV.  [How to remove old or unused branches])https://github.com/NCAR/CAM/wiki/CAM-Development-Workflow-in-Github-(work-in-progress)#how-to-remove-old-or-un-used-branches)
