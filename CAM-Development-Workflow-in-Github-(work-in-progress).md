@@ -28,7 +28,7 @@ This page contains the standard workflow for development and/or bug fixes for th
 5.  Configure your local git repo to prevent future problems (Copy from CTSM or CIME instructions?  For example:
         [https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup](https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup))
 
-6.  Add up-stream remote to local clone:
+6.  Add up-stream remote to local clone (NOTE:  Does forking doe this automatically?):
 
         git remote add -f upstream https://github.com/NCAR/CAM.git
 
