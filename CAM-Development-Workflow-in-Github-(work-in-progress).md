@@ -105,11 +105,11 @@ Once your modifications have been merged into the official CAM repo, you may hav
 
 17.   Remove branch from local repo:
 
-         git branch -d <branch_name>
+          git branch -d <branch_name>
 
 18.   Remove branch from personal fork repo:
 
-         git push --delete origin <branch_name>
+          git push --delete origin <branch_name>
 
       You can also remove the branch via github's [user interface](https://help.github.com/en/articles/creating-and-deleting-branches-within-your-repository#deleting-a-branch). 
 
