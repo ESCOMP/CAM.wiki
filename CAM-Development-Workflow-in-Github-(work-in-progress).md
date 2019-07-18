@@ -99,7 +99,7 @@ This page contains the standard workflow for development and/or bug fixes for th
         NOTE:  I am not sure when things like regression testing should be done in the workflow, or if we 
         should have the developers or SEs (or both) do it, so for now I went ahead and added it as the last step here.
 
-## Removing old branches
+## How to remove old or un-used branches
 
 Once your modifications have been merged into the official CAM repo, you may have no more use for the local fork branch created to develop those modifications.  In that case, you can remove the branch both from your local cloned repo and your github CAM fork:
 
