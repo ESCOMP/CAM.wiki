@@ -32,11 +32,15 @@ This page contains the standard workflow for development and/or bug fixes for th
 
         git remote add -f upstream https://github.com/NCAR/CAM.git
 
-7.  Pull from upstream repo, and then create new local branch to work in:
+7.  Check-out branch of interest, if it exists (likely development branch):
 
         NOTE:  This assumes there is a main NCAR development branch called "dev_branch".
+  
+        git checkout . --track origin/dev_branch 
 
-        git pull upstream/dev_branch
+7.  Pull from upstream repo, and then create new local branch to work in:
+
+        git pull upstream dev_branch
         git checkout -b <new_branch_name>
 
 ## How to add modifications to CAM fork
