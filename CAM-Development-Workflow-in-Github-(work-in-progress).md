@@ -56,7 +56,7 @@ This page contains the standard workflow for development and/or bug fixes for th
 
 10.  Check if upstream branch has changed:
 
-          git fetch --dry-run upstream dev_branch.
+          git fetch --dry-run upstream dev_branch
 
         NOTE:  Not sure if this step is necessary, or if everything should always be re-based.  Also there are other methods, like "git diff", which might be better than doing a dry-run, which might depend on tagging and other additions to the upstream branch.
 
