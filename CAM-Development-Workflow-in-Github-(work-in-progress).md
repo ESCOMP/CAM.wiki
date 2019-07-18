@@ -103,11 +103,15 @@ This page contains the standard workflow for development and/or bug fixes for th
 
 Once your modifications have been merged into the official CAM repo, you may have no more use for the local fork branch created to develop those modifications.  In that case, you can remove the branch both from your local cloned repo and your github CAM fork:
 
-17.   Remove branch from local repo:
+17.   First, make sure your local repo isn't checking out the old branch, by simply checking out a different branch:
+
+          git checkout <some_other_branch> 
+
+17.   Then, remove branch from local repo:
 
           git branch -d <branch_name>
 
-18.   Remove branch from personal fork repo:
+18.   Finally, remove branch from personal fork repo:
 
           git push --delete origin <branch_name>
 
