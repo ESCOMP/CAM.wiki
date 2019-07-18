@@ -44,7 +44,7 @@ This page contains the standard workflow for development and/or bug fixes for th
         git pull upstream dev_branch
         git checkout -b <new_branch_name>
 
-## How to add modifications to CAM fork
+## How to add modifications to personal CAM fork
 
 8.  Make modifications or changes as you see fit.
 
