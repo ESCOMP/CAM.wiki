@@ -74,7 +74,7 @@ This page contains the standard workflow for development and/or bug fixes for th
 
     Otherwise, wait until all other development is done before re-basing.
 
-12. Push changes back to CAM Fork:
+12. Push changes back to personal CAM Fork:
 
         git push --set-upstream origin <new_branch_name>
 
