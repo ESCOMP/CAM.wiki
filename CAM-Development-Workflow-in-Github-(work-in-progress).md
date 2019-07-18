@@ -36,7 +36,7 @@ This page contains the standard workflow for development and/or bug fixes for th
 
         NOTE:  This assumes there is a main NCAR development branch called "dev_branch".
   
-        git checkout . --track origin/dev_branch 
+        git checkout --track origin/dev_branch 
 
 7.  Pull from upstream repo, and then create new local branch to work in:
 
