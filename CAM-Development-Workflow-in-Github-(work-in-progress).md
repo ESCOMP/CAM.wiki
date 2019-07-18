@@ -70,7 +70,7 @@ This page contains the standard workflow for development and/or bug fixes for th
 
     NOTE:  Could also follow the instructions here:
 
-   [https://github.com/ESMCI/cime/wiki/Rebase](https://github.com/ESMCI/cime/wiki/Rebase)
+    [https://github.com/ESMCI/cime/wiki/Rebase](https://github.com/ESMCI/cime/wiki/Rebase)
 
     Otherwise, wait until all other development is done before re-basing.
 
