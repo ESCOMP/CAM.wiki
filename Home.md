@@ -10,7 +10,7 @@
 
 ### CAM code development:
 
-* [How to set-up your development environment](https://github.com/NCAR/CAM/wiki/CAM-Development-Workflow-in-Github-(work-in-progress)#how-to-set-up-development-environment)
-* [How to add modifications to your CAM fork](https://github.com/NCAR/CAM/wiki/CAM-Development-Workflow-in-Github-(work-in-progress)#how-to-add-modifications-to-cam-fork)
-* [How to add modifications to official CAM repo](https://github.com/NCAR/CAM/wiki/CAM-Development-Workflow-in-Github-(work-in-progress)#how-to-add-modifications-to-official-cam-repo)
+* [How to set-up your development environment](https://github.com/NCAR/CAM/wiki/CAM-Development-Workflow-in-Github#how-to-set-up-development-environment)
+* [How to add modifications to your CAM fork](https://github.com/NCAR/CAM/wiki/CAM-Development-Workflow-in-Github#how-to-add-modifications-to-personal-cam-fork)
+* [How to add modifications to official CAM repo](https://github.com/NCAR/CAM/wiki/CAM-Development-Workflow-in-Github#how-to-add-modifications-to-ncar-cam-repo)
 * [How to remove old or unused branches](https://github.com/NCAR/CAM/wiki/CAM-Development-Workflow-in-Github-(work-in-progress)#how-to-remove-old-or-unused-branches)
