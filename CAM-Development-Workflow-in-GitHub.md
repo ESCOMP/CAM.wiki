@@ -47,37 +47,34 @@ Git also offers extensive built-in (i.e., command line) help, although it can be
 
 # How to set-up your git development environment
 
-4.  Set-up personal github account (if one does not already exist):
+1.  Set-up personal github account (if one does not already exist):
 
     [https://github.com/](https://github.com/)
 
-5.  Request access to Private NCAR/cam repository (not sure yet how that should be done).
-
-6.  Create a new personal CAM Fork of the NCAR/CAM repo:
+2.  Create a new personal CAM Fork of the NCAR/CAM repo:
 
       [[workflow_images/fork_button.png]]
 
-    If Fork has already been created/cloned, then skip to step 10.
+    If fork has already been created/cloned, then skip to step 6.
 
-7.  Clone the new Fork to your local development environment or machine of choice:
+3.  Clone the new Fork to your local development environment or machine of choice:
 
        NOTE:  This picture is just a place holder for the CAM-specific example:
 
        ![Github Clone button](https://help.github.com/assets/images/help/repository/remotes-url.png)
-
+```
         git clone <github_fork_url>
+```
+4.  Make sure you have set up your git environment:
+    - [One time git setup on a new machine]()
+    - [git settings for a new clone]()
+    -[https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup](https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup))
 
-8.  Configure your local git repo to prevent future problems (Copy from CTSM or CIME instructions?  For example:
-        [https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup](https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup))
-
-9.  Add up-stream remote to local clone:
-
+5.  Add the NCAR/CAM repo as a remote to local clone (only needed to update your branch from master):
+```
         git remote add -f upstream https://github.com/NCAR/CAM.git
-
-10.  Check-out branch of interest, if it exists (likely development branch).  If checking-out branch for the first time, then use the command:
-
-          NOTE:  This assumes there is a main NCAR development branch called "dev_branch",
-                 and that cloned forked repo remote is labeled "origin".
+```
+6.  Check-out branch of interest, if it exists (e.g., `dev_branch`).  If checking-out branch for the first time, then use the command:
   
           git checkout --track origin/dev_branch 
 
@@ -90,7 +87,7 @@ Git also offers extensive built-in (i.e., command line) help, although it can be
           git pull upstream dev_branch
           git checkout -b <new_branch_name>
 
-## How to add modifications to personal CAM fork
+# How to add modifications to personal CAM fork
 
 12.  Make modifications or changes as you see fit.
 
