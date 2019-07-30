@@ -97,7 +97,7 @@ Git also offers extensive built-in (i.e., command line) help, although it can be
 13.  Commit new changes to local git clone, e.g.:
 
           git add <new_file>
-          git commit -m “new file description”
+          git commit -m "new file description"
 
         NOTE:  Should we set commit message specifications?
 
@@ -134,23 +134,23 @@ Git also offers extensive built-in (i.e., command line) help, although it can be
 
 # How to add modifications to NCAR CAM repo
 
-17. Go to your forked CAM repo’s github page, and select the “Pull requests” tab:
+17. Go to your forked CAM repo’s github page, and select the "Pull requests" tab:
 
     [[workflow_images/CAM_PR_tab_circle.png]]
 
-18. Create a new pull request using the “new pull request” button:
+18. Create a new pull request using the "new pull request" button:
 
     [[workflow_images/new_PR_button.png]]
 
-19. Set the “base repository” to “NCAR/CAM”, and the “base” to your branch of interest (likely “dev_branch”):
+19. Set the "base repository" to "NCAR/CAM", and the "base" to your branch of interest (likely "dev_branch"):
 
     [[workflow_images/PR_option_base_square.png]]
 
-20. Set the “head repository”  your forked CAM repo, and the “compare” to your newly created branch:
+20. Set the "head repository"  your forked CAM repo, and the "compare" to your newly created branch:
 
     [[workflow_images/PR_option_head_square.png]] 
 
-21. If the phrase “Able to merge” is present, then select “create pull request”:
+21. If the phrase "Able to merge" is present, then select "create pull request":
 
     [[workflow_images/create_PR_button.png]]
 
