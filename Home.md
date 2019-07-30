@@ -11,7 +11,7 @@
 ### CAM code development:
 
 * [How to add an issue to the CAM git repo](https://github.com/gold2718/CAM/wiki/CAM-Development-Workflow-in-GitHub#adding-an-issue-to-the-cam-git-repository)
-* [Getting started with git](https://github.com/gold2718/CAM/wiki/CAM-Development-Workflow-in-GitHub#getting-started-sith-git)
+* [Getting started with git](https://github.com/gold2718/CAM/wiki/CAM-Development-Workflow-in-GitHub#getting-started-with-git)
 * [How to set-up your development environment](https://github.com/gold2718/CAM/wiki/CAM-Development-Workflow-in-GitHub#how-to-set-up-development-environment)
 * [How to add modifications to your CAM fork](https://github.com/gold2718/CAM/wiki/CAM-Development-Workflow-in-GitHub#how-to-add-modifications-to-personal-cam-fork)
 * [How to add modifications to NCAR CAM repo](https://github.com/gold2718/CAM/wiki/CAM-Development-Workflow-in-GitHub#how-to-add-modifications-to-ncar-cam-repo)
