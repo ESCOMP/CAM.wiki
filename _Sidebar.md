@@ -14,3 +14,5 @@
 * [CESM2 development simulations](http://www.cesm.ucar.edu/working_groups/Atmosphere/development/cesm1_5/)
 * [CAM7 development simulations](https://github.com/NCAR/CAM/wiki/CAM7-development)
 * [CAM development workflow on GitHub](https://github.com/gold2718/CAM/wiki/CAM-Development-Workflow-in-GitHub)
+* [CAM software engineering](https://github.com/gold2718/CAM/wiki/CAM-SE-Workflows)
+* [git and Github FAQ](https://github.com/gold2718/CAM/wiki/git-and-GitHub-FAQ)
