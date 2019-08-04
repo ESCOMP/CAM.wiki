@@ -16,10 +16,10 @@ This section contains the workflows for anyone who is developing CAM -- that is,
 * [How to remove old or unused branches](https://github.com/gold2718/CAM/wiki/CAM-Development-Workflow-in-GitHub#how-to-remove-old-or-unused-branches)
 
 ## git and GitHub resources
-The links below should help you to learn and use git. If you cannot find an answer to your question here, ask your question by opening a new issue with the 'type:question' label. Be sure to check the [FAQ](https://github.com/gold2718/CAM/wiki/git-and-GitHub#faq) first!
+The links below should help you to learn and use git. If you cannot find an answer to your question here, ask your question by opening a new issue with the 'type:question' label. Be sure to check the [FAQ](https://github.com/gold2718/CAM/wiki/git-and-GitHub-FAQ) first!
 * [Getting started with git](https://github.com/gold2718/CAM/wiki/git-and-GitHub#getting-started-with-git)
 * [How to set-up your development environment](https://github.com/gold2718/CAM/wiki/git-and-GitHub#how-to-set-up-development-environment)
-* [FAQ](https://github.com/gold2718/CAM/wiki/git-and-GitHub#faq)
+* [FAQ](https://github.com/gold2718/CAM/wiki/git-and-GitHub-FAQ)
 
 ## CAM software engineering
 This section contains the workflows used by the CAM software engineers to ensure the quality and consistency of the CAM code base.
