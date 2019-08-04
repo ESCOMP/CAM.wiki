@@ -23,6 +23,8 @@ The links below should help you to learn and use git. If you cannot find an answ
 
 ## CAM software engineering
 This section contains the workflows used by the CAM software engineers to ensure the quality and consistency of the CAM code base.
+* [Run CAM tests](https://github.com/gold2718/CAM/wiki/CAM-SE-Workflows#run-cam-tests)
+* [Make a CAM tag](https://github.com/gold2718/CAM/wiki/CAM-SE-Workflows#make-a-cam-tag)
 * [Handle a pull request to master](https://github.com/gold2718/CAM/wiki/CAM-SE-Workflows#handle-a-pull-request-to-master)
 * [Make a code change in release branch and master](https://github.com/gold2718/CAM/wiki/CAM-SE-Workflows#make-a-code-change-in-release-branch-and-master)
 * [Update development from master](https://github.com/gold2718/CAM/wiki/CAM-SE-Workflows#update-development-from-master)
