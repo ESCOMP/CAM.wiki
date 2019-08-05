@@ -21,7 +21,12 @@ Git also offers extensive built-in (i.e., command line) help, although it can be
   [man giteveryday](https://mirrors.edge.kernel.org/pub/software/scm/git/docs/giteveryday.html)
 
 # How to set-up your git development environment
+There are several stages in setting up your git and GitHub development environment. Below, they are broken into three sections which represent the different stages:
+* [One time GitHub setup](https://github.com/gold2718/CAM/wiki/git-and-GitHub#one-time-github-setup)
+* [Set up git environment on new machine](https://github.com/gold2718/CAM/wiki/git-and-GitHub#set-up-git-environment-on-new-machine)
+* [Working with clones](https://github.com/gold2718/CAM/wiki/git-and-GitHub#working-with-clones)
 
+## One time GitHub setup
 1.  Set-up personal github account (if one does not already exist):
 
     [https://github.com/](https://github.com/)
@@ -30,34 +35,66 @@ Git also offers extensive built-in (i.e., command line) help, although it can be
 
       [[workflow_images/fork_button.png]]
 
-    If fork has already been created/cloned, then skip to step 6.
+3. Set up SSH keys on GitHub (optional):
 
-3.  Clone the new Fork to your local development environment or machine of choice:
+    If you will be pushing changes to GitHub (either to your own fork or to shared forks), or if you will be pulling changes from private repositories on GitHub, then it's worth the time to set up ssh keys for each machine you'll be using. By doing so, you won't have to enter your password when pushing to or pulling from GitHub.
 
-       NOTE:  This picture is just a place holder for the CAM-specific example:
+    See [https://help.github.com/articles/connecting-to-github-with-ssh](https://help.github.com/articles/connecting-to-github-with-ssh/) for instructions. After doing this, you can use the ssh form of GitHub URLs (e.g., `git@github.com:ESCOMP/cam.git`) in place of the `https` form.
 
-       ![Github Clone button](https://help.github.com/assets/images/help/repository/remotes-url.png)
+4. Configure GitHub notifications (optional): It is important to keep track of activity on GitHub but there are ways to manage how you are notified.
+    * **Controlling how you receive notifications**: Click on your profile picture in the upper-right of any GitHub page, then click on "Settings", and then on "Notifications". You will see several options, here are a few recommended settings:
+        * _Automatically watch repositories_: **Yes** (check box)
+        * _Participating_: **Email**
+        * _Watching_: **Web**
+    * **To see and manage Web notifications**: Click on the bell in the upper right of any GitHub page to see Web notifications and to manage which repositories you are watching. There will be a blue dot on the bell if there are new (unread) notifications).
+
+## Set up git environment on new machine
+git has global settings which apply to all repository clones on your machine. These settings reside in a file called `.gitconfig` in your home directory. Below are some required and some optional but recommended global git settings to apply to any new machine where you will do CAM development (e.g., Cheyenne, Izumi, personal laptop). Apply the settings below or simply copy a `.gitconfig` file from a machine that is already configured.
+
+### Required git global configuration settings:
 ```
-        git clone <github_fork_url>
+git config --global user.name "Your Name"
+git config --global user.email <GitHub email address>
 ```
-4.  Make sure you have set up your git environment:
-    - [One time git setup on a new machine]()
-    - [git settings for a new clone]()
-    -[https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup](https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup))
+We recommend that you use your UCAR email address as your GitHub email address but if you use another address, you can add your UCAR email address by clicking on your profile picture in the upper-right of any GitHub page, then clicking on "Settings", and then on "Emails".
 
-5.  Add the NCAR/CAM repo as a remote to local clone (only needed to update your branch from master):
+### Recommended git global configuration settings:
+You can set which editor to use for log messages, etc., with:
 ```
-        git remote add -f upstream https://github.com/NCAR/CAM.git
+    git config --global core.editor <editor of your choice: emacs, vi, vim, etc>
 ```
-6.  Check-out branch of interest, if it exists (e.g., `dev_branch`).  If checking-out branch for the first time, then use the command:
-  
-          git checkout --track origin/dev_branch 
+(See [http://swcarpentry.github.io/git-novice/02-setup](http://swcarpentry.github.io/git-novice/02-setup/) for specific settings to use for many common editor choices.)
 
-      Otherwise, use the command:
+The following setting generates better patches than the default:
+```
+    git config --global diff.algorithm histogram
+```
+The following setting makes it easier to resolve conflicts if you're doing conflict resolution by hand as opposed to with a dedicated conflict resolution tool. Without this setting, you'll just see your version and the version you're merging in delimited by conflict markers. With this setting, you'll also see the common ancestor of the two sides of the merge, which can make it much easier to figure out how to resolve the conflict:
+```
+   git config --global merge.conflictstyle diff3
+```
+Alternatively, look into using a graphical conflict-resolution tool such as kdiff3 or the Emacs built-in `M-x vc-resolve-coflicts`.
 
-          git checkout dev_branch
+### git tools for Bash
+There are two helpful things you can do to streamline your use of git if you use the bash shell. These are completely optional, but improve your git experience. These are documented in the appendix of the excellent [Pro Git](https://git-scm.com/book/en/v2/Appendix-A%3A-Git-in-Other-Environments-Git-in-Bash) book.
 
-11.  Pull from upstream repo, and then create new local branch to work in:
+## Working with clones
+Here are some commands for creating and working with clones:
+### Create a new clone:
+```
+    git clone https://github.com/<GitHub userid>/CAM
+    cd CAM
+```
+or 
+```
+    git clone git@github.com:<GitHub userid>/CAM
+    cd CAM
+```
+where `<GitHub userid> is your GitHub account login ID. Some useful options to the clone command are:
+* `--origin <origin name>`: A clone knows where it came from and by default, calls that location, "origin". You can change that name with the `--origin` option. This can come in handy when dealing with multiple upstream repositories.
+* Change the clone directory name: By default, the clone is created in a directory with the same name as the repository. You can change this by adding a directory name to the clone command. Use the appropriate example below:
+```
+    git clone https://github.com/<GitHub userid>/CAM <clone_dir_name>
 
-          git pull upstream dev_branch
-          git checkout -b <new_branch_name>
+    git clone git@github.com:<GitHub userid>/CAM <clone_dir_name>
+```
