@@ -18,7 +18,7 @@ This section contains the workflows for anyone who is developing CAM -- that is,
 ## git and GitHub resources
 The links below should help you to learn and use git. If you cannot find an answer to your question here, ask your question by opening a new issue with the 'type:question' label. Be sure to check the [FAQ](https://github.com/gold2718/CAM/wiki/git-and-GitHub-FAQ) first!
 * [Getting started with git](https://github.com/gold2718/CAM/wiki/git-and-GitHub#getting-started-with-git)
-* [How to set-up your development environment](https://github.com/gold2718/CAM/wiki/git-and-GitHub#how-to-set-up-development-environment)
+* [How to set-up your development environment](https://github.com/gold2718/CAM/wiki/git-and-GitHub#how-to-set-up-your-git-development-environment)
 * [FAQ](https://github.com/gold2718/CAM/wiki/git-and-GitHub-FAQ)
 
 ## CAM software engineering
