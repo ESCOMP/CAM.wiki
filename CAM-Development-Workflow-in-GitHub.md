@@ -39,13 +39,13 @@ You will work on your fork in a clone. For help setting up a new clone see [Work
     git add <new_file(s)>
     git commit -am "<description of changes>"
 ```
-    where `<description of changes>` should describe all the changes in this commit. To enter a longer commit message, omit the `m` and the `"<description of changes>"` and an editor window should open that allows you to enter a detailed message. Note that the first command is only needed if you added new files to your clone (but always take a moment to think about it as forgotten files are a common source of problems that occur during testing).
+   where `<description of changes>` should describe all the changes in this commit. To enter a longer commit message, omit the `m` and the `"<description of changes>"` and an editor window should open that allows you to enter a detailed message. Note that the first command is only needed if you added new files to your clone (but always take a moment to think about it as forgotten files are a common source of problems that occur during testing).
 
 4. Push changes back to personal CAM Fork:
 ```
     git push <origin> <new_branch_name>
 ```
-    where `<origin>` is the name of the source repository (the default name is 'origin', you might have chosen a different name when you created the clone).
+   where `<origin>` is the name of the source repository (the default name is 'origin', you might have chosen a different name when you created the clone).
 
 # How to add modifications to NCAR CAM repo
 
@@ -98,4 +98,4 @@ Once your modifications have been merged into the official CAM repo, you may hav
 ```
     git push --delete <origin> <branch_name>
 ````
-    You can also remove the branch via GitHub's [user interface](https://help.github.com/en/articles/creating-and-deleting-branches-within-your-repository#deleting-a-branch). 
+   You can also remove the branch via GitHub's [user interface](https://help.github.com/en/articles/creating-and-deleting-branches-within-your-repository#deleting-a-branch). 
