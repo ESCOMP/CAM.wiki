@@ -27,8 +27,8 @@ This page contains the standard workflow for development and/or bug fixes for th
 You will work on your fork in a clone. For help setting up a new clone see [Working with clones](https://github.com/gold2718/CAM/wiki/git-and-GitHub#working-with-clones).
 1.  Create and checkout a branch for your work. Normally, your branch should start from master:
 ```
-      git branch <new_branch_name> master
-      git checkout <new_branch_name>
+    git branch <new_branch_name> master
+    git checkout <new_branch_name>
 ```
     where `<new_branch_name>` should describe the change you are going to make.
 
@@ -38,7 +38,7 @@ You will work on your fork in a clone. For help setting up a new clone see [Work
 ```
     git add <new_file(s)>
     git commit -am "<description of changes>"
-``
+```
     where `<description of changes>` should describe all the changes in this commit. To enter a longer commit message, omit the `m` and the `"<description of changes>"` and an editor window should open that allows you to enter a detailed message. Note that the first command is only needed if you added new files to your clone (but always take a moment to think about it as forgotten files are a common source of problems that occur during testing).
 
 4. Push changes back to personal CAM Fork:
