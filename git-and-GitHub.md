@@ -90,7 +90,7 @@ or
     git clone git@github.com:<GitHub userid>/CAM
     cd CAM
 ```
-where `<GitHub userid> is your GitHub account login ID. Some useful options to the clone command are:
+where `<GitHub userid>` is your GitHub account login ID. Some useful options to the clone command are:
 * `--origin <origin name>`: A clone knows where it came from and by default, calls that location, "origin". You can change that name with the `--origin` option. This can come in handy when dealing with multiple upstream repositories.
 * Change the clone directory name: By default, the clone is created in a directory with the same name as the repository. You can change this by adding a directory name to the clone command. Use the appropriate example below:
 ```
