@@ -27,8 +27,8 @@ This page contains the standard workflow for development and/or bug fixes for th
 You will work on your fork in a clone. For help setting up a new clone see [Working with clones](https://github.com/gold2718/CAM/wiki/git-and-GitHub#working-with-clones).
 1.  Create and checkout a branch for your work. Normally, your branch should start from master:
 ```
-    git branch <new_branch_name> master
-    git checkout <new_branch_name>
+      git branch <new_branch_name> master
+      git checkout <new_branch_name>
 ```
     where `<new_branch_name>` should describe the change you are going to make.
 
