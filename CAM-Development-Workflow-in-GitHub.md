@@ -30,7 +30,7 @@ You will work on your fork in a clone. For help setting up a new clone see [Work
     git branch <new_branch_name> master
     git checkout <new_branch_name>
 ```
-    where `<new_branch_name>` should describe the change you are going to make.
+   where `<new_branch_name>` should describe the change you are going to make.
 
 2.  Make modifications or changes to the branch as you see fit and run some relevant tests.
 
