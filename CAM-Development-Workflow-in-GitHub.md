@@ -23,7 +23,7 @@ This page contains the standard workflow for development and/or bug fixes for th
 
     To the right of the search bar.  From there, add a title, a description of the bug or feature the issue is for, and a label for the issue.  Also add a Project or Milestone if relevant.  Once finished, submit the new issue to the CAM issue list (NOTE:  Not sure how issue assignments should be managed?  Also not sure what labels we should create/use).
 
-# How to add modifications to personal CAM fork
+# How to make/store revisions to your personal CAMdev repository (GitHub fork)
 You will work on your fork in a clone. For help setting up a new clone see [Working with clones](https://github.com/gold2718/CAM/wiki/git-and-GitHub#working-with-clones).
 1.  Create and checkout a branch for your work. Normally, your branch should start from master:
 ```
