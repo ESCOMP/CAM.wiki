@@ -1,5 +1,39 @@
 # CAM SE Workflows
 
+## Enter a scientist branch into the SE workflow
+
+## Open a Pull Request
+x. copy scientist branch to your fork
+1. Go to your CAMdev fork's GitHub page, and select the "Pull requests" tab:
+
+    [[workflow_images/CAM_PR_tab_circle.png]]
+
+2. Create a new pull request using the "new pull request" button:
+
+    [[workflow_images/new_PR_button.png]]
+
+3. Set the "base repository" to "NCAR/CAM", and the "base" to your branch of interest (likely "master"):
+
+    [[workflow_images/PR_option_base_square.png]]
+
+4. Set the "head repository" to your CAM fork repo, and the "compare" to your newly created branch:
+
+    [[workflow_images/PR_option_head_square.png]] 
+
+5. If the phrase "Able to merge" is present, then select "create pull request":
+
+    [[workflow_images/create_PR_button.png]]
+
+6. Add a title for your request, along with a description of what your pull request is doing. Fill out all fields in the template while removing any template comments. Be sure to list the issue(s) which are addressed by this pull request, taking care to use the [correct syntax](https://github.blog/2013-05-14-closing-issues-via-pull-requests/).
+
+7. Add a label (ideally one that matches the associated issue), along with the project and milestone, if applicable.  Once finished, create the pull request.
+
+8. CAM software engineers will perform code review, add comments, and request any necessary changes.
+
+9. Make requested changes to personal branch (Following the above instructions for modifying your fork).
+
+10. Finally, the PR will be merged with upstream branch (e.g. "master").  Testing will be done, and if all is okay, the changes will be merged into the release branch.
+
 ## Run CAM tests
 
 * On Izumi: Run `<root>/test/system/test_driver.sh` with `CAM_FC=pgi` and `CAM_FC=nag`
