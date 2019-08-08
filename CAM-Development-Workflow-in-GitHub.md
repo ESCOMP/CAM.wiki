@@ -25,6 +25,8 @@ This page contains the standard workflow for development and/or bug fixes for th
 
 # How to make/store revisions to your personal CAMdev repository (GitHub fork)
 You will work on your fork in a clone. For help setting up a new clone see [Working with clones](https://github.com/gold2718/CAM/wiki/git-and-GitHub#working-with-clones).
+x. Open an issue
+
 1.  Create and checkout a branch for your work. Normally, your branch should start from master:
 ```
     git branch <new_branch_name> master
@@ -47,40 +49,9 @@ You will work on your fork in a clone. For help setting up a new clone see [Work
 ```
    where `<origin>` is the name of the source repository (the default name is 'origin', you might have chosen a different name when you created the clone).
 
-# How to add modifications to NCAR CAM repo
+x. running tests
 
-1. Go to your CAM fork's GitHub page, and select the "Pull requests" tab:
-
-    [[workflow_images/CAM_PR_tab_circle.png]]
-
-2. Create a new pull request using the "new pull request" button:
-
-    [[workflow_images/new_PR_button.png]]
-
-3. Set the "base repository" to "NCAR/CAM", and the "base" to your branch of interest (likely "master"):
-
-    [[workflow_images/PR_option_base_square.png]]
-
-4. Set the "head repository" to your CAM fork repo, and the "compare" to your newly created branch:
-
-    [[workflow_images/PR_option_head_square.png]] 
-
-5. If the phrase "Able to merge" is present, then select "create pull request":
-
-    [[workflow_images/create_PR_button.png]]
-
-6. Add a title for your request, along with a description of what your pull request is doing. Fill out all fields in the template while removing any template comments. Be sure to list the issue(s) which are addressed by this pull request, taking care to use the [correct syntax](https://github.blog/2013-05-14-closing-issues-via-pull-requests/).
-
-7. Add a label (ideally one that matches the associated issue), along with the project and milestone, if applicable.  Once finished, create the pull request.
-
-8. CAM software engineers will perform code review, add comments, and request any necessary changes.
-
-9. Make requested changes to personal branch (Following the above instructions for modifying your fork).
-
-10. Finally, the PR will be merged with upstream branch (e.g. "master").  Testing will be done, and if all is okay, the changes will be merged into the release branch.
-
-        NOTE:  I am not sure when things like regression testing should be done in the workflow, or if we 
-        should have the developers or SEs (or both) do it, so for now I went ahead and added it as the last step here.
+x. update your issue
 
 # How to remove old or unused branches
 
