@@ -1,5 +1,7 @@
 # CAM SE Workflows
 
+This page describes the process once a scientist has indicated on their pull request that the branch is ready for master.  This documents the steps that the assigned SE will perform.
+
 ## Enter a scientist branch into the SE workflow
 
 ## Open a Pull Request
