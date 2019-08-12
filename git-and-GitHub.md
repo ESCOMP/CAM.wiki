@@ -12,9 +12,9 @@
 
 Git also offers extensive built-in (i.e., command line) help, although it can be hard to understand until you are familiar with basic git concepts:
 
-  git help
+  % git help
 
-  git help COMMAND
+  % git help COMMAND
 
   [man gittutorial](https://mirrors.edge.kernel.org/pub/software/scm/git/docs/gittutorial.html)
 
@@ -53,48 +53,72 @@ git has global settings which apply to all repository clones on your machine. Th
 
 ### Required git global configuration settings:
 ```
-git config --global user.name "Your Name"
-git config --global user.email <GitHub email address>
+% git config --global user.name "Your Name"
+% git config --global user.email <GitHub email address>
 ```
 We recommend that you use your UCAR email address as your GitHub email address but if you use another address, you can add your UCAR email address by clicking on your profile picture in the upper-right of any GitHub page, then clicking on "Settings", and then on "Emails".
 
 ### Recommended git global configuration settings:
 You can set which editor to use for log messages, etc., with:
 ```
-    git config --global core.editor <editor of your choice: emacs, vi, vim, etc>
+% git config --global core.editor <editor of your choice: emacs, vi, vim, etc>
 ```
 (See [http://swcarpentry.github.io/git-novice/02-setup](http://swcarpentry.github.io/git-novice/02-setup/) for specific settings to use for many common editor choices.)
 
 The following setting generates better patches than the default:
 ```
-    git config --global diff.algorithm histogram
+% git config --global diff.algorithm histogram
 ```
 The following setting makes it easier to resolve conflicts if you're doing conflict resolution by hand as opposed to with a dedicated conflict resolution tool. Without this setting, you'll just see your version and the version you're merging in delimited by conflict markers. With this setting, you'll also see the common ancestor of the two sides of the merge, which can make it much easier to figure out how to resolve the conflict:
 ```
-   git config --global merge.conflictstyle diff3
+% git config --global merge.conflictstyle diff3
 ```
 Alternatively, look into using a graphical conflict-resolution tool such as kdiff3 or the Emacs built-in `M-x vc-resolve-coflicts`.
 
 ### git tools for Bash
 There are two helpful things you can do to streamline your use of git if you use the bash shell. These are completely optional, but improve your git experience. These are documented in the appendix of the excellent [Pro Git](https://git-scm.com/book/en/v2/Appendix-A%3A-Git-in-Other-Environments-Git-in-Bash) book.
 
-## Working with clones
+# Working with clones
 Here are some commands for creating and working with clones:
-### Create a new clone:
+## Create a new clone:
 ```
-    git clone https://github.com/<GitHub userid>/CAM
-    cd CAM
+% git clone https://github.com/<GitHub userid>/CAMdev
+% cd CAMdev
 ```
 or 
 ```
-    git clone git@github.com:<GitHub userid>/CAM
-    cd CAM
+% git clone git@github.com:<GitHub userid>/CAMdev
+% cd CAMdev
 ```
 where `<GitHub userid>` is your GitHub account login ID. Some useful options to the clone command are:
 * `--origin <origin name>`: A clone knows where it came from and by default, calls that location, "origin". You can change that name with the `--origin` option. This can come in handy when dealing with multiple upstream repositories.
 * Change the clone directory name: By default, the clone is created in a directory with the same name as the repository. You can change this by adding a directory name to the clone command. Use the appropriate example below:
 ```
-    git clone https://github.com/<GitHub userid>/CAM <clone_dir_name>
+% git clone https://github.com/<GitHub userid>/CAMdev  <clone_dir_name>
+% cd <clone_dir_name>
+```
+or
+```
+% git clone git@github.com:<GitHub userid>/CAM <clone_dir_name>
+% cd <clone_dir_name>
+```
+## Adding remotes (new upstream repository locations)
+While working with clones created using the methods above will be sufficient for most if not all of your development needs, there may be times when you will want to access or compare your code with code from a different repository. git has no problem storing revisions from multiple repositories in a single clone!
 
-    git clone git@github.com:<GitHub userid>/CAM <clone_dir_name>
+To begin, your clone probably has a single remote (also known as an upstream repository). To see the current status of which upstream repositories are configured for your clone, use the `git remote` command:
+```
+% git remote
+origin
+```
+To see the location of the remote repository (`origin` in this case):
+```
+% git config remote.origin.url
+https://github.com/gituser/CAMdev
+```
+To add a new upstream repository, use the `remote add` command. For example:
+```
+%  git remote add ESMCI https://github.com/ESMCI/CAM
+%  git fetch --tags ESMCI
+```
+You should see messages much like a new clone when you execute the `git fetch` command.
 ```
