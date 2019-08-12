@@ -1,3 +1,8 @@
+# Contents
+* [Getting started with git](#getting-started-with-git)
+* [How to set-up your git development environment](#how-to-set-up-your-git-development-environment)
+* [Working with clones](#working-with-clones)
+
 # Getting started with git:
 
 - For a quick, visual introduction to git, try a [5 Minute Overview of Git](https://www.youtube.com/watch?v=xvwBtODV0ms) on Youtube
