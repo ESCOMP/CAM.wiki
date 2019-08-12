@@ -24,34 +24,41 @@ This page contains the standard workflow for development and/or bug fixes for th
     To the right of the search bar.  From there, add a title, a description of the bug or feature the issue is for, and a label for the issue.  Also add a Project or Milestone if relevant.  Once finished, submit the new issue to the CAM issue list (NOTE:  Not sure how issue assignments should be managed?  Also not sure what labels we should create/use).
 
 # How to make/store revisions to your personal CAMdev repository (GitHub fork)
-You will work on your fork in a clone. For help setting up a new clone see [Working with clones](https://github.com/gold2718/CAM/wiki/git-and-GitHub#working-with-clones).
-x. Open an issue
-
-1.  Create and checkout a branch for your work. Normally, your branch should start from master:
+1. Open an [NCAR/CAMdev](https://github.com/gold2718/CAM/issues/new) issue describing the work that needs to be done. See [Adding an issue to the CAM git repository](https://github.com/gold2718/CAM/wiki/CAM-Development-Workflow-in-GitHub#adding-an-issue-to-the-cam-git-repository) for more information.
+2. You will work on your fork in a clone. If you do not already have a clone, create one:
 ```
-    git branch <new_branch_name> master
-    git checkout <new_branch_name>
+git clone https://github.com/<GitHub userid>/CAMdev
+cd CAMdev
+git remote add NCAR https://github.com/NCAR/CAMdev
+git fetch --tags NCAR
+git branch NCARmaster NCAR/master
+```
+For help setting up a new clone see [Working with clones](https://github.com/gold2718/CAM/wiki/git-and-GitHub#working-with-clones).
+3.  Create and checkout a branch for your work. Normally, your branch should start from the NCAR master:
+```
+git branch <new_branch_name> NCARmaster
+git checkout <new_branch_name>
 ```
    where `<new_branch_name>` should describe the change you are going to make.
 
-2.  Make modifications or changes to the branch as you see fit and run some relevant tests.
+4.  Make modifications or changes to the branch as you see fit and run some relevant tests.
 
-3.  Commit new changes to local git clone, e.g.:
+5.  Commit new changes to local git clone, e.g.:
 ```
-    git add <new_file(s)>
-    git commit -am "<description of changes>"
+git add <new_file(s)>
+git commit -am "<description of changes>"
 ```
    where `<description of changes>` should describe all the changes in this commit. To enter a longer commit message, omit the `m` and the `"<description of changes>"` and an editor window should open that allows you to enter a detailed message. Note that the first command is only needed if you added new files to your clone (but always take a moment to think about it as forgotten files are a common source of problems that occur during testing).
 
-4. Push changes back to personal CAM Fork:
+6. Push changes back to personal CAM Fork:
 ```
-    git push <origin> <new_branch_name>
+git push <origin> <new_branch_name>
 ```
    where `<origin>` is the name of the source repository (the default name is 'origin', you might have chosen a different name when you created the clone).
 
-x. running tests
+7. Run CAM tests
 
-x. update your issue
+8. Update your issue
 
 # How to remove old or unused branches
 
