@@ -82,7 +82,7 @@ The aux_cam suite contains several tests which cover a variety of CAM simulation
 ```
 Use the `--help` option for details.
 
-8. Update your issue
+8. Update your issue and indicate that you are requesting your code changes are ready to be added to CAMdev master.  On the top of the far right box on github, is an assignee.  Add the CAM SE in charge of scheduling (currently Cheryl Craig) to the issue.  This step is very important as it will be the handoff of your issue to one of the CAM SE's for it to be added to the integration schedule.  
 
 # How to remove old or unused branches
 
