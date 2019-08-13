@@ -11,7 +11,7 @@ This page contains the standard workflow for development and/or bug fixes for th
 
     To make sure your issue hasn’t already been discussed and added, and/or that it doesn’t already have a workable solution.
 
-2.  If not, then go to [CAM’s GitHub issues page](https://github.com/gold2718/CAM/issues) and search the issue list to make sure your issue doesn’t already exist.  This can be done by going to the main CAM GitHub page, and then selecting the issues tab:
+2.  If not, then go to [CAM’s GitHub issues page](https://github.com/NCAR/CAM/issues) and search the issue list to make sure your issue doesn’t already exist.  This can be done by going to the main CAM GitHub page, and then selecting the issues tab:
 
     [[workflow_images/CAM_issues_tab_circle.png]]
 
@@ -24,7 +24,7 @@ This page contains the standard workflow for development and/or bug fixes for th
     To the right of the search bar.  From there, add a title, a description of the bug or feature the issue is for, and a label for the issue.  Also add a Project or Milestone if relevant.  Once finished, submit the new issue to the CAM issue list (NOTE:  Not sure how issue assignments should be managed?  Also not sure what labels we should create/use).
 
 # How to make/store revisions to your personal CAMdev repository (GitHub fork)
-1. Open an [NCAR/CAMdev](https://github.com/gold2718/CAM/issues/new) issue describing the work that needs to be done. See [Adding an issue to the CAM git repository](https://github.com/gold2718/CAM/wiki/CAM-Development-Workflow-in-GitHub#adding-an-issue-to-the-cam-git-repository) for more information.
+1. Open an [NCAR/CAMdev](https://github.com/NCAR/CAM/issues/new) issue describing the work that needs to be done. See [Adding an issue to the CAM git repository](https://github.com/NCAR/CAMdev/wiki/CAM-Development-Workflow-in-GitHub#adding-an-issue-to-the-cam-git-repository) for more information.
 2. You will work on your fork in a clone. If you do not already have a clone, create one:
 ```
 % git clone https://github.com/<GitHub userid>/CAMdev
@@ -33,7 +33,7 @@ This page contains the standard workflow for development and/or bug fixes for th
 % git fetch --tags NCAR
 % git branch NCARmaster NCAR/master
 ```
-For help setting up a new clone see [Working with clones](https://github.com/gold2718/CAM/wiki/git-and-GitHub#working-with-clones).
+For help setting up a new clone see [Working with clones](https://github.com/NCAR/CAMdev/wiki/git-and-GitHub#working-with-clones).
 3.  Create and checkout a branch for your work. Normally, your branch should start from the NCAR master:
 ```
 % git branch <new_branch_name> NCARmaster
@@ -82,7 +82,7 @@ The aux_cam suite contains several tests which cover a variety of CAM simulation
 ```
 Use the `--help` option for details.
 
-8. Update your issue and indicate that you are requesting your code changes are ready to be added to CAMdev master.  On the top of the far right box on github, is an assignee.  Add the CAM SE in charge of scheduling (currently Cheryl Craig) to the issue.  This step is very important as it will be the handoff of your issue to one of the CAM SE's for it to be added to the integration schedule.  To see the process that happens after you issue the request you may refer to the [CAM SE workflow page](https://github.com/gold2718/CAM/wiki/CAM-SE-Workflows/_edit)
+8. Update your issue and indicate that you are requesting your code changes are ready to be added to CAMdev master.  On the top of the far right box on github, is an assignee.  Add the CAM SE in charge of scheduling (currently Cheryl Craig) to the issue.  This step is very important as it will be the handoff of your issue to one of the CAM SE's for it to be added to the integration schedule.  To see the process that happens after you issue the request you may refer to the [CAM SE workflow page](https://github.com/NCAR/CAMdev/wiki/CAM-SE-Workflows/_edit)
 
 # How to remove old or unused branches
 

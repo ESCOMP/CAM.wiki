@@ -1,6 +1,6 @@
 **CAM wiki**
 
-* [Home](https://github.com/gold2718/CAM/wiki)
+* [Home](https://github.com/NCAR/CAMdev/wiki)
 
 **CAM Documentation**
 
@@ -15,7 +15,7 @@
 
 **CAM Model Development**
 
-* [CAM model development workflow on GitHub](https://github.com/gold2718/CAM/wiki/CAM-Development-Workflow-in-GitHub)
-* [git and GitHub](https://github.com/gold2718/CAM/wiki/git-and-GitHub)
-* [git and Github FAQ](https://github.com/gold2718/CAM/wiki/git-and-GitHub-FAQ)
-* [CAM software engineering](https://github.com/gold2718/CAM/wiki/CAM-SE-Workflows)
+* [CAM model development workflow on GitHub](https://github.com/NCAR/CAMdev/wiki/CAM-Development-Workflow-in-GitHub)
+* [git and GitHub](https://github.com/NCAR/CAMdev/wiki/git-and-GitHub)
+* [git and Github FAQ](https://github.com/NCAR/CAMdev/wiki/git-and-GitHub-FAQ)
+* [CAM software engineering](https://github.com/NCAR/CAMdev/wiki/CAM-SE-Workflows)
