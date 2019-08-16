@@ -65,7 +65,7 @@ This page describes the process once a scientist has indicated on their issue th
 * Update your master branch in a clone that can run a test.
 * Check the log to see that your commit is there.
 * Run at least one test to make sure the code works.
-* Delete the branch which was just merged.
+* [Delete the branch](https://github.com/NCAR/CAMdev/wiki/CAM-Development-Workflow-in-GitHub#how-to-remove-old-or-unused-branches) which was just merged.
 
 ## Make a code change in release branch and master
 
