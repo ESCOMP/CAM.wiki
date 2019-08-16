@@ -59,6 +59,14 @@ This page describes the process once a scientist has indicated on their issue th
 
 ## Handle a pull request to master
 
+* Make sure the "Create a merge commit" option is selected in the dropdown to the right of the green 'Merge pull request' button.
+* After clicking the button, copy and paste the entire text of the PR description (first item in the PR 'conversation' where the ChangeLog template is filled out).
+* Click "Confirm merge".
+* Update your master branch in a clone that can run a test.
+* Check the log to see that your commit is there.
+* Run at least one test to make sure the code works.
+* Delete the branch which was just merged.
+
 ## Make a code change in release branch and master
 
 ## Update development from master
