@@ -1,21 +1,14 @@
 **CAM wiki**
 
-* [Home](https://github.com/NCAR/CAMdev/wiki)
+* [Home](https://github.com/ESCOMP/CAM/wiki)
 
 **CAM Documentation**
 
-* [Working with CAM documentation on github and sphinx](https://github.com/NCAR/CAM/wiki/Working-with-CAM-documentation-on-github-and-sphinx)
-* [CAM6 Documentation Structure](https://github.com/NCAR/CAM/wiki/CAM-documentation-structure)
-
-**CAM Science Development**
-
-* [CAM6 development](http://www.cesm.ucar.edu/working_groups/Atmosphere/development/)
+* [CAM6 science development](http://www.cesm.ucar.edu/working_groups/Atmosphere/development/)
 * [CESM2 development simulations](http://www.cesm.ucar.edu/working_groups/Atmosphere/development/cesm1_5/)
-* [CAM7 development simulations](https://github.com/NCAR/CAM/wiki/CAM7-development)
 
 **CAM Model Development**
 
-* [CAM model development workflow on GitHub](https://github.com/NCAR/CAMdev/wiki/CAM-Development-Workflow-in-GitHub)
-* [git and GitHub](https://github.com/NCAR/CAMdev/wiki/git-and-GitHub)
-* [git and Github FAQ](https://github.com/NCAR/CAMdev/wiki/git-and-GitHub-FAQ)
-* [CAM software engineering](https://github.com/NCAR/CAMdev/wiki/CAM-SE-Workflows)
+* [CAM model development workflow on GitHub](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub)
+* [git and GitHub](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub)
+* [git and Github FAQ](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub-FAQ)

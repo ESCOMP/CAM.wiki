@@ -1,17 +1,11 @@
 ## CAM documentation
 
-* [Working with CAM documentation on github and sphinx](https://github.com/NCAR/CAM/wiki/Working-with-CAM-documentation-on-github-and-sphinx)
-* [CAM6 documentation structure](https://github.com/NCAR/CAM/wiki/CAM-documentation-structure)
-
-## CAM science development
-
 * [CAM6 science development](http://www.cesm.ucar.edu/working_groups/Atmosphere/development/)
 * [CESM2 development simulations](http://www.cesm.ucar.edu/working_groups/Atmosphere/development/cesm1_5/)
 
-## CAMdev code development:
+## ESCOMP/CAM code development:
 This section contains the workflows for anyone who is developing CAM -- that is, making any change to the CAM code, build method, or configuration.
-* [How to add an issue to the CAM git repo](https://github.com/NCAR/CAMdev/wiki/CAM-Development-Workflow-in-GitHub#adding-an-issue-to-the-cam-git-repository)
-* [How to make/store revisions to your personal CAMdev repository (GitHub fork)](https://github.com/NCAR/CAMdev/wiki/CAM-Development-Workflow-in-GitHub#how-to-makestore-revisions-to-your-personal-camdev-repository-github-fork)
+* [How to make/store revisions to your personal CAM repository (GitHub fork)](https://github.com/NCAR/CAMdev/wiki/CAM-Development-Workflow-in-GitHub#how-to-makestore-revisions-to-your-personal-camdev-repository-github-fork)
 * [How to add modifications to NCAR CAM repo](https://github.com/NCAR/CAMdev/wiki/CAM-Development-Workflow-in-GitHub#how-to-add-modifications-to-ncar-cam-repo)
 * [How to remove old or unused branches](https://github.com/NCAR/CAMdev/wiki/CAM-Development-Workflow-in-GitHub#how-to-remove-old-or-unused-branches)
 
