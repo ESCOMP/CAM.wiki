@@ -87,19 +87,19 @@ There are two helpful things you can do to streamline your use of git if you use
 Here are some commands for creating and working with clones:
 ## Create a new clone:
 ```
-git clone https://github.com/<GitHub userid>/CAMdev
-cd CAMdev
+git clone https://github.com/<GitHub userid>/CAM
+cd CAM
 ```
 or 
 ```
-git clone git@github.com:<GitHub userid>/CAMdev
-cd CAMdev
+git clone git@github.com:<GitHub userid>/CAM
+cd CAM
 ```
 where `<GitHub userid>` is your GitHub account login ID. Some useful options to the clone command are:
 * `--origin <origin name>`: A clone knows where it came from and by default, calls that location, "origin". You can change that name with the `--origin` option. This can come in handy when dealing with multiple upstream repositories.
 * Change the clone directory name: By default, the clone is created in a directory with the same name as the repository. You can change this by adding a directory name to the clone command. Use the appropriate example below:
 ```
-      git clone https://github.com/<GitHub userid>/CAMdev  <clone_dir_name>
+      git clone https://github.com/<GitHub userid>/CAM  <clone_dir_name>
       cd <clone_dir_name>
 ```
 or
@@ -122,7 +122,7 @@ To see the location of the remote repository (`origin` in this case):
 git config remote.origin.url
 ```
 
-`https://github.com/gituser/CAMdev`
+`https://github.com/gituser/CAM`
 
 To add a new upstream repository, use the `remote add` command. For example:
 ```
