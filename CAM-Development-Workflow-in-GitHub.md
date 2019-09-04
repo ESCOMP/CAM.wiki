@@ -3,6 +3,14 @@ This page contains the standard workflow for development and/or bug fixes for th
 ## This page is a work in progress, and will likely be edited frequently over the next several weeks/months.
  Please use any recommendations here with caution until the workflow is finalized and becomes "official".
 
+# How to notify NCAR of a problem or bug in CAM
+1.  First, search the [DiscussCESM forums](https://bb.cgd.ucar.edu/) to see if your problem has already been mentioned, and if a useful answer has been provided. 
+
+2.  If the problem or bug hasn't been noted on the forums, then create a new topic and describe the problem or bug there.  If the problem has already been described in the forums, but hasn't received a useful answer, then please add a post to that topic indicating that you also ran into this particular problem.  Both of these options will require you to either log-in to the forums, or to register if you don't already have an account.
+
+3.  If the problem or bug is found to be in need of fixing, then a GitHub issue will be created and added to CAM's issue list, and will remain open and searchable until the problem or bug has been fixed by an NCAR AMP scientist or software engineer.  If you already have the fix or solution on your own personal GitHub fork, then please notify the scientist or engineer so that your fix can be implemented into CAM itself (see "How to make/store revisions to your personal CAM repository" below).    
+
+
 # How to make/store revisions to your personal CAM repository (GitHub fork)
 1. You will work on your fork in a clone.
 If you do not already have a fork of ESCOMP/CAM, create one. See [Working with clones](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub#one-time-github-setup)
