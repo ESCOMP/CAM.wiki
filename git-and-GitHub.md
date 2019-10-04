@@ -36,7 +36,7 @@ There are several stages in setting up your git and GitHub development environme
 
     [https://github.com/](https://github.com/)
 
-2.  Create a new personal CAM Fork of the NCAR/CAM repo:
+2.  Create a new personal CAM Fork of the ESCOMP/CAM repo:
 
       [[workflow_images/fork_button.png]]
 
