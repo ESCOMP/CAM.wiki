@@ -13,16 +13,19 @@ This page contains the standard workflow for development and/or bug fixes for th
 
 # How to make/store revisions to your personal CAM repository (GitHub fork)
 1. You will work on your fork in a clone.
-If you do not already have a fork of ESCOMP/CAM, create one. See [Working with clones](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub#one-time-github-setup)
-If you do not already have a clone, create one:
+If you do not already have a fork of ESCOMP/CAM, create one. See [Working with clones](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub#one-time-github-setup) for an example
+of the button used to creae a fork.
+
+2. If you do not already have a clone, create one:
 ```
 % git clone https://github.com/<GitHub userid>/CAM
 % cd CAM
 % git remote add ESCOMP https://github.com/ESCOMP/CAM
 % git fetch --tags ESCOMP
-% git branch ESCOMPdevelopment ESCOMP/development
+% git branch ESCOMPdevelopment ESCOMP/cam_development
 ```
 For help setting up a new clone see [Working with clones](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub#working-with-clones).
+
 3.  Create and checkout a branch for your work. Normally, your branch should start from the ESCOMP development branch unless you are specifically working on a release bug fix:
 ```
 % git branch <new_branch_name> ESCOMPdevelopment
