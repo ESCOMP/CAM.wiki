@@ -14,7 +14,7 @@ This page contains the standard workflow for development and/or bug fixes for th
 # How to make/store revisions to your personal CAM repository (GitHub fork)
 1. You will work on your fork in a clone.
 If you do not already have a fork of ESCOMP/CAM, create one. See [Working with clones](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub#one-time-github-setup) for an example
-of the button used to creae a fork.
+of the button used to create a fork.
 
 2. If you do not already have a clone, create one:
 ```
@@ -74,7 +74,7 @@ The aux_cam suite contains several tests which cover a variety of CAM simulation
 ```
 Use the `--help` option for details.
 
-8. If you will submit your change as an update to ESCOMP/CAM, be sure an issue is open which describes the need for your change. If an issue does not exist, consult with an AMP scientist or software engineer to so that an appropriate issue is opened. Update the issue and indicate that you are requesting your code changes are ready to be added to CAM development.  On the top of the far right box on github, is an assignee.  Add the CAM SE in charge of scheduling (currently Cheryl Craig) to the issue.  This step is very important as it will be the handoff of your issue to one of the CAM SE's for it to be added to the integration schedule.  To see the process that happens after you issue the request you may folow your issue on the [ESCOMP/CAM project board](https://github.com/ESCOMP/CAM/projects)
+8. If you will submit your change as an update to ESCOMP/CAM, be sure an issue is open which describes the need for your change. If an issue does not exist, consult with an AMP scientist or software engineer so that an appropriate issue is opened. Update the issue and indicate that your code changes are ready to be added to CAM development.  On the top of the far right box on github, is an assignee.  Add the CAM SE in charge of scheduling (currently Cheryl Craig) to the issue.  This step is very important as it will be the handoff of your issue to one of the CAM SEs for it to be added to the integration schedule.  To see the process that happens after you issue the request you may folow your issue on the [ESCOMP/CAM project board](https://github.com/ESCOMP/CAM/projects)
 
 # How to remove old or unused branches
 
