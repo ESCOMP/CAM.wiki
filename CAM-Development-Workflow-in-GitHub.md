@@ -22,16 +22,25 @@ of the button used to create a fork.
 % cd CAM
 % git remote add ESCOMP https://github.com/ESCOMP/CAM
 % git fetch --tags ESCOMP
-% git branch ESCOMPdevelopment ESCOMP/cam_development
 ```
 For help setting up a new clone see [Working with clones](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub#working-with-clones).
 
-3.  Create and checkout a branch for your work. Normally, your branch should start from the ESCOMP development branch unless you are specifically working on a release bug fix:
+3.  Create and checkout a branch for your work. Normally, your branch should start from the ESCOMP development branch:
 ```
-% git branch <new_branch_name> ESCOMPdevelopment
+% git branch <new_branch_name> ESCOMP/cam_development
 % git checkout <new_branch_name>
 ```
-   where `<new_branch_name>` should describe the change you are going to make.
+unless you are specifically working on a release bug fix:
+```
+% git branch <new_branch_name> ESCOMP/cam_cesm2_1_rel
+% git checkout <new_branch_name>
+```
+or are starting a bug fix from a specific CAM tag:
+```
+% git branch <new_branch_name> cam6_2_000
+% git checkout <new_branch_name>
+```
+   where `<new_branch_name>` should describe the change you are going to make (the second argument is where that branch begins).
 
 4.  Make modifications or changes to the branch as you see fit and run some relevant tests.
 
