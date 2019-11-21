@@ -86,7 +86,14 @@ The aux_cam suite contains several tests which cover a variety of CAM simulation
 ```
 % ./query_testlists
 ```
-Use the `--help` option for details.
+Use the `--help` option for details.  
+
+Finally, if running tests on Cheyenne, make sure to use the `qcmd` command to avoid running the test on the log-in nodes, like so:
+```
+% qcmd -- ./create_test <test_args>
+``` 
+where `<test_args>` are all the different `create_test` input arguments and flags described above.
+
 
 8. If you will submit your change as an update to ESCOMP/CAM, be sure an issue is open which describes the need for your change. If an issue does not exist, consult with an AMP scientist or software engineer so that an appropriate issue is opened. Update the issue and indicate that your code changes are ready to be added to CAM development.  On the top of the far right box on github, is an assignee.  Add the CAM SE in charge of scheduling (currently Cheryl Craig) to the issue.  This step is very important as it will be the handoff of your issue to one of the CAM SEs for it to be added to the integration schedule.  To see the process that happens after you issue the request you may folow your issue on the [ESCOMP/CAM project board](https://github.com/ESCOMP/CAM/projects)
 
