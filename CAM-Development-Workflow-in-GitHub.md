@@ -49,7 +49,12 @@ or are starting a bug fix from a specific CAM tag:
 % git add <new_file(s)>
 % git commit -am "<description of changes>"
 ```
-   where `<description of changes>` should describe all the changes in this commit. To enter a longer commit message, omit the `m` and the `"<description of changes>"` and an editor window should open that allows you to enter a detailed message. Note that the first command is only needed if you added new files to your clone (but always take a moment to think about it as forgotten files are a common source of problems that occur during testing).
+   where `<description of changes>` should describe all the changes in this commit. To enter a longer commit message, omit the `m` and the `"<description of changes>"` and an editor window should open that allows you to enter a detailed message. Note that the first command is only needed if you added new files to your clone (but always take a moment to think about it as forgotten files are a common source of problems that occur during testing).  If you aren't sure what files have been added or removed, then type the command:
+```
+% git status
+```
+
+   which will list all added, removed, and modified files, including files which are in the git repo's directories, but which are not being tracked by git itself.
 
 6. Push changes back to personal CAM Fork:
 ```
