@@ -23,24 +23,24 @@ of the button used to create a fork.
 % git remote add ESCOMP https://github.com/ESCOMP/CAM
 % git fetch --tags ESCOMP
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;For help setting up a new clone see [Working with clones](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub#working-with-clones).
+For help setting up a new clone see [Working with clones](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub#working-with-clones).
 
 3.  Create and checkout a branch for your work. Normally, your branch should start from the ESCOMP development branch:
 ```
 % git branch <new_branch_name> ESCOMP/cam_development
 % git checkout <new_branch_name>
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;unless you are specifically working on a release bug fix:
+unless you are specifically working on a release bug fix:
 ```
 % git branch <new_branch_name> ESCOMP/cam_cesm2_1_rel
 % git checkout <new_branch_name>
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;or are starting a bug fix from a specific CAM tag:
+or are starting a bug fix from a specific CAM tag:
 ```
 % git branch <new_branch_name> cam6_2_000
 % git checkout <new_branch_name>
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;where `<new_branch_name>` should describe the change you are going to make (the second argument is where that branch begins).
+where `<new_branch_name>` should describe the change you are going to make (the second argument is where that branch begins).
 
 4.  Make modifications or changes to the branch as you see fit and run some relevant tests.
 
@@ -49,18 +49,18 @@ of the button used to create a fork.
 % git add <new_file(s)>
 % git commit -am "<description of changes>"
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;where `<description of changes>` should describe all the changes in this commit. To enter a longer commit message, omit the `m` and &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the `"<description of changes>"` and an editor window should open that allows you to enter a detailed message. Note that the first &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;command is only needed if you added new files to your clone (but always take a moment to think about it as forgotten files are a common &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;source of problems that occur during testing).  If you aren't sure what files have been added or removed, then type the command:
+where `<description of changes>` should describe all the changes in this commit. To enter a longer commit message, omit the `m` and the `"<description of changes>"` and an editor window should open that allows you to enter a detailed message. Note that the first command is only needed if you added new files to your clone (but always take a moment to think about it as forgotten files are a common source of problems that occur during testing).  If you aren't sure what files have been added or removed, then type the command:
 ```
 % git status
 ```
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;which will list all added, removed, and modified files, including files which are in the git repo's directories, but which are not being tracked &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;by git itself.
+which will list all added, removed, and modified files, including files which are in the git repo's directories, but which are not being tracked by git itself.
 
 6. Push changes back to personal CAM Fork:
 ```
 % git push <origin> <new_branch_name>
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;where `<origin>` is the name of the source repository (the default name is 'origin', you might have chosen a different name when you &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;created the clone).
+where `<origin>` is the name of the source repository (the default name is 'origin', you might have chosen a different name when you created the clone).
 
 7. Run CAM tests
 You should run tests fairly frequently as you develop new code or make modifications to existing code. In particular, it is important that there is a test for your simulation -- something that tests the new feature. All tests are run from the `<root>/cime/scripts` directory.
@@ -70,13 +70,13 @@ To run an individual test, you need a test type (`<TEST>`) compset (`<COMPSET>`)
 ```
 % ./create_test <TEST>.<GRID>.<COMPSET>.<MACHINE>_<COMPILER>
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If you leave out the last part (`<MACHINE>_<COMPILER>`), CIME will choose a default compiler for the machine on which you are testing.
+If you leave out the last part (`<MACHINE>_<COMPILER>`), CIME will choose a default compiler for the machine on which you are testing.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A CAM test example is:
+A CAM test example is:
 ```
 % ./create_test SMS_D_Ln9.f19_f19_mg17.FW4madSD.hobart_nag.cam-outfrq9s
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;where the last field is the particular configuration and run time modifications for this test. See the [CIME manual](https://esmci.github.io/cime/) section on [testing](https://esmci.github.io/cime/users_guide/testing.html) for more &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;details.
+where the last field is the particular configuration and run time modifications for this test. See the [CIME manual](https://esmci.github.io/cime/) section on [testing](https://esmci.github.io/cime/users_guide/testing.html) for more details.
 * Run the aux_cam test suite:
 The aux_cam suite contains several tests which cover a variety of CAM simulation types. To run it, use this form of `create_test`:
 ```
@@ -86,13 +86,13 @@ The aux_cam suite contains several tests which cover a variety of CAM simulation
 ```
 % ./query_testlists
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Use the `--help` option for details.  
+Use the `--help` option for details.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Finally, if running tests on Cheyenne, make sure to use the `qcmd` command to avoid running the test on the log-in nodes, like so:
+Finally, if running tests on Cheyenne, make sure to use the `qcmd` command to avoid running the test on the log-in nodes, like so:
 ```
 % qcmd -- ./create_test <test_args>
 ``` 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;where `<test_args>` are all the different `create_test` input arguments and flags described above.
+where `<test_args>` are all the different `create_test` input arguments and flags described above.
 
 8.  Update the ChangeLog describing the code changes made, as well as the results of the CAM tests.  The ChangeLog itself can be found in your local branch and/or fork here:
 
@@ -100,7 +100,7 @@ The aux_cam suite contains several tests which cover a variety of CAM simulation
 <CAM>/doc/ChangeLog
 ``` 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;where `<CAM>` is the name of the local directory in which you have cloned your CAM fork.  Once your ChangeLog additions have been &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;made, commit and push the modified ChangeLog back to your fork using the same instructions above for the source code modifications.  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Please note that you do not need to run any additional tests, as long as the only file you changed is the ChangeLog itself. 
+where `<CAM>` is the name of the local directory in which you have cloned your CAM fork.  Once your ChangeLog additions have been made, commit and push the modified ChangeLog back to your fork using the same instructions above for the source code modifications.  Please note that you do not need to run any additional tests, as long as the only file you changed is the ChangeLog itself. 
 
 9. If you will submit your change as an update to ESCOMP/CAM, be sure an issue is open which describes the need for your change. If an issue does not exist, consult with an AMP scientist or software engineer so that an appropriate issue is opened. Update the issue and indicate that your code changes are ready to be added to CAM development.  On the top of the far right box on github, is an assignee.  Add the CAM SE in charge of scheduling (currently Cheryl Craig) to the issue.  This step is very important as it will be the handoff of your issue to one of the CAM SEs for it to be added to the integration schedule.  To see the process that happens after you issue the request you may follow your issue on the [ESCOMP/CAM project board](https://github.com/ESCOMP/CAM/projects).
 
