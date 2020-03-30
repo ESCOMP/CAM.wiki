@@ -108,7 +108,7 @@ where `<CAM>` is the name of the local directory in which you have cloned your C
 
 10. If you will submit your change as an update to ESCOMP/CAM, be sure an issue is open which describes the need for your change.   Update the issue and indicate that your code changes are ready to be added to CAM development.  On the top of the far right box on github, is an assignee.  Add the CAM SE in charge of scheduling (currently Cheryl Craig - github ID cacraigucar) to the issue.  This step is very important as it will be the handoff of your issue to one of the CAM SEs for it to be added to the integration schedule.  To see the process that happens after you issue the request you may follow your issue on the [ESCOMP/CAM project board](https://github.com/ESCOMP/CAM/projects).
 
-11.  Finally, if you are an NCAR Software Engineer (SE), and need to bring in code changes to an official CAM branch yourself, then you can follow the specialized CAM SE workflow [here](https://github.com/NCAR/CAM/wiki/CAM-SE-Workflows). 
+11.  Finally, if you are an NCAR Software Engineer (SE), and need to bring in code changes to an official CAM branch yourself, then you can follow the [specialized CAM SE workflow](https://github.com/NCAR/CAM/wiki/CAM-SE-Workflows). 
 
 # How to remove old or unused branches
 
