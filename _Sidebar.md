@@ -12,3 +12,4 @@
 * [CAM model development workflow on GitHub](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub)
 * [git and GitHub](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub)
 * [git and Github FAQ](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub-FAQ)
+* [CAM software engineering workflow (restricted)](https://github.com/NCAR/CAM/wiki/CAM-SE-Workflows)
