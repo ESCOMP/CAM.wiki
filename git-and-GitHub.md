@@ -8,7 +8,7 @@
         - [git tools for Bash](#git-tools-for-bash)
 * [Working with clones](#working-with-clones)
     - [Create a new clone](#create-a-new-clone)
-    - [Checking out a tag or switching to a new tag](checking-out-a-tag-or-switching-to-a-new-tag)
+    - [Checking out a tag or switching to a new tag](#checking-out-a-tag-or-switching-to-a-new-tag)
     - [Working with branches](#working-with-branches)
     - [Adding remotes](#adding-remotes-new-upstream-repository-locations)
 * [Comparing differences using git diff](#comparing-differences-using-git-diff)
