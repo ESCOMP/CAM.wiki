@@ -1,7 +1,17 @@
 # Contents
 * [Getting started with git](#getting-started-with-git)
 * [How to set-up your git development environment](#how-to-set-up-your-git-development-environment)
+    - [One time GitHub setup](#one-time-github-setup)
+    - [Set up git environment on new machine](#set-up-git-environment-on-new-machine)
+        - [Required git global configuration settings](#required-git-global-configuration-settings)
+        - [Recommended git global configuration settings](#recommended-git-global-configuration-settings)
+        - [git tools for Bash](#git-tools-for-bash)
 * [Working with clones](#working-with-clones)
+    - [Create a new clone](#create-a-new-clone)
+    - [Checking out a tag or switching to a new tag](checking-out-a-tag-or-switching-to-a-new-tag)
+    - [Working with branches](#working-with-branches)
+    - [Adding remotes](#adding-remotes-new-upstream-repository-locations)
+* [Comparing differences using git diff](#comparing-differences-using-git-diff)
 
 # Getting started with git:
 
@@ -60,14 +70,14 @@ There are several stages in setting up your git and GitHub development environme
 ## Set up git environment on new machine
 git has global settings which apply to all repository clones on your machine. These settings reside in a file called `.gitconfig` in your home directory. Below are some required and some optional but recommended global git settings to apply to any new machine where you will do CAM development (e.g., Cheyenne, Izumi, personal laptop). Apply the settings below or simply copy a `.gitconfig` file from a machine that is already configured.
 
-### Required git global configuration settings:
+### Required git global configuration settings
 ```
 git config --global user.name "Your Name"
 git config --global user.email <GitHub email address>
 ```
 We recommend that you use your UCAR email address as your GitHub email address but if you use another address, you can add your UCAR email address by clicking on your profile picture in the upper-right of any GitHub page, then clicking on "Settings", and then on "Emails".
 
-### Recommended git global configuration settings:
+### Recommended git global configuration settings
 You can set which editor to use for log messages, etc., with:
 ```
 git config --global core.editor <editor of your choice: emacs, vi, vim, etc>
@@ -89,7 +99,7 @@ There are two helpful things you can do to streamline your use of git if you use
 
 # Working with clones
 Here are some commands for creating and working with clones:
-## Create a new clone:
+## Create a new clone
 ```
 git clone https://github.com/<GitHub userid>/CAM
 cd CAM
@@ -110,6 +120,30 @@ or
 ```
       git clone git@github.com:<GitHub userid>/CAM <clone_dir_name>
       cd <clone_dir_name>
+```
+## Checking out a tag or switching to a new tag
+- To checkout a tag:
+```
+  git checkout <tag>
+```
+note that `<tag>` can also be the name of a branch or a commit hash. If you specify the name of a branch, you will check out the head of the branch. If you name a remote branch (e.g., `origin/branch_name`), you will create a detached HEAD but you can still use the code. Please note that if you plan on changing the code, first create a branch (see [Working with branches](#working-with-branches))
+## Working with branches
+When you create a clone, your clone will contain pointers all the branches that existed at the clone's origin (e.g., the repository at GitHub). While you can check out these branches, however, before attempting to make any changes, you should first create a local version branch (so git can keep track of the local commits).
+- To create a new local branch that starts at a certain point:
+```
+  git branch <new branch name> <tag or branch name>
+```
+for example
+```
+  git branch new_feature cam6_2_024
+```
+- To check out a local branch:
+```
+  git checkout <new branch name>
+```
+- If you are working with a repository that uses `manage_externals` (e.g., CAM, CESM), always run that tool after checking out a new branch or tag:
+```
+  ./manage_externals/checkout_externals
 ```
 ## Adding remotes (new upstream repository locations)
 While working with clones created using the methods above will be sufficient for most if not all of your development needs, there may be times when you will want to access or compare your code with code from a different repository. git has no problem storing revisions from multiple repositories in a single clone!
@@ -134,4 +168,24 @@ git remote add ESMCI https://github.com/ESMCI/CAM
 git fetch --tags ESMCI
 ```
 You should see messages much like a new clone when you execute the `git fetch` command.
+
+# Comparing differences using git diff
+
+If you have a git clone, you can view differences between commits or tags. As far as `git diff` is concerned, a commit hash is the same as a tag so in the examples below will use `<tag>`.
+
+- To see the full difference between two tags:
+```
+  git diff <tag1> <tag2>
+```
+- To see the full difference between the current checkout (sandbox) and a tag:
+```
+  git diff <tag>
+```
+- To see only the names of files that are different:
+```
+  git diff --name-only <tag> [ <tag2> ]
+```
+- To see the difference in one or more specific files:
+```
+  git diff <tag> [ <tag2> ] -- <path_to_file1> <path_to_file2>
 ```
