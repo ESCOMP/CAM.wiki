@@ -12,6 +12,7 @@
     - [Working with branches](#working-with-branches)
     - [Adding remotes](#adding-remotes-new-upstream-repository-locations)
 * [Comparing differences using git diff](#comparing-differences-using-git-diff)
+    - [Configuring and using a graphical difference tool](#configuring-and-using-a-graphical-difference-tool)
 
 # Getting started with git:
 
@@ -173,7 +174,7 @@ You should see messages much like a new clone when you execute the `git fetch` c
 
 If you have a git clone, you can view differences between commits or tags. As far as `git diff` is concerned, a commit hash is the same as a tag so in the examples below will use `<tag>`.
 
-- To see the full difference between two tags:
+- To see the full difference between two tags (i.e., a changeset):
 ```
   git diff <tag1> <tag2>
 ```
@@ -188,4 +189,26 @@ If you have a git clone, you can view differences between commits or tags. As fa
 - To see the difference in one or more specific files:
 ```
   git diff <tag> [ <tag2> ] -- <path_to_file1> <path_to_file2>
+```
+## Configuring and using a graphical difference tool
+git has a command, `difftool`, that can run a graphical tool on each file that is different between two commits.
+- To configure `opendiff` as the graphical difference tool:
+```
+  git config --global diff.tool opendiff
+```
+- To see the available graphical difference tools:
+```
+  git difftool --tool-help
+```
+- To run `difftool` on `<file1>` and `<file1>`
+```
+  git difftool <tag> [ <tag2> ] -- <path_to_file1> <path_to_file2>
+```
+- To optionally run `difftool` on all files in a changeset (answer 'y' or 'n' for each file):
+```
+  git difftool <tag> [ <tag2> ]
+```
+- To run `difftool` on all files in a changeset (i.e., same as 'y' for every file):
+```
+  yes | git difftool <tag> [ <tag2> ]
 ```
