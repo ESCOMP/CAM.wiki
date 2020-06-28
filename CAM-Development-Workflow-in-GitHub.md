@@ -106,7 +106,36 @@ where `<CAM>` is the name of the local directory in which you have cloned your C
 
 9. If you have never submitted a PR to ESCOMP/CAM, contact an AMP scientist or software engineer so we can add you to the list of developers.  This will allow you can open a PR (and designate the assignee as described in step 10). If an issue does not exist, we can also help you open an appropriate issue.
 
-10. If you will submit your change as an update to ESCOMP/CAM, be sure an issue is open which describes the need for your change.   Update the issue and indicate that your code changes are ready to be added to CAM development.  On the top of the far right box on github, is an assignee.  Add the CAM SE in charge of scheduling (currently Cheryl Craig - github ID cacraigucar) to the issue.  This step is very important as it will be the handoff of your issue to one of the CAM SEs for it to be added to the integration schedule.  To see the process that happens after you issue the request you may follow your issue on the [ESCOMP/CAM project board](https://github.com/ESCOMP/CAM/projects).
+10. If you will submit your change as an update to ESCOMP/CAM, be sure an issue is open which describes the need for your change.
+    - Update the issue and indicate that your code changes are ready to be added to CAM development.
+    - On the top of the far right box on GitHub, is an assignee. Add the CAM SE in charge of scheduling (currently Cheryl Craig - github ID cacraigucar) to the issue.  This step is very important as it will be the hand-off of your issue to one of the CAM SEs for it to be added to the integration schedule.
+    - Go to your CAM fork's GitHub page, and select the "Pull requests" tab:
+
+    [[workflow_images/CAM_PR_tab_circle.png]]
+
+    - Create a new pull request using the "new pull request" button:
+
+    [[workflow_images/new_PR_button.png]]
+
+    - Set the "base repository" to "ESCOMP/CAM", and the "base" to your branch of interest (likely "cam_development"):
+
+    [[workflow_images/PR_option_base_square.png]]
+
+    - Set the "head repository" to your CAM fork repo, and the "compare" to your newly created branch:
+
+    [[workflow_images/PR_option_head_square.png]]
+
+    - If the phrase "Able to merge" is present, then select "create pull request":
+
+    [[workflow_images/create_PR_button.png]]
+
+    - Add a title for your request, along with a description of what your pull request is doing. Fill out all fields in the template while removing any template comments. Be sure to list the issue(s) which are addressed by this pull request, taking care to use the [correct syntax](https://help.github.com/en/articles/closing-issues-using-keywords).
+    - To see the process that happens after you issue the request you may follow your issue on the [ESCOMP/CAM project board](https://github.com/ESCOMP/CAM/projects).
+    - If you are asked to make changes to your PR:
+        - Make the requested changes on your branch
+        - Re-run the test(s) you used to verify your work
+        - Commit the changes to your branch
+        - Push the commit(s) back to your GitHub CAM fork
 
 11.  Finally, if you are an NCAR Software Engineer (SE), and need to bring in code changes to an official CAM branch yourself, then you must follow the [specialized CAM SE workflow](https://github.com/NCAR/CAM/wiki/CAM-SE-Workflows). 
 
