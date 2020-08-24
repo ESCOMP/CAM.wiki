@@ -95,6 +95,12 @@ git config --global merge.conflictstyle diff3
 ```
 Alternatively, look into using a graphical conflict-resolution tool such as kdiff3 or the Emacs built-in `M-x vc-resolve-coflicts`.
 
+We recommend that you set git to not push anything by default:
+```
+git config --global push.default nothing
+```
+This can help prevent you from accidentally pushing work to the wrong repository.
+
 ### git tools for Bash
 There are two helpful things you can do to streamline your use of git if you use the bash shell. These are completely optional, but improve your git experience. These are documented in the appendix of the excellent [Pro Git](https://git-scm.com/book/en/v2/Appendix-A%3A-Git-in-Other-Environments-Git-in-Bash) book.
 
