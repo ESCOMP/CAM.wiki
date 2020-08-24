@@ -10,7 +10,7 @@
     - [Create a new clone](#create-a-new-clone)
     - [Checking out a tag or switching to a new tag](#checking-out-a-tag-or-switching-to-a-new-tag)
     - [Working with branches](#working-with-branches)
-    - [Adding remotes](#adding-remotes-new-upstream-repository-locations)
+    - [Working with remotes](#working-with-remotes-upstream-repository-locations)
 * [Comparing differences using git diff](#comparing-differences-using-git-diff)
     - [Configuring and using a graphical difference tool](#configuring-and-using-a-graphical-difference-tool)
 
@@ -146,7 +146,7 @@ for example
 ```
   ./manage_externals/checkout_externals
 ```
-## Adding remotes (new upstream repository locations)
+## Working with remotes (upstream repository locations)
 While working with clones created using the methods above will be sufficient for most if not all of your development needs, there may be times when you will want to access or compare your code with code from a different repository. git has no problem storing revisions from multiple repositories in a single clone!
 
 To begin, your clone probably has a single remote (also known as an upstream repository). To see the current status of which upstream repositories are configured for your clone, use the `git remote` command:
@@ -163,10 +163,27 @@ git config remote.origin.url
 
 `https://github.com/gituser/CAM`
 
+or to see the location of all of your remotes:
+```
+git remote -vv
+```
+
+You can rename an existing remote:
+```
+git remote rename origin ESCOMP
+```
+
+You can set the remote name as part of a clone command (the default is 'origin'):
+```
+git clone -o ESCOMP https://github.com/ESCOMP/cam
+```
+
+### Adding remotes (new upstream repository locations)
+
 To add a new upstream repository, use the `remote add` command. For example:
 ```
-git remote add ESMCI https://github.com/ESMCI/CAM
-git fetch --tags ESMCI
+git remote add ESCOMP https://github.com/ESCOMP/CAM
+git fetch --tags ESCOMP
 ```
 You should see messages much like a new clone when you execute the `git fetch` command.
 
