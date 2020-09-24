@@ -1,5 +1,10 @@
 This page contains the standard workflow for development and/or bug fixes for the NCAR Community Atmosphere Model (CAM) using Github.
 
+# Contents
+- [**How to notify NCAR of a problem or bug in CAM**](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub/_edit#how-to-notify-ncar-of-a-problem-or-bug-in-cam)
+- [**How to make/store revisions to your personal CAM repository**](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub/_edit#how-to-makestore-revisions-to-your-personal-cam-repository-github-fork)
+- [**How to remove old or unused branches**](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub/_edit#how-to-remove-old-or-unused-branches)
+
 ## This page is a work in progress, and will likely be edited frequently over the next several weeks/months.
  Please use any recommendations here with caution until the workflow is finalized and becomes "official".
 
