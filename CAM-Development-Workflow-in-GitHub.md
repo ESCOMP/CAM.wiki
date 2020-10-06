@@ -122,7 +122,8 @@ where `<CAM>` is the name of the local directory in which you have cloned your C
 
     [[workflow_images/new_PR_button.png]]
 
-    - Set the "base repository" to "ESCOMP/CAM", and the "base" to your branch of interest (likely "cam_development"):
+    - Set the "base repository" to "ESCOMP/CAM", and the "base" to your branch of interest (likely "cam_development")     
+   -- IMPORTANT NOTE -- If you believe your comparison branch is not cam_development, please contact a CAM SE to verify that this is correct:
 
     [[workflow_images/PR_option_base_square.png]]
 
@@ -142,7 +143,9 @@ where `<CAM>` is the name of the local directory in which you have cloned your C
         - Commit the changes to your branch
         - Push the commit(s) back to your GitHub CAM fork
 
-11.  Finally, if you are an NCAR Software Engineer (SE), and need to bring in code changes to an official CAM branch yourself, then you must follow the [specialized CAM SE workflow](https://github.com/NCAR/CAM/wiki/CAM-SE-Workflows). 
+11. If you are able to select a reviewer, please select the primary CAM software engineer who helped you during this process.  This person will perform the preliminary review before putting it out for full code review.  If there was no SE involved, please assign to cacraigucar and she will make the assignment for you.  Note that later in the process you will see additional reviewers added to your PR.
+
+12.  Finally, if you are an NCAR Software Engineer (SE), and need to bring in code changes to an official CAM branch yourself, then you must follow the [specialized CAM SE workflow](https://github.com/NCAR/CAM/wiki/CAM-SE-Workflows). 
 
 # How to remove old or unused branches
 
