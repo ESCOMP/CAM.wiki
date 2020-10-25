@@ -1,21 +1,22 @@
 This page contains the standard workflow for development and/or bug fixes for the NCAR Community Atmosphere Model (CAM) using Github.
 
 # Contents
-- [**How to notify NCAR of a problem or bug in CAM**](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub/_edit#how-to-notify-ncar-of-a-problem-or-bug-in-cam)
-- [**How to make/store revisions to your personal CAM repository**](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub/_edit#how-to-makestore-revisions-to-your-personal-cam-repository-github-fork)
-- [**How to remove old or unused branches**](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub/_edit#how-to-remove-old-or-unused-branches)
+- [**How to notify NCAR of a problem or bug in CAM**](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub/#how-to-notify-ncar-of-a-problem-or-bug-in-cam)
+- [**How to make/store revisions to your personal CAM repository**](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub/#how-to-makestore-revisions-to-your-personal-cam-repository-github-fork)
+- [**How to submit code changes to be included in ESCOMP/CAM**](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub/#how-to-submit-code-changes-to-be-included-in-escompcam)
+- [**How to remove old or unused branches**](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub/#how-to-remove-old-or-unused-branches)
 
 ## This page is a work in progress, and will likely be edited frequently over the next several weeks/months.
  Please use any recommendations here with caution until the workflow is finalized and becomes "official".
 
-# How to notify NCAR of a problem or bug in CAM
-1.  First, search the [DiscussCESM forums](https://bb.cgd.ucar.edu/) to see if your problem has already been mentioned, and if a useful answer has been provided. 
+# How to notify NCAR of a problem, bug, or to request a new feature in CAM
+1.  First, search the [DiscussCESM forums](https://bb.cgd.ucar.edu/) to see if your problem has already been mentioned, and if a useful answer has been provided.
 
 2.  If the problem or bug hasn't been noted on the forums, then create a new topic and describe the problem or bug there.  If the problem has already been described in the forums, but hasn't received a useful answer, then please add a post to that topic indicating that you also ran into this particular problem.  Both of these options will require you to either log-in to the forums, or to register if you don't already have an account.
 
-3.  If the problem or bug is found to be in need of fixing, then a GitHub issue will be created and added to CAM's issue list, and will remain open and searchable until the problem or bug has been fixed by an NCAR AMP scientist or software engineer.  If you already have the fix or solution on your own personal GitHub fork, then please notify the scientist or engineer so that your fix can be implemented into CAM itself (see "How to make/store revisions to your personal CAM repository" below). 
+3.  If the problem or bug is found to be in need of fixing, then a GitHub issue will be created and added to CAM's issue list, and will remain open and searchable until the problem or bug has been fixed by an NCAR AMP scientist or software engineer.  If you already have the fix or solution on your own personal GitHub fork, then please notify the scientist or engineer so that your fix can be implemented into CAM itself (see "How to make/store revisions to your personal CAM repository" below).
 
-If you are an AMP scientist or engineer who needs to create a CAM Github issue, then instructions for doing so can be found [here](https://github.com/NCAR/CAM/wiki/CAM-Development-Workflow-in-GitHub#adding-an-issue-to-the-cam-git-repository).   
+If you are an AMP scientist or engineer who needs to create a CAM Github issue, then instructions for doing so can be found [here](https://github.com/NCAR/CAM/wiki/CAM-Development-Workflow-in-GitHub#adding-an-issue-to-the-cam-git-repository).
 
 
 # How to make/store revisions to your personal CAM repository (GitHub fork)
@@ -93,27 +94,33 @@ The aux_cam suite contains several tests which cover a variety of CAM simulation
 ```
 % ./query_testlists
 ```
-Use the `--help` option for details.  
+Use the `--help` option for details.
 
 Finally, if running tests on Cheyenne, make sure to use the `qcmd` command to avoid running the test on the log-in nodes, like so:
 ```
 % qcmd -- ./create_test <test_args>
-``` 
+```
 where `<test_args>` are all the different `create_test` input arguments and flags described above.
 
-8.  Update the ChangeLog describing the code changes made, as well as the results of the CAM tests.  The ChangeLog itself can be found in your local branch and/or fork here:
+# How to submit code changes to be included in ESCOMP/CAM
+
+1.  Update the ChangeLog describing the code changes made, as well as the results of the CAM tests.  The ChangeLog itself can be found in your local branch and/or fork here:
 
 ```
 <CAM>/doc/ChangeLog
-``` 
+```
 
-where `<CAM>` is the name of the local directory in which you have cloned your CAM fork.  Once your ChangeLog additions have been made, commit and push the modified ChangeLog back to your fork using the same instructions above for the source code modifications.  Please note that you do not need to run any additional tests, as long as the only file you changed is the ChangeLog itself. 
+where `<CAM>` is the name of the local directory in which you have cloned your CAM fork.  Once your ChangeLog additions have been made, commit and push the modified ChangeLog back to your fork using the same instructions above for the source code modifications.  Please note that you do not need to run any additional tests, as long as the only file you changed is the ChangeLog itself.
 
-9. If you have never submitted a PR to ESCOMP/CAM, contact an AMP scientist or software engineer so we can add you to the list of developers.  This will allow you can open a PR (and designate the assignee as described in step 10). If an issue does not exist, we can also help you open an appropriate issue.
+2. Make sure there is an [open issue on ESCOMP/CAM](https://github.com/ESCOMP/CAM/issues) describing the need for your change.
+    - If you are a developer, follow the [instructions for opening a new issue](https://github.com/NCAR/CAM/wiki/CAM-Development-Workflow-in-GitHub#adding-an-issue-to-the-cam-git-repository). If not, contact an AMP scientist or software engineer who can work with you to open an appropriate issue.
+    - Before creating the Pull Request, be sure the issue is up to date.
 
-10. If you will submit your change as an update to ESCOMP/CAM, be sure an issue is open which describes the need for your change.
+3. Be sure your code conforms to the [CAM Coding Standards](https://github.com/ESCOMP/CAM/wiki/CAM-Coding-Standards).
+
+4. Open a Pull Request (PR) or work with a CAM software engineer.
     - Update the issue and indicate that your code changes are ready to be added to CAM development.
-    - On the top of the far right box on GitHub, is an assignee. Add the CAM SE in charge of scheduling (currently Cheryl Craig - github ID cacraigucar) to the issue.  This step is very important as it will be the hand-off of your issue to one of the CAM SEs for it to be added to the integration schedule.
+
     - Go to your CAM fork's GitHub page, and select the "Pull requests" tab:
 
     [[workflow_images/CAM_PR_tab_circle.png]]
@@ -122,7 +129,7 @@ where `<CAM>` is the name of the local directory in which you have cloned your C
 
     [[workflow_images/new_PR_button.png]]
 
-    - Set the "base repository" to "ESCOMP/CAM", and the "base" to your branch of interest (likely "cam_development")     
+    - Set the "base repository" to "ESCOMP/CAM", and the "base" to your branch of interest (likely "cam_development")
    -- IMPORTANT NOTE -- If you believe your comparison branch is not cam_development, please contact a CAM SE to verify that this is correct:
 
     [[workflow_images/PR_option_base_square.png]]
@@ -136,6 +143,7 @@ where `<CAM>` is the name of the local directory in which you have cloned your C
     [[workflow_images/create_PR_button.png]]
 
     - Add a title for your request, along with a description of what your pull request is doing. Fill out all fields in the template while removing any template comments. Be sure to list the issue(s) which are addressed by this pull request, taking care to use the [correct syntax](https://help.github.com/en/articles/closing-issues-using-keywords).
+    - Select the appropriate labels for this PR (e.g., "bug fix", "enhancement")
     - To see the process that happens after you issue the request you may follow your issue on the [ESCOMP/CAM project board](https://github.com/ESCOMP/CAM/projects).
     - If you are asked to make changes to your PR:
         - Make the requested changes on your branch
@@ -143,15 +151,15 @@ where `<CAM>` is the name of the local directory in which you have cloned your C
         - Commit the changes to your branch
         - Push the commit(s) back to your GitHub CAM fork
 
-11. If you are able to select a reviewer, please select the primary CAM software engineer (SE) who helped you during this process.  This person will perform the preliminary review before putting it out for full code review.  If there was no SE involved, please assign to cacraigucar and she will make the assignment for you.  Note that later in the process you will see additional reviewers added to your PR.  Please note that requests for changes show up as conversations in your PR.  The person making the request will hit the "Resolve Conversation" button when they are happy with your changes, so you should not close them.
+5. If you are able to select a reviewer, please select the primary CAM software engineer (SE) who helped you during this process.  This person will perform the preliminary review before putting it out for full code review.  If there was no SE involved, please assign to cacraigucar and she will make the assignment for you.  Note that later in the process you will see additional reviewers added to your PR.  Please note that requests for changes show up as conversations in your PR.  The person making the request will hit the "Resolve Conversation" button when they are happy with your changes, so you should not close them.
 
-12. Once the changes are complete, your PR will be put in line for an upcoming CAM tag, usually the next one.  When that slot opens, the primary CAM SE will run the CAM regression tests, fix any issues which may be uncovered and make final edits to the ChangeLog.  At this point you have two choices on how to bring back the changes made by the CAM SE to your fork.
+6. Once the changes are complete, your PR will be put in line for an upcoming CAM tag, usually the next one.  When that slot opens, the primary CAM SE will run the CAM regression tests, fix any issues which may be uncovered and make final edits to the ChangeLog.  At this point you have two choices on how to bring back the changes made by the CAM SE to your fork.
    a) Change permissions in your CAM fork and allow the primary CAM SE write permission to your repo.  That person will then push the changes back to your fork directly.  You will be able to see the changes after this has been pushed back if you want.
    b) The CAM SE will open a Pull Request to your fork with the required changes, and you will review the changes and accept them back into your fork.
 
-13. The CAM SE will then hit the button on github to bring your changes into the CAM github repository.
+7. The CAM SE will then hit the button on github to bring your changes into the CAM github repository.
 
-14.  Finally, if you are an NCAR Software Engineer, and need to bring in code changes to an official CAM branch yourself, then you must follow the [specialized CAM SE workflow](https://github.com/NCAR/CAM/wiki/CAM-SE-Workflows). 
+8.  Finally, if you are an NCAR Software Engineer, and need to bring in code changes to an official CAM branch yourself, then you must follow the [specialized CAM SE workflow](https://github.com/NCAR/CAM/wiki/CAM-SE-Workflows).
 
 # How to remove old or unused branches
 
