@@ -36,6 +36,7 @@ These pylint statements are allowed in your code as long as you follow the guide
 * Functions may _not_ have side effects.
 * No trailing spaces
 * All variables of type real must have a specified kind, including literals.  For example, use `1.5_r8`, not `1.5` or `1.5D0`.
+* All modules should include an `implicit none` statement in the preamble (after the `use` statements). Modules routines then do not need this statement.
 
 ### SHOULD
 
@@ -49,6 +50,8 @@ These pylint statements are allowed in your code as long as you follow the guide
 * Dummy argument order should match the order in the argument list.
 * Use symbolic numerical comparison operators (e.g., `==`, `/=`, `<`, `>=`) not old character versions (e.g., `.eq.`).
 * Avoid the use of pointers as dummy arguments (exceptions must be discussed in design or code review)
+* Modules should be default `private`. Public interfaces are declared after the `private` declaration.
+* Module names should conform to their filename (i.e., the module name should be the filename without the `.F90`).
 
 ### Indentation and Style
 * *Scoping*: Indentation should follow scope. That is, whenever entering a new scope (e.g., `module`, `subroutine`, `if`, `do`), indent that scope relative to the scoping statement (recommended 3 spaces but each module should at least be self consistent).
