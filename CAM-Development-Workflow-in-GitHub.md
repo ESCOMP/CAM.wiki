@@ -151,15 +151,19 @@ where `<CAM>` is the name of the local directory in which you have cloned your C
         - Commit the changes to your branch
         - Push the commit(s) back to your GitHub CAM fork
 
-5. If you are able to select a reviewer, please select the primary CAM software engineer (SE) who helped you during this process.  This person will perform the preliminary review before putting it out for full code review.  If there was no SE involved, please assign to cacraigucar and she will make the assignment for you.  Note that later in the process you will see additional reviewers added to your PR.  Please note that requests for changes show up as conversations in your PR.  The person making the request will hit the "Resolve Conversation" button when they are happy with your changes, so you should not close them.
+5. If you are able to select a reviewer, please select the primary CAM software engineer (SE) who helped you during this process.  This person will perform the preliminary review before putting it out for full code review.  If there was no SE involved, please assign to cacraigucar and she will make the assignment for you.
 
-6. Once the changes are complete, your PR will be put in line for an upcoming CAM tag, usually the next one.  When that slot opens, the primary CAM SE will run the CAM regression tests, fix any issues which may be uncovered and make final edits to the ChangeLog.  At this point you have two choices on how to bring back the changes made by the CAM SE to your fork.
-   a) Change permissions in your CAM fork and allow the primary CAM SE write permission to your repo.  That person will then push the changes back to your fork directly.  You will be able to see the changes after this has been pushed back if you want.
-   b) The CAM SE will open a Pull Request to your fork with the required changes, and you will review the changes and accept them back into your fork.
+6. During the full code review you will see additional reviewers added to your PR. Please note that requests for changes show up as conversations in your PR.  The person making the request will hit the "Resolve Conversation" button when they are happy with your changes, so you should not close them.
 
-7. The CAM SE will then hit the button on github to bring your changes into the CAM github repository.
+7. When you feel you have addressed all reviewer change requests, ask all reviewers to re-review the PR. To do this, click the "Re-request review" icon (two circular arrows) to the right of each reviewer's GitHub ID in the "Reviewers" list in the upper-right of the PR page. This notifies each reviewer to re-review the code. Repeat the last step and this step until there are no more change requests.
 
-8.  Finally, if you are an NCAR Software Engineer, and need to bring in code changes to an official CAM branch yourself, then you must follow the [specialized CAM SE workflow](https://github.com/NCAR/CAM/wiki/CAM-SE-Workflows).
+8. Once the changes are complete, your PR will be put in line for an upcoming CAM tag, usually the next one.  When that slot opens, the primary CAM SE will run the CAM regression tests, fix any issues which may be uncovered and make final edits to the ChangeLog.  At this point you have two choices on how to bring back the changes made by the CAM SE to your fork.
+    1. Change permissions in your CAM fork and allow the primary CAM SE write permission to your repo.  That person will then push the changes back to your fork directly.  You will be able to see the changes after this has been pushed back if you want.
+    2. The CAM SE will open a Pull Request to your fork with the required changes, and you will review the changes and accept them back into your fork.
+
+9. The CAM SE will then hit the button on GitHub to bring your changes into the CAM GitHub repository.
+
+10.  Finally, if you are an NCAR Software Engineer, and need to bring in code changes to an official CAM branch yourself, then you must follow the [specialized CAM SE workflow](https://github.com/NCAR/CAM/wiki/CAM-SE-Workflows).
 
 # How to remove old or unused branches
 
