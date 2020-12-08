@@ -4,9 +4,8 @@
 
 **CAM Documentation**
 
-* [CAM6 user's guide](https://ncar.github.io/CAM/doc/build/html/users_guide/index.html#users-guide)
-* [CAM6 science development](http://www.cesm.ucar.edu/working_groups/Atmosphere/development/)
-* [CESM2 development simulations](http://www.cesm.ucar.edu/working_groups/Atmosphere/development/cesm1_5/)
+* [CAM Documentation](https://ncar.github.io/CAM/doc/build/html/index.html)
+* [Atmosphere Model Working Group (AMWG)](https://www.cesm.ucar.edu/working_groups/Atmosphere/)
 
 **CAM Model Development**
 
