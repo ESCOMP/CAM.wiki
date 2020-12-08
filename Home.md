@@ -7,6 +7,7 @@ This section contains the workflows for anyone who is developing CAM -- that is,
 * [How to notify NCAR of a problem or bug in CAM](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub#how-to-notify-ncar-of-a-problem-or-bug-in-cam)
 * [How to make/store revisions to your personal CAM repository (GitHub fork)](https://github.com/ESCOMP/Cam/wiki/CAM-Development-Workflow-in-GitHub#how-to-makestore-revisions-to-your-personal-cam-repository-github-fork)
 * [How to submit code changes to be included in ESCOMP/CAM](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub#how-to-submit-code-changes-to-be-included-in-escompcam)
+* [CAM debugging techniques](https://github.com/ESCOMP/CAM/wiki/CAM-debugging-techniques)
 * [How to remove old or unused branches](https://github.com/ESCOMP/Cam/wiki/CAM-Development-Workflow-in-GitHub#how-to-remove-old-or-unused-branches)
 
 ## git and GitHub resources
