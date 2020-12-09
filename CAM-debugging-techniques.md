@@ -10,6 +10,22 @@ Note that this is not a page about using parallel debuggers since availability i
 
 ## First Steps
 
+### 1. Build and run the model with compiler debug flags enabled:
+
+If you are running into either build or run-time errors that you don't understand, then first try building and running the model with compiler debug flags enabled.  This can be done by setting `DEBUG` to `TRUE` in `env_build.xml` in your case directory, and then re-building and re-running the model.
+
+The model should still fail, but the information in the logs should be more informative, and may even point you to the exact line of code that has an error.  Please note that if the model fails at run-time this "stack trace" to the problematic line is likely going to be in the `cesm.log.XXXX` file, which is usually located in your case's run directory. 
+
+### 2. Try a different compiler, if possible:
+
+If running with debug flags did not help you track down the issue, then if possible try running with a different fortran compiler, ideally with `DEBUG` still set to `TRUE`.  Often times one compiler will report an error that another compiler may simply ignore, or try to manage on its own.  It might even generate a proper stack trace even if the first compiler failed to do so.
+
+The easiest way to change your compiler (when on a supported machine) is to create a new case with the extra `--compiler` flag that specifies which compiler to use.  If you aren't sure which compilers are available on your machine, then run the command:
+
+`query_config --machines`
+
+and search for your particular machine's name, which should include a "compilers" line that lists all available compiler options.  Again, please note that these instructions will only work for machines where CAM, [CESM](https://github.com/ESCOMP/CESM), or [CIME](https://github.com/ESMCI/cime) have been properly ported.
+
 ## CAM Snapshot
 
 ## Stopping the model
