@@ -20,11 +20,11 @@ The model should still fail, but the information in the logs should be more info
 
 If running with debug flags did not help you track down the issue, then if possible try running with a different fortran compiler, ideally with `DEBUG` still set to `TRUE`.  Often times one compiler will report an error that another compiler may simply ignore, or try to manage on its own.  It might even generate a proper stack trace even if the first compiler failed to do so.
 
-The easiest way to change your compiler (when on a supported machine) is to create a new case with the extra `--compiler` flag that specifies which compiler to use.  If you aren't sure which compilers are available on your machine, then run the command:
+The easiest way to change your compiler (when on a supported machine) is to create a new CAM case using `create_newcase` with the `--compiler` flag that specifies which compiler to use.  If you aren't sure which compilers are available on your machine, then run the command:
 
 `query_config --machines`
 
-and search for your particular machine's name, which should include a "compilers" line that lists all available compiler options.  Again, please note that these instructions will only work for machines where CAM, [CESM](https://github.com/ESCOMP/CESM), or [CIME](https://github.com/ESMCI/cime) have been properly ported.
+and search for your particular machine's name, which should include a "compilers" line that lists all available compiler options. This command will be located in the same location as `create_newcase`.  Again, please note that these instructions will only work for machines where CAM, [CESM](https://github.com/ESCOMP/CESM), or [CIME](https://github.com/ESMCI/cime) have been properly ported.
 
 ## CAM Snapshot
 
