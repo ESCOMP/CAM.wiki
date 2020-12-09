@@ -2,10 +2,13 @@ This page contains techniques which are useful when the model is crashing.
 Note that this is not a page about using parallel debuggers since availability is often limited.
 
 ## Debugging Techniques
+- [First Steps](#first-steps)
 - [CAM Snapshot](#cam-snapshot)
 - [Stopping the model](#stopping-the-model)
 - [cam_pio_dump_field](#cam_pio_dump_field)
 - [pbuf_dump_pbuf](#pbuf_dump_pbuf)
+
+## First Steps
 
 ## CAM Snapshot
 
