@@ -28,12 +28,22 @@ and search for your particular machine's name, which should include a "compilers
 
 ## CAM Snapshot
 
+`cam_snapshot` is a set of routines which will write out all of the fields in `state`, `constituents`, `tend`, `ptend`, `cam_in`, `cam_out` and `pbuf` along with a few fields that are just local to `tphysac` and `tphysbc`. The times that these fields are written out are controlled by the `"cam_snapshot_before"` and `"cam_snapshot_after"` types of variables.  `"cam_snapshot_before"` variables are used to capture the model variables before a particular physics parameterization is called and `"cam_snapshot_after"` is used to capture variables after the parameterization.  `cam_snapshot` is controlled by four namelist variables:
+* `cam_snapshot_before_num` - the output file number for the before snapshots (for example, setting to 6 will result in the values being written to the h5 file)
+* `cam_snapshot_after_num` - the output file number for the after snapshots (for example, setting to 7 will result in the values being written to the h6 file)
+* `cam_take_snapshot_before` - the name of the parametrization before which all fields will be output
+* `cam_take_snapshot_after` - the name of the parametrization after which all fields will be output
+
+In addition, it is almost always the case that a user will want to specify that the information is written out on every time step, so the corresponding elements in `nhtfrq` should be set to 1
+
+If the `cam_take_snapshot_before` and `cam_take_snapshot_after` are set to the same parametrization, then the changes made by that particular parameterization are isolated.  If they are set to different parametrizations, then the values will be output before the parametrization specified by  `cam_take_snapshot_before` is called and after the `cam_take_snapshot_after` parametrization completes.
+
 ## Stopping the model
 
 ## `cam_pio_dump_field`
 
 `cam_pio_dump_field` is a function which immediately writes a NetCDF file with information from a field. For example:
-```
+``
    call cam_pio_dump_field('CLD', 1, pcols, 1, pver, cld)
 ```
 will write the field, `cld`, to a file called `CLD_dump_<##>.nc` where `<##>` is a number starting at one and increasing as this call is repeated. The file simply contains the contents as a 3-dimensional array where the first two dimensions are given by the bounds (`1:pcols` and `1:pver`) and the third dimension is the MPI task number (`1:npes`).
