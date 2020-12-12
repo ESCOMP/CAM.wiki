@@ -34,9 +34,9 @@ and search for your particular machine's name, which should include a "compilers
 * `cam_take_snapshot_before` - the name of the parameterization before which all fields will be output
 * `cam_take_snapshot_after` - the name of the parameterization after which all fields will be output
 
-In addition, it is almost always the case that a user will want to specify that the information is written out on every time step, so the corresponding elements in `nhtfrq` should be set to 1 in user_nl_cam
+In addition, it is almost always the case that a user will want to specify that the information is written out on every time step, so the corresponding elements in `nhtfrq` should be set to `1` in user_nl_cam
 
-If the model is crashing, set the corresponding elements of `mfilt` to in user_nl_cam.
+If the model is crashing, set the corresponding elements of `mfilt` to `1` in user_nl_cam.
 
 If the `cam_take_snapshot_before` and `cam_take_snapshot_after` are set to the same parameterization, then the changes made by that particular parameterization are isolated.  If they are set to different parameterizations, then the values will be output before the parameterization specified by  `cam_take_snapshot_before` is called and after the `cam_take_snapshot_after` parameterization completes.
 
