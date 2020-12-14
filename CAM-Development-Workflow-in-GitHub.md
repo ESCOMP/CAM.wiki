@@ -1,10 +1,10 @@
 This page contains the standard workflow for development and/or bug fixes for the NCAR Community Atmosphere Model (CAM) using Github.
 
 # Contents
-- [**How to notify NCAR of a problem or bug in CAM**](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub/#how-to-notify-ncar-of-a-problem-or-bug-in-cam)
-- [**How to make/store revisions to your personal CAM repository**](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub/#how-to-makestore-revisions-to-your-personal-cam-repository-github-fork)
-- [**How to submit code changes to be included in ESCOMP/CAM**](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub/#how-to-submit-code-changes-to-be-included-in-escompcam)
-- [**How to remove old or unused branches**](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub/#how-to-remove-old-or-unused-branches)
+- [**How to notify NCAR of a problem or bug in CAM**](#how-to-notify-ncar-of-a-problem-or-bug-in-cam)
+- [**How to make/store revisions to your personal CAM repository**](#how-to-makestore-revisions-to-your-personal-cam-repository-github-fork)
+- [**How to submit code changes to be included in ESCOMP/CAM**](#how-to-submit-code-changes-to-be-included-in-escompcam)
+- [**How to remove old or unused branches**](#how-to-remove-old-or-unused-branches)
 
 ## This page is a work in progress, and will likely be edited frequently over the next several weeks/months.
  Please use any recommendations here with caution until the workflow is finalized and becomes "official".
@@ -76,9 +76,9 @@ You should run tests fairly frequently as you develop new code or make modificat
 * Run an individual test:
 To run an individual test, you need a test type (`<TEST>`) compset (`<COMPSET>`), a model grid (`<GRID>`), a machine (`<MACHINE>`) and a compiler (`<COMPILER>`). The `create_test` command will look like this:
 ```
-% ./create_test <TEST>.<GRID>.<COMPSET>.<MACHINE>_<COMPILER>
+% ./create_test <TEST>.<GRID>.<COMPSET>.<MACHINE>_<COMPILER>[.cam-<testmod>]
 ```
-If you leave out the last part (`<MACHINE>_<COMPILER>`), CIME will choose a default compiler for the machine on which you are testing.
+If you leave out the machine/compiler specification (`<MACHINE>_<COMPILER>`), CIME will choose a default compiler for the machine on which you are testing. However, you can only do this if you do not have any testmods.
 
 A CAM test example is:
 ```
@@ -101,6 +101,8 @@ Finally, if running tests on Cheyenne, make sure to use the `qcmd` command to av
 % qcmd -- ./create_test <test_args>
 ```
 where `<test_args>` are all the different `create_test` input arguments and flags described above.
+
+Note that the master list of CAM tests is in `<CAMROOT>/cime_config/testdefs/testlist_cam.xml` and the testmods are in `<CAMROOT>/cime_config/testdefs/testmods_dirs`.
 
 # How to submit code changes to be included in ESCOMP/CAM
 
