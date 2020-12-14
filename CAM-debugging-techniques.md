@@ -42,6 +42,28 @@ If the `cam_take_snapshot_before` and `cam_take_snapshot_after` are set to the s
 
 ## Stopping the model
 
+The easiest way to stop CAM is to set `STOP_OPTION` and `STOP_N` to values which stop the model after a particular time step. However, if something is causing the model to crash, it can be helpful to stop the model at a particular point in the code. This can be done by inserting a call to `endrun` into the code.
+
+First, ensure that `endrun` is imported. Make sure this statement is in the subroutine or module where you want to call `endrun`:
+```
+   use cam_abortutils,  only: endrun
+```
+Then, simply insert a call to `endrun` in the desired location:
+```
+   call endrun('Stopping CAM')
+```
+This message will show up in the `atm.log.######.<machine>.<date>-<time>` file if the `masterproc` (MPI task 0) hits this call and in the `cesm.log.######.<machine>.<date>-<time>` file for most other MPI tasks (sometimes the program quits before all messages are written to the log file).
+
+To make the `endrun` message more useful, create a message:
+```
+   ! Add this statement where the other routine variables are declared
+   character(len=256) :: error_msg
+   [ . . . other statements . . .]
+   ! Add these statements where you want to stop the model, add formatting in place of * if desired
+   write(error_msg, *) 'Stopping the model because X (', x, ') is > 1234.0'
+   call endrun(trim(error_msg))
+```
+
 ## `cam_pio_dump_field`
 
 `cam_pio_dump_field` is a function which immediately writes a NetCDF file with information from a field. For example:
