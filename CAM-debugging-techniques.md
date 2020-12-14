@@ -63,6 +63,19 @@ To make the `endrun` message more useful, create a message:
    write(error_msg, *) 'Stopping the model because X (', x, ') is > 1234.0'
    call endrun(trim(error_msg))
 ```
+The `endrun` call can even be added conditionally:
+```
+   if (x > 1234.0_r8) then
+      write(error_msg, *) 'Stopping the model because X (', x, ') is > 1234.0'
+      call endrun(trim(error_msg))
+   end if
+```
+or
+```
+   if (nstep >= 12) then
+      call endrun('Stopping the model at nstep >= 12')
+   end if
+```
 
 ## `cam_pio_dump_field`
 
