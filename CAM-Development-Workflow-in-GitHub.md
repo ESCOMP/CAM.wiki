@@ -84,7 +84,7 @@ A CAM test example is:
 ```
 % ./create_test SMS_D_Ln9.f19_f19_mg17.FW4madSD.hobart_nag.cam-outfrq9s
 ```
-where the last field is the particular configuration and run time modifications for this test. See the [CIME manual](https://esmci.github.io/cime/) section on [testing](https://esmci.github.io/cime/users_guide/testing.html) for more details.
+where the last field is the particular configuration and run time modifications for this test. See the [CIME manual](https://esmci.github.io/cime/) section on [testing](https://esmci.github.io/cime/versions/master/html/glossary/index.html#testing) for more details.
 * Run the aux_cam test suite:
 The aux_cam suite contains several tests which cover a variety of CAM simulation types. To run it, use this form of `create_test`:
 ```
