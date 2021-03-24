@@ -7,6 +7,7 @@ Ask a question by creating a new topic or post on the [DiscussCESM forums](https
 - [How can I clone someone's git clone to my directory on the same machine?](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub-FAQ/_edit#question-how-can-i-clone-someones-git-clone-to-my-directory-on-the-same-machine)
 - [How can I clone someone's git clone to my directory on a different machine?](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub-FAQ/_edit#question-how-can-i-clone-someones-git-clone-to-my-directory-on-a-different-machine)
 - [How can I look at someone's PR code on my machine?](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub-FAQ/_edit#question-how-can-i-look-at-someones-pr-code-on-my-machine)
+- [Why do Pull Request (PR) code reviews take so long?](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub-FAQ/_edit#why-do-pull-request-pr-code-reviews-take-so-long)
 
 ### *Question* : How can I clone someone's git clone to my directory on the same machine?
 
@@ -43,3 +44,13 @@ Instead of the `checkout`, you can also do diffs:
     git clone -b amazing-new-feature octocat https://github.com/octocat/CAM.git octocat_cam
     cd octocat_cam
 ```
+
+### Why do Pull Request (PR) code reviews take so long?
+
+*Answer* : A code review must fulfill three purposes:
+- Code reviewers must make sure that new and/or changed code does not affect any currently-supported functionality (i.e., it cannot break anything).
+    - While regression tests will catch many of these issues, reviewers must also check for usage of or reliance on deprecated code, and also for any code which is not supported on all platforms and compilers used by the CESM community.
+- Code reviewers must make sure that any new functionality or changes are implemented correctly and at least somewhat efficiently. They must also ensure that important changes are tested against future regressions.
+- The CAM SE team is almost always engaged in several projects to implement new CAM functionality along with supporting infrastructure. Each CAM SE usually looks at each PR in order to prevent new code from interfering with those plans.
+
+The first two steps are usually completed by a single SE although SEs engaged in a final review will often find missed errors. This is similar to peer reviewers finding problems with a paper even after reviews done by colleagues.
