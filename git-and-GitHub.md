@@ -11,6 +11,7 @@
     - [Checking out a tag or switching to a new tag](#checking-out-a-tag-or-switching-to-a-new-tag)
     - [Working with branches](#working-with-branches)
     - [Working with remotes](#working-with-remotes-upstream-repository-locations)
+* [Updating your branch to latest cam_development](#updating-your-branch-to-latest-cam_development)
 * [Comparing differences using git diff](#comparing-differences-using-git-diff)
     - [Configuring and using a graphical difference tool](#configuring-and-using-a-graphical-difference-tool)
 
@@ -192,6 +193,27 @@ git remote add ESCOMP https://github.com/ESCOMP/CAM
 git fetch --tags ESCOMP
 ```
 You should see messages much like a new clone when you execute the `git fetch` command.
+
+# Updating your branch to latest cam_development
+Get a fresh clone _(If you wish to use an existing clone, make sure you do a "git commit" and "git push" before you proceed in case the merge causes you problems.  If you use an existing clone, you can omit these steps)_
+
+```
+git clone https://github.com/your-repo/CAM cam_to_update
+cd cam_to_update
+git checkout my_branch
+```
+Add the upstream remote (you can call it anything, in this example we are calling it ESCOMP)
+```
+git remote add ESCOMP https://github.com/ESCOMP/CAM
+```
+Fetch the remote 
+```
+git fetch ESCOMP
+```
+Merge the specific remote/branch into your branch.  In this example, it is ESCOMP/cam_development
+```
+git merge ESCOMP/cam_development
+```
 
 # Comparing differences using git diff
 
