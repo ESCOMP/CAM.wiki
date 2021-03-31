@@ -54,3 +54,7 @@ Instead of the `checkout`, you can also do diffs:
 - The CAM SE team is almost always engaged in several projects to implement new CAM functionality along with supporting infrastructure. Each CAM SE usually looks at each PR in order to prevent new code from interfering with those plans.
 
 The first two steps are usually completed by a single SE although SEs engaged in a final review will often find missed errors. This is similar to peer reviewers finding problems with a paper even after reviews done by colleagues.
+
+### How do I update my branch to the current cam_development?
+
+*Answer* : https://github.com/ESCOMP/CAM/wiki/git-and-GitHub/_edit#updating-your-branch-to-latest-cam_development
