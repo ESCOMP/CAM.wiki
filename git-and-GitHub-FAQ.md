@@ -8,7 +8,7 @@ Ask a question by creating a new topic or post on the [DiscussCESM forums](https
 - [How can I clone someone's git clone to my directory on a different machine?](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub-FAQ/_edit#question-how-can-i-clone-someones-git-clone-to-my-directory-on-a-different-machine)
 - [How can I look at someone's PR code on my machine?](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub-FAQ/_edit#question-how-can-i-look-at-someones-pr-code-on-my-machine)
 - [Why do Pull Request (PR) code reviews take so long?](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub-FAQ/_edit#why-do-pull-request-pr-code-reviews-take-so-long)
-- [How do I update my branch to the current cam_development](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub/_edit#updating-your-branch-to-latest-cam_development)
+- [How do I update my branch to the current cam_development?](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub/_edit#updating-your-branch-to-latest-cam_development)
 
 ### *Question* : How can I clone someone's git clone to my directory on the same machine?
 
