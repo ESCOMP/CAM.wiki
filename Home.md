@@ -14,7 +14,7 @@ The links below should help you to learn and use git. If you cannot find an answ
 * [Getting started with git](https://github.com/ESCOMP/Cam/wiki/git-and-GitHub#getting-started-with-git)
 * [How to set-up your git development environment](https://github.com/ESCOMP/Cam/wiki/git-and-GitHub#how-to-set-up-your-git-development-environment)
 * [Working with clones](https://github.com/ESCOMP/Cam/wiki/git-and-GitHub#working-with-clones)
-* [Updating your branch with cam_development](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub/_edit#updating-your-branch-to-latest-cam_development)
+* [Updating your branch with cam_development](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub/#updating-your-branch-to-latest-cam_development)
 
 ## Additional CAM resources
 * [CAM debugging techniques](https://github.com/ESCOMP/CAM/wiki/CAM-debugging-techniques)
