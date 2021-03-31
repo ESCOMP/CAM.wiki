@@ -7,7 +7,6 @@ This section contains the workflows for anyone who is developing CAM -- that is,
 * [How to notify NCAR of a problem or bug in CAM](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub#how-to-notify-ncar-of-a-problem-or-bug-in-cam)
 * [How to make/store revisions to your personal CAM repository (GitHub fork)](https://github.com/ESCOMP/Cam/wiki/CAM-Development-Workflow-in-GitHub#how-to-makestore-revisions-to-your-personal-cam-repository-github-fork)
 * [How to submit code changes to be included in ESCOMP/CAM](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub#how-to-submit-code-changes-to-be-included-in-escompcam)
-* [CAM debugging techniques](https://github.com/ESCOMP/CAM/wiki/CAM-debugging-techniques)
 * [How to remove old or unused branches](https://github.com/ESCOMP/Cam/wiki/CAM-Development-Workflow-in-GitHub#how-to-remove-old-or-unused-branches)
 
 ## git and GitHub resources
@@ -15,4 +14,7 @@ The links below should help you to learn and use git. If you cannot find an answ
 * [Getting started with git](https://github.com/ESCOMP/Cam/wiki/git-and-GitHub#getting-started-with-git)
 * [How to set-up your git development environment](https://github.com/ESCOMP/Cam/wiki/git-and-GitHub#how-to-set-up-your-git-development-environment)
 * [Working with clones](https://github.com/ESCOMP/Cam/wiki/git-and-GitHub#working-with-clones)
+
+## Additional CAM resources
+* [CAM debugging techniques](https://github.com/ESCOMP/CAM/wiki/CAM-debugging-techniques)
 * [FAQ](https://github.com/ESCOMP/Cam/wiki/git-and-GitHub-FAQ)
