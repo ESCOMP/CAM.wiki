@@ -193,23 +193,18 @@ git remote add ESCOMP https://github.com/ESCOMP/CAM
 git fetch --tags ESCOMP
 ```
 You should see messages much like a new clone when you execute the `git fetch` command.
+Note that you can call the new remote anything, in this example we are calling it ESCOMP.
 
 # Updating your branch to latest cam_development
-Get a fresh clone _(If you wish to use an existing clone, make sure you do a "git commit" and "git push" before you proceed in case the merge causes you problems.  If you use an existing clone, you can omit these three commands)_
 
-```
-git clone https://github.com/your-repo/CAM cam_to_update
-cd cam_to_update
-git checkout my_branch
-```
-Add the upstream remote, if you have not already done so (you can call it anything, in this example we are calling it ESCOMP)
-```
-git remote add ESCOMP https://github.com/ESCOMP/CAM
-```
-Fetch the remote 
-```
-git fetch ESCOMP
-```
+Note that while this section explains how to update your local branch to the ESCOMP/cam_development branch, the instructions can easily be generalized for any branch from any upstream remote.
+
+Before starting, you should have either:
+- A fresh clone of your fork with the branch you wish to update checked out (see [Create a new clone](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub#create-a-new-clone) and [Working with branches](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub#working-with-branches)).
+- An existing clone with the branch you wish to update checked out and in a clean state (i.e., make sure you do a `git commit` and that `git status` shows no modified files).
+
+Add the upstream remote, if you have not already done so (see [Adding remotes](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub#adding-remotes-new-upstream-repository-locations)).
+
 Merge the specific remote/branch into your branch.  In this example, it is ESCOMP/cam_development
 ```
 git merge ESCOMP/cam_development
