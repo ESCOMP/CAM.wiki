@@ -195,14 +195,14 @@ git fetch --tags ESCOMP
 You should see messages much like a new clone when you execute the `git fetch` command.
 
 # Updating your branch to latest cam_development
-Get a fresh clone _(If you wish to use an existing clone, make sure you do a "git commit" and "git push" before you proceed in case the merge causes you problems.  If you use an existing clone, you can omit these steps)_
+Get a fresh clone _(If you wish to use an existing clone, make sure you do a "git commit" and "git push" before you proceed in case the merge causes you problems.  If you use an existing clone, you can omit these three commands)_
 
 ```
 git clone https://github.com/your-repo/CAM cam_to_update
 cd cam_to_update
 git checkout my_branch
 ```
-Add the upstream remote (you can call it anything, in this example we are calling it ESCOMP)
+Add the upstream remote, if you have not already done so (you can call it anything, in this example we are calling it ESCOMP)
 ```
 git remote add ESCOMP https://github.com/ESCOMP/CAM
 ```
