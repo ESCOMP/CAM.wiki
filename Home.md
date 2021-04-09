@@ -12,6 +12,7 @@ This section contains the workflows for anyone who is developing CAM -- that is,
 ## git and GitHub resources
 The links below should help you to learn and use git. If you cannot find an answer to your question here, ask your question by opening a new issue with the 'type:question' label. Be sure to check the [FAQ](https://github.com/ESCOMP/Cam/wiki/git-and-GitHub-FAQ) first!
 * [Getting started with git](https://github.com/ESCOMP/Cam/wiki/git-and-GitHub#getting-started-with-git)
+* [Updating your login to a github token](https://github.com/ESCOMP/CAM/wiki/Updating-your-login-to-a-github-token)
 * [How to set-up your git development environment](https://github.com/ESCOMP/Cam/wiki/git-and-GitHub#how-to-set-up-your-git-development-environment)
 * [Working with clones](https://github.com/ESCOMP/Cam/wiki/git-and-GitHub#working-with-clones)
 * [Updating your branch with cam_development](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub/#updating-your-branch-to-latest-cam_development)
