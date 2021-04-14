@@ -16,6 +16,8 @@ If you are running into either build or run-time errors that you don't understan
 
 The model should still fail, but the information in the logs should be more informative, and may even point you to the exact line of code that has an error.  Please note that if the model fails at run-time this "stack trace" to the problematic line is likely going to be in the `cesm.log.XXXX` file, which is usually located in your case's run directory. 
 
+Finally, if you are using the Intel compiler then you may receive a specific error code associated with your runtime failure.  A description of what that error code means can be found on Intel's [website](https://software.intel.com/content/www/us/en/develop/documentation/fortran-compiler-oneapi-dev-guide-and-reference/top/compiler-reference/error-handling/handling-run-time-errors/list-of-run-time-error-messages.html).
+
 ### 2. Try a different compiler, if possible:
 
 If running with debug flags did not help you track down the issue, then if possible try running with a different fortran compiler, ideally with `DEBUG` still set to `TRUE`.  Often times one compiler will report an error that another compiler may simply ignore, or try to manage on its own.  It might even generate a proper stack trace even if the first compiler failed to do so.
