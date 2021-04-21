@@ -1,6 +1,8 @@
-The standards in this document are largely prescriptive, i.e., they should be followed. Exceptions should be discussed among the SEs and noted in this document.
+The standards in this document are largely prescriptive, i.e., they should be followed. 
+- MUST: Exceptions must be discussed and agreed to by the CAM SEs and noted in this document.
+- SHOULD: Exceptions must be approved by the CAM SEs and documented in the ChangeLog.
 
-While some legacy code will not follow these rules, efforts should be made to improve the code whenever you are working on it (e.g., bug fixes, enhancements).
+While some legacy code will not follow these rules, efforts SHOULD be made to improve the code whenever you are working on it (e.g., bug fixes, enhancements).
 
 ## Python Coding Standards
 
