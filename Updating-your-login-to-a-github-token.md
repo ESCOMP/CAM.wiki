@@ -8,7 +8,7 @@ Github will soon be requiring that you use a github generated token (basically a
 
 1. If you are on a Mac and do not need to use your password, but still got the deprecation message, you may have stored your password in the keychain. 
 To remove an password on Macs:
-Updating credentials from the macOS Keychain - GitHub Docs
+https://docs.github.com/en/github/getting-started-with-github/getting-started-with-git/updating-credentials-from-the-macos-keychain
 2. Create a github password token.  Make sure you copy it to a safe place as they only show it to you once.  https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token
 
 3. Store your credentials on every machine you use github on.  
