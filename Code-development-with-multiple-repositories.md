@@ -1,0 +1,1 @@
+Often, CAM development begins in a CAM external (e.g., [PUMAS](https://github.com/ESCOMP/PUMAS), chemistry, [NCAR CCPP Atmospheric Physics](https://github.com/NCAR/atmospheric_physics))
