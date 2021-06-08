@@ -8,6 +8,7 @@ This section contains the workflows for anyone who is developing CAM -- that is,
 * [How to make/store revisions to your personal CAM repository (GitHub fork)](https://github.com/ESCOMP/Cam/wiki/CAM-Development-Workflow-in-GitHub#how-to-makestore-revisions-to-your-personal-cam-repository-github-fork)
 * [How to submit code changes to be included in ESCOMP/CAM](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub#how-to-submit-code-changes-to-be-included-in-escompcam)
 * [How to remove old or unused branches](https://github.com/ESCOMP/Cam/wiki/CAM-Development-Workflow-in-GitHub#how-to-remove-old-or-unused-branches)
+* [Code development with multiple repositories](https://github.com/ESCOMP/CAM/wiki/Code-development-with-multiple-repositories)
 
 ## git and GitHub resources
 The links below should help you to learn and use git. If you cannot find an answer to your question here, ask your question by opening a new issue with the 'type:question' label. Be sure to check the [FAQ](https://github.com/ESCOMP/Cam/wiki/git-and-GitHub-FAQ) first!
