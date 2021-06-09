@@ -21,9 +21,22 @@ The basic procedure for making the changes is:
 
 ## Setting up a multi-repository sandbox
 
-For the example below, we will make a change to the *popeye* external by updating the *spinach* process. The ID for the GitHub fork will be *OliveOyl*. Before you begin, [make sure you have a personal fork](https://github.com/ESCOMP/Cam/wiki/git-and-GitHub#one-time-github-setup) of both CAM and the external. If the external does not use forks or is not on GitHub, modify those steps as needed. These steps will create a sandbox:
+For the example below, we will make a change to the *Popeye* external by updating the *spinach* process. The ID for the GitHub fork will be *OliveOyl*. Before you begin, [make sure you have a personal fork](https://github.com/ESCOMP/Cam/wiki/git-and-GitHub#one-time-github-setup) of both CAM and the external. If the external does not use forks or is not on GitHub, modify those steps as needed. These steps will create a sandbox:
 
 ```
-git clone https://github.com/OliveOyl/CAM
-
+git clone -o OliveOyl https://github.com/OliveOyl/CAM
+cd CAM
+git remote add ESCOMP https://github.com/ESCOMP/CAM
+git fetch --tags ESCOMP
+git branch update_Popeye ESCOMP/cam_development
+git checkout update_Popeye
+./manage_externals/checkout_externals
+cd src/physics/Popeye
+git remote add OliveOyl https://github.com/OliveOyl/Popeye
+git fetch OliveOyl
+git branch update_spinach origin/development
+git checkout update_spinach
+git push OliveOyl update_spinach
+cd ../../..
 ```
+Next, edit Externals_CAM.cfg to update the *Popeye* external to point to the new branch, *update_spinach*
