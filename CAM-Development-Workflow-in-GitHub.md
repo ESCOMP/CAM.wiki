@@ -21,7 +21,7 @@ If you are an AMP scientist or engineer who needs to create a CAM Github issue, 
 
 # How to make/store revisions to your personal CAM repository (GitHub fork)
 1. You will work on your fork in a clone.
-If you do not already have a fork of ESCOMP/CAM, create one. See [Working with clones](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub#one-time-github-setup) for an example
+If you do not already have a fork of ESCOMP/CAM, create one. See [Working with clones](https://github.com/ESCOMP/Cam/wiki/git-and-GitHub#working-with-clones) for an example
 of the button used to create a fork.
 
 2. If you do not already have a clone, create one:
