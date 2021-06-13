@@ -30,13 +30,24 @@ git remote add ESCOMP https://github.com/ESCOMP/CAM
 git fetch --tags ESCOMP
 git branch update_Popeye ESCOMP/cam_development
 git checkout update_Popeye
+git push -u OliveOyl update_Popeye
 ./manage_externals/checkout_externals
 cd src/physics/Popeye
 git remote add OliveOyl https://github.com/OliveOyl/Popeye
 git fetch OliveOyl
-git branch update_spinach origin/development
-git checkout update_spinach
-git push OliveOyl update_spinach
+git checkout -b update_spinach
+git push -u OliveOyl update_spinach
 cd ../../..
 ```
-Next, edit Externals_CAM.cfg to update the *Popeye* external to point to the new branch, *update_spinach*
+Next, edit Externals_CAM.cfg to update the *Popeye* external to point to the new branch, *update_spinach* on your fork:
+<table>
+<tr><th>Before</th><th>After</th></tr>
+<tr><td>[popeye]</td><td>[popeye]</td></tr>
+<tr><td>tag = popeye_v1.2.3</td><td>branch = update_spinach</td></tr>
+<tr><td>protocol = git</td><td>protocol = git</td></tr>
+<tr><td>repo_url = https://github.com/ESCOMP/Popeye</td><td>repo_url = https://github.com:OliveOyl/Popeye</td></tr>
+<tr><td>required = True</td><td>required = True</td></tr>
+<tr><td>local_path = src/physics/Popeye</td><td>local_path = src/physics/Popeye</td></tr>
+</table>
+
+At this point, you should be ready to continue with [the workflow](#making-a-change-to-a-cam-external) above.
