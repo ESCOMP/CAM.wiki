@@ -45,7 +45,7 @@ Next, edit Externals_CAM.cfg to update the *Popeye* external to point to the new
 <tr><td>[popeye]</td><td>[popeye]</td></tr>
 <tr><td>tag = popeye_v1.2.3</td><td>branch = update_spinach</td></tr>
 <tr><td>protocol = git</td><td>protocol = git</td></tr>
-<tr><td>repo_url = https://github.com/ESCOMP/Popeye</td><td>repo_url = https://github.com:YourGitID/Popeye</td></tr>
+<tr><td>repo_url = https://github.com/ESCOMP/Popeye</td><td>repo_url = https://github.com/YourGitID/Popeye</td></tr>
 <tr><td>required = True</td><td>required = True</td></tr>
 <tr><td>local_path = src/physics/Popeye</td><td>local_path = src/physics/Popeye</td></tr>
 </table>
