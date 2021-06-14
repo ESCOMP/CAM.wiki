@@ -10,7 +10,7 @@ The basic procedure for making the changes is:
 
 1. [Open a CAM issue](https://github.com/ESCOMP/CAM/issues) describing the change to be made
 1. Open an issue for the external (if part of that repository's workflow)
-1. [Set up the sandbox](https://github.com/ESCOMP/CAM/wiki/#setting-up-a-multi-repository-sandbox)
+1. [Set up the sandbox](https://github.com/ESCOMP/CAM/wiki/Code-development-with-multiple-repositories#setting-up-a-multi-repository-sandbox)
 1. Make needed changes to the external(s)
 1. Make related changes to CAM (if needed)
 1. Test changes
@@ -21,22 +21,22 @@ The basic procedure for making the changes is:
 
 ## Setting up a multi-repository sandbox
 
-For the example below, we will make a change to the *Popeye* external by updating the *spinach* process. The ID for the GitHub fork will be *OliveOyl*. Before you begin, [make sure you have a personal fork](https://github.com/ESCOMP/Cam/wiki/git-and-GitHub#one-time-github-setup) of both CAM and the external. If the external does not use forks or is not on GitHub, modify those steps as needed. These steps will create a sandbox:
+For the example below, we will make a change to the *Popeye* external by updating the *spinach* process. The ID for the GitHub fork will be *YourGitID*. Before you begin, [make sure you have a personal fork](https://github.com/ESCOMP/Cam/wiki/git-and-GitHub#one-time-github-setup) of both CAM and the external. If the external does not use forks or is not on GitHub, modify those steps as needed. These steps will create a sandbox:
 
 ```
-git clone -o OliveOyl https://github.com/OliveOyl/CAM
+git clone -o YourGitID https://github.com/YourGitID/CAM
 cd CAM
 git remote add ESCOMP https://github.com/ESCOMP/CAM
 git fetch --tags ESCOMP
 git branch update_Popeye ESCOMP/cam_development
 git checkout update_Popeye
-git push -u OliveOyl update_Popeye
+git push -u YourGitID update_Popeye
 ./manage_externals/checkout_externals
 cd src/physics/Popeye
-git remote add OliveOyl https://github.com/OliveOyl/Popeye
-git fetch OliveOyl
+git remote add YourGitID https://github.com/YourGitID/Popeye
+git fetch YourGitID
 git checkout -b update_spinach
-git push -u OliveOyl update_spinach
+git push -u YourGitID update_spinach
 cd ../../..
 ```
 Next, edit Externals_CAM.cfg to update the *Popeye* external to point to the new branch, *update_spinach* on your fork:
@@ -45,7 +45,7 @@ Next, edit Externals_CAM.cfg to update the *Popeye* external to point to the new
 <tr><td>[popeye]</td><td>[popeye]</td></tr>
 <tr><td>tag = popeye_v1.2.3</td><td>branch = update_spinach</td></tr>
 <tr><td>protocol = git</td><td>protocol = git</td></tr>
-<tr><td>repo_url = https://github.com/ESCOMP/Popeye</td><td>repo_url = https://github.com:OliveOyl/Popeye</td></tr>
+<tr><td>repo_url = https://github.com/ESCOMP/Popeye</td><td>repo_url = https://github.com:YourGitID/Popeye</td></tr>
 <tr><td>required = True</td><td>required = True</td></tr>
 <tr><td>local_path = src/physics/Popeye</td><td>local_path = src/physics/Popeye</td></tr>
 </table>
