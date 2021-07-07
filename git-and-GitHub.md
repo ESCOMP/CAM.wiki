@@ -6,6 +6,7 @@
         - [Required git global configuration settings](#required-git-global-configuration-settings)
         - [Recommended git global configuration settings](#recommended-git-global-configuration-settings)
         - [git tools for Bash](#git-tools-for-bash)
+    - [Updating your login to a GitHub token](https://github.com/ESCOMP/CAM/wiki/Updating-your-login-to-a-github-token)
 * [Working with clones](#working-with-clones)
     - [Create a new clone](#create-a-new-clone)
     - [Checking out a tag or switching to a new tag](#checking-out-a-tag-or-switching-to-a-new-tag)
