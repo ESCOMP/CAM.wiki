@@ -39,6 +39,7 @@ These pylint statements are allowed in your code as long as you follow the guide
 * No trailing spaces
 * All variables of type real must have a specified kind, including literals.  For example, use `1.5_r8`, not `1.5` or `1.5D0`.
 * All modules should include an `implicit none` statement in the preamble (after the `use` statements). Modules routines then do not need this statement.
+* All optional arguments must be passed via keyword (e.g. use `call subroutine(x, optional_y=y)` instead of `call subroutine(x, y)` for the optional variable `optional_y`).
 
 ### SHOULD
 
