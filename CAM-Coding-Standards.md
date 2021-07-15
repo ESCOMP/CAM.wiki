@@ -25,6 +25,8 @@ Most of the rules for python coding are listed in the main .pylintrc (in `<root>
 These pylint statements are allowed in your code as long as you follow the guidelines described below
 * `disable=wrong-import-position`: Sometimes you have to modify the `sys.path` before you can do an import. Disable this warning just before the import but be sure to re-enable it (`enable=wrong-import-position`) right afterwards.
 
+In addition, do not use the tab (\t) character for indentation.
+
 ## Fortran Coding Standards
 
 ### MUST
@@ -37,6 +39,7 @@ These pylint statements are allowed in your code as long as you follow the guide
 * Use `intent` for dummy arguments except for pointers.
 * Functions may _not_ have side effects.
 * No trailing spaces
+* Always use spaces instead of tabs
 * All variables of type real must have a specified kind, including literals.  For example, use `1.5_r8`, not `1.5` or `1.5D0`.
 * All modules should include an `implicit none` statement in the preamble (after the `use` statements). Modules routines then do not need this statement.
 * All optional arguments must be passed via keyword (e.g. use `call subroutine(x, optional_y=y)` instead of `call subroutine(x, y)` for the optional variable `optional_y`).
