@@ -208,6 +208,7 @@ Add the upstream remote, if you have not already done so (see [Adding remotes](h
 
 Merge the specific remote/branch into your branch.  In this example, it is ESCOMP/cam_development
 ```
+git fetch ESCOMP
 git merge ESCOMP/cam_development
 ```
 
