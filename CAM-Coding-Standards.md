@@ -20,12 +20,15 @@ Most of the rules for python coding are listed in the main .pylintrc (in `<root>
 * `max-locals=25`: Allow more local variables (was 15)
 * `max-statements=100`: Allow longer methods / functions (was 50)
 
-**Allowable local pylint pragmas**
+### Allowable local pylint pragmas
 
 These pylint statements are allowed in your code as long as you follow the guidelines described below
 * `disable=wrong-import-position`: Sometimes you have to modify the `sys.path` before you can do an import. Disable this warning just before the import but be sure to re-enable it (`enable=wrong-import-position`) right afterwards.
+* `disable=import-outside-toplevel`: Use this when an `import` is required by the code logic. Try to minimize use of this pragma. Disable this warning just before the import but be sure to re-enable it (`enable=import-outside-toplevel`) right afterwards.
 
-In addition, do not use the tab (\t) character for indentation.
+### Indentation and Style
+* Do not use the tab (\t) character for indentation or for whitespace.
+* No trailing spaces (i.e., no spaces at the end of a line)
 
 ## Fortran Coding Standards
 
@@ -34,14 +37,16 @@ In addition, do not use the tab (\t) character for indentation.
 * No naked `use` statements
 * No continued single-line `if` statements (i.e., all `if` statements should have a `then` if the statement is on more than one line)
 * Every namelist variable in each active namelist group is present in the namelist file. An active namelist group is one which may be read during the current run.
-* All namelist variables except for logical quantities are initialized to invalid values (integer: `-HUGE(1)`, real: `Nan`, character: `'UNSET'`).
+* All namelist variables except for logical quantities are initialized to invalid values (integer: `-HUGE(1)`, real: `NaN`, character: `'UNSET'`).
 * Do not combine statements on a single line (i.e., avoid use of the semi-colon to combine statements).
 * Use `intent` for dummy arguments except for pointers.
 * Functions may _not_ have side effects.
-* No trailing spaces
 * Always use spaces instead of tabs
 * All variables of type real must have a specified kind, including literals.  For example, use `1.5_r8`, not `1.5` or `1.5D0`.
-* All modules should include an `implicit none` statement in the preamble (after the `use` statements). Modules routines then do not need this statement.
+* All character declarations must use Fortran 90+ syntax (e.g., `character(len=*)` or `character(len=CL)`).
+* All variable declarations must use Fortran 90+ syntax (i.e., must include the double colon between the attributes and the variable name).
+* All type and procedure declarations must use Fortran 90+ syntax (i.e., must include the double colon before the type or procedure name).
+* All modules should include an `implicit none` statement in the preamble (after the `use` statements). Module routines then do not need this statement.
 * All optional arguments must be passed via keyword (e.g. use `call subroutine(x, optional_y=y)` instead of `call subroutine(x, y)` for the optional variable `optional_y`).
 
 ### SHOULD
@@ -62,6 +67,7 @@ In addition, do not use the tab (\t) character for indentation.
 ### Indentation and Style
 * *Scoping*: Indentation should follow scope. That is, whenever entering a new scope (e.g., `module`, `subroutine`, `if`, `do`), indent that scope relative to the scoping statement (recommended 3 spaces but each module should at least be self consistent).
 * *Continue lines*: Indent continue lines 5 spaces or align with similar lines in statement.
+* No trailing spaces (i.e., no spaces at the end of a line)
 * Use spaces to ease reading statements (e.g., before and after operators, after commas except in a dimensions list)
 * Include a space after `if`, `else`, `end`, `do`, and `while`.
 * Include a space before and after `::`
