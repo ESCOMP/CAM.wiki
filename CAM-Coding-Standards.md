@@ -28,6 +28,8 @@ These pylint statements are allowed in your code as long as you follow the guide
 
 ### Indentation and Style
 * Do not use the tab (\t) character for indentation or for whitespace.
+* Indentation is 4 spaces
+* Close blocks with a comment line, out-indented to the block beginning (e.g., `# end for`, `# end if`).
 * No trailing spaces (i.e., no spaces at the end of a line)
 
 ## Fortran Coding Standards
