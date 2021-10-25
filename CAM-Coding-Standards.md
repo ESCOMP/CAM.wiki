@@ -32,6 +32,8 @@ These pylint statements are allowed in your code as long as you follow the guide
 * Close blocks with a comment line, out-indented to the block beginning (e.g., `# end for`, `# end if`).
 * No trailing spaces (i.e., no spaces at the end of a line)
 
+See [tips for configuring editors](#tips-for-configuring-editors)
+
 ## Fortran Coding Standards
 
 ### MUST
@@ -75,3 +77,26 @@ These pylint statements are allowed in your code as long as you follow the guide
 * Include a space before and after `::`
 * No space after `only`, i.e., `only:`, not `only :`.
 * When aligning code for readability, commas go immediately after a symbol (no space).
+
+See [tips for configuring editors](#tips-for-configuring-editors)
+
+## Tips for configuring editors
+### emacs (add to your `.emacs` file)
+- To automatically remove trailing spaces whenever you save a file:
+```
+(add-hook 'before-save-hook 'delete-trailing-whitespace)
+```
+- To automatically indent with spaces instead of tabs:
+```
+(setq-default indent-tabs-mode nil)
+```
+- To use 4 spaces for each indent:
+```
+(setq tab-width 4)
+```
+
+### vi (add to your `.vimrc` file)
+- To automatically remove trailing spaces whenever you save a file:
+```
+ autocmd BufWritePre * :%s/\s\+$//e
+```
