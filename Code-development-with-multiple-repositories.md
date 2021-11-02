@@ -1,3 +1,11 @@
+## Contents
+- [Introduction](#introduction)
+- [Making a change to a CAM external](#making-a-change-to-a-cam-external)
+- [Setting up a multi-repository sandbox](#setting-up-a-multi-repository-sandbox)
+- [Updating your sandbox when an external has been updated](#updating-your-sandbox-when-an-external-has-been-updated)
+
+## Introduction
+
 Often, CAM development begins in a CAM external (e.g., [PUMAS](https://github.com/ESCOMP/PUMAS), chemistry, [NCAR CCPP Atmospheric Physics](https://github.com/NCAR/atmospheric_physics)). This development is a bit more complicated than working directly in CAM because multiple pull requests (and sometimes, multiple repositories) are required. There are two basic workflows for handling these situations, make a change in an external and update CAM with a new tag, and make a change both in an external and CAM. The workflow is similar for these two cases. You need the following items:
 
 1. A branch of the external(s) in your fork of the external(s) repository
@@ -51,3 +59,18 @@ Next, edit Externals_CAM.cfg to update the *Popeye* external to point to the new
 </table>
 
 At this point, you should be ready to continue with [the workflow](#making-a-change-to-a-cam-external) above.
+
+## Updating your sandbox when an external has been updated
+
+When an external you are working on has been updated, you will need to merge these changes into your branch. For the steps below, we will again assume you have your sandbox set up as above and will be updating your branch of the `Popeye` external. Someone has just updated project `Popeye` with the new tag, `popeye_v2.1.3`. Follow these steps:
+- First, make sure your branch has no modifications
+    ```
+    git status
+    ```
+    - If your branch shows any modifications, commit them before proceeding. Pushing your commits to your fork is also advised.
+- Fetch the new tag from the main Popeye repository and merge into your branch:
+    ```
+    git fetch --tags origin
+    git merge popeye_v2.1.3
+    ```
+    (note a `rebase` will work as well as a `merge` in this situation).
