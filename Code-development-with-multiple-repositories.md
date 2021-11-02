@@ -65,6 +65,7 @@ At this point, you should be ready to continue with [the workflow](#making-a-cha
 When an external you are working on has been updated, you will need to merge these changes into your branch. For the steps below, we will again assume you have your sandbox set up as above and will be updating your branch of the `Popeye` external. Someone has just updated project `Popeye` with the new tag, `popeye_v2.1.3`. Follow these steps:
 - First, make sure your branch has no modifications
     ```
+    cd src/physics/Popeye
     git status
     ```
     - If your branch shows any modifications, commit them before proceeding. Pushing your commits to your fork is also advised.
@@ -74,3 +75,9 @@ When an external you are working on has been updated, you will need to merge the
     git merge popeye_v2.1.3
     ```
     (note a `rebase` will work as well as a `merge` in this situation).
+
+Finally, note that similar steps will enable you to merge in updates from the main repository. Make sure you are at the top level of your CAM repository and that your sandbox is clean (i.e., using `git status`). Then (to merge in the latest from the `development` branch):
+```
+git fetch ESCOMP
+git merge ESCOMP/development
+```
