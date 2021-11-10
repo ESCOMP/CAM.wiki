@@ -16,7 +16,7 @@ This page contains the standard workflow for development and/or bug fixes for th
 
 3.  If the problem or bug is found to be in need of fixing, then a GitHub issue will be created and added to CAM's issue list, and will remain open and searchable until the problem or bug has been fixed by an NCAR AMP scientist or software engineer.  If you already have the fix or solution on your own personal GitHub fork, then please notify the scientist or engineer so that your fix can be implemented into CAM itself (see "How to make/store revisions to your personal CAM repository" below).
 
-If you are an AMP scientist or engineer who needs to create a CAM Github issue, then instructions for doing so can be found [here](https://github.com/NCAR/CAM/wiki/CAM-Development-Workflow-in-GitHub#adding-an-issue-to-the-cam-git-repository).
+If you are an AMP scientist or engineer who needs to create a CAM Github issue, then instructions for doing so can be found [here](#adding-an-issue-to-the-cam-git-repository).
 
 
 # How to make/store revisions to your personal CAM repository (GitHub fork)
@@ -115,7 +115,7 @@ Note that the master list of CAM tests is in `<CAMROOT>/cime_config/testdefs/tes
 where `<CAM>` is the name of the local directory in which you have cloned your CAM fork.  Once your ChangeLog additions have been made, commit and push the modified ChangeLog back to your fork using the same instructions above for the source code modifications.  Please note that you do not need to run any additional tests, as long as the only file you changed is the ChangeLog itself.
 
 2. Make sure there is an [open issue on ESCOMP/CAM](https://github.com/ESCOMP/CAM/issues) describing the need for your change.
-    - If you are a developer, follow the [instructions for opening a new issue](https://github.com/NCAR/CAM/wiki/CAM-Development-Workflow-in-GitHub#adding-an-issue-to-the-cam-git-repository). If not, contact an AMP scientist or software engineer who can work with you to open an appropriate issue.
+    - If you are a developer, follow the [instructions for opening a new issue](#adding-an-issue-to-the-cam-git-repository). If not, contact an AMP scientist or software engineer who can work with you to open an appropriate issue.
     - Before creating the Pull Request, be sure the issue is up to date.
 
 3. Be sure your code conforms to the [CAM Coding Standards](https://github.com/ESCOMP/CAM/wiki/CAM-Coding-Standards).
@@ -165,7 +165,7 @@ where `<CAM>` is the name of the local directory in which you have cloned your C
 
 9. The CAM SE will then hit the button on GitHub to bring your changes into the CAM GitHub repository.
 
-10.  Finally, if you are an NCAR Software Engineer, and need to bring in code changes to an official CAM branch yourself, then you must follow the [specialized CAM SE workflow](https://github.com/NCAR/CAM/wiki/CAM-SE-Workflows).
+10.  Finally, if you are an NCAR Software Engineer, and need to bring in code changes to an official CAM branch yourself, then you must follow the [specialized CAM SE workflow](https://github.com/ESCOMP/CAM/wiki/CAM-SE-Workflows).
 
 # How to remove old or unused branches
 
@@ -184,3 +184,41 @@ Once your modifications have been merged into the official CAM repo, you may hav
     git push --delete <origin> <branch_name>
 ````
    You can also remove the branch via GitHub's [user interface](https://help.github.com/en/articles/creating-and-deleting-branches-within-your-repository#deleting-a-branch).
+
+# Adding an issue to the CAM git repository:
+
+1.  Go to [CAM's GitHub issues page](https://github.com/ESCOMP/CAM/issues) and search the
+ issue list to make sure your issue doesn't already exist.  This can also be done by goin
+g to the main CAM GitHub page, and then selecting the issues tab:
+
+    [[workflow_images/CAM_issues_tab_circle.png]]
+
+    From there you can either scroll or use the search bar to look through the already existing issu
+es, with numerous different filtering options available. For instance, by not using the `is:open` fi
+lter, you can find out if this issue has been discussed and closed.
+
+2.  If your issue doesn't already exist, then create a new one by clicking on the button:
+
+    [[workflow_images/new_issue_button.png]]
+
+    To the right of the search bar.  From there, add a title, a description of the bug or desired ne
+w feature.
+
+3. Select a project (or projects) for the issue, with the project denoting which branch(es) the issu
+e is associated with.
+    - This is done by clicking the gear icon to the right of the **Projects** list which is to the r
+ight of the issue description section.
+
+4. Add the appropriate labels (e.g., "bug", "enhancement").
+    - This is done by clicking the gear icon to the right of the **Labels** list which is to the rig
+ht of the issue description section.
+
+5. Add an assignee. Unless you already know which CAM SE will be working on this issue, add the CAM
+SE in charge of scheduling (currently Cheryl Craig - github ID cacraigucar) to the issue.
+    - This step is very important as it will be the hand-off of your issue to one of the CAM softwar
+e engineers for it to be added to the integration schedule.
+    - Adding an assignee is done by clicking the gear icon to the right of the **Assignees** list wh
+ich is to the right of the issue title.
+
+6. Once finished, submit the new issue to the CAM issue list (by clicking on the green, "Submit new
+issue" button).
