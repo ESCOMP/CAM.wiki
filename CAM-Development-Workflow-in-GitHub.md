@@ -105,6 +105,7 @@ where `<test_args>` are all the different `create_test` input arguments and flag
 Note that the master list of CAM tests is in `<CAMROOT>/cime_config/testdefs/testlist_cam.xml` and the testmods are in `<CAMROOT>/cime_config/testdefs/testmods_dirs`.
 
 # How to submit code changes to be included in ESCOMP/CAM
+(i.e., opening and managing a Pull Request)
 
 1.  Update the ChangeLog describing the code changes made, as well as the results of the CAM tests.  The ChangeLog itself can be found in your local branch and/or fork here:
 
