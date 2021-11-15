@@ -164,17 +164,17 @@ git remote
 
 **`origin`**
 
-To see the location of the remote repository (`origin` in this case):
+To see the location of the remote repositories in your current directory:
 ```
-git config remote.origin.url
+git remote -v
+```
+You should see something like:
+```
+origin  https://github.com/gituser/CAM (fetch)
+origin  https://github.com/gituser/CAM (push)
 ```
 
-`https://github.com/gituser/CAM`
-
-or to see the location of all of your remotes:
-```
-git remote -vv
-```
+This tells you the "upstream" location from where new code is downloaded (when you run `git fetch origin`) or where code is uploaded (when you run `git push origin <branch>`). Note that most `git` commands are purely local, using only information in the .git directory of your clone. 
 
 You can rename an existing remote:
 ```
