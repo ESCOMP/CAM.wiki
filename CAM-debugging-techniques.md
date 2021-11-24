@@ -28,6 +28,17 @@ The easiest way to change your compiler (when on a supported machine) is to crea
 
 and search for your particular machine's name, which should include a "compilers" line that lists all available compiler options. This command will be located in the same location as `create_newcase`.  Again, please note that these instructions will only work for machines where CAM, [CESM](https://github.com/ESCOMP/CESM), or [CIME](https://github.com/ESMCI/cime) have been properly ported.
 
+### 3. Are your code changes being compiled?
+
+Sometimes, it seems like you make a change to your code but nothing changes in the log or the output. Often, this is because your new code is not being compiled into the model. To check this, find these three pieces of information:
+- In your case directory, look at your `CaseStatus` file. Search from the bottom for the message, "case.build success". Record the date on that line.
+- Record the modification date of the source file you modified (`ls -l <file>`).
+- Also in your case directory, find the source directory (`./xmlquery SRCROOT`).
+
+If the date / time of your source is newer than the date / time in your `CaseStatus`, you may just need to rebuild your case (`./case.build`). Depending on what changes you have made, you might also need to do a full rebuild (`rm -rf bld; ./case.setup --reset; ./case.build`). Make sure you are building the correct code (see next item).
+
+If the CAM root directory containing your modified source does not match the SRCROOT directory, then you are modifying the wrong file (yeah, we've all done that). Either create a case from the right source directory or move your modifications into the `SRCROOT` directory.
+
 ## CAM Snapshot
 
 `cam_snapshot` is a set of routines which will write out all of the fields in `state`, `constituents`, `tend`, `ptend`, `cam_in`, `cam_out` and `pbuf` along with a few fields that are just local to `tphysac` and `tphysbc`. The times that these fields are written out are controlled by the `"cam_snapshot_before"` and `"cam_snapshot_after"` types of variables.  `"cam_snapshot_before"` variables are used to capture the model variables before a particular physics parameterization is called and `"cam_snapshot_after"` is used to capture variables after the parameterization.  `cam_snapshot` is controlled by four namelist variables:
