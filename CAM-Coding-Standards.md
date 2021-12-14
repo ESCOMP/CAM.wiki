@@ -66,6 +66,7 @@ See [tips for configuring editors](#tips-for-configuring-editors)
 * Use symbolic numerical comparison operators (e.g., `==`, `/=`, `<`, `>=`) not old character versions (e.g., `.eq.`).
 * Avoid the use of pointers as dummy arguments (exceptions must be discussed in design or code review)
 * Modules should be default `private`. Public interfaces are declared after the `private` declaration.
+* `private` module interfaces (i.e., subroutines and functions) should be declared private in the module header.
 * Module names should conform to their filename (i.e., the module name should be the filename without the `.F90`).
 
 ### Indentation and Style
