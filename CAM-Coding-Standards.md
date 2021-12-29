@@ -1,8 +1,29 @@
 The standards in this document are largely prescriptive, i.e., they should be followed. 
-- MUST: Exceptions must be discussed and agreed to by the CAM SEs and noted in this document.
-- SHOULD: Exceptions must be approved by the CAM SEs and documented in the ChangeLog.
+- **MUST**: Exceptions must be discussed and agreed to by the CAM SEs and noted in this document.
+- **SHOULD**: Exceptions must be approved by the CAM SEs and documented in the ChangeLog.
+
+Skip to:
+- [General Coding Standards](#general-coding-standards)
+- [Python Coding Standards](#python-coding-standards)
+- [Fortran Coding Standards](#fortran-coding-standards)
+- [Tips for Configuring Editors](#tips-for-configuring-editors)
+
+***
 
 While some legacy code will not follow these rules, efforts SHOULD be made to improve the code whenever you are working on it (e.g., bug fixes, enhancements).
+
+## General Coding Standards
+
+### MUST
+* Always use spaces instead of tabs
+* No trailing spaces (i.e., no spaces at the end of a line)
+
+See [tips for configuring editors](#tips-for-configuring-editors)
+
+### SHOULD
+* Use comments to explain the purpose of the following code and/or include any important but non-obvious information. When working with code, always check the comments to make sure they are still correct and useful.
+* Do not use comments to 'save code for later in case it might be useful'.
+* Do not include a comment that merely restates the following code logic (e.g., 'Loop over variables')
 
 ## Python Coding Standards
 
@@ -30,22 +51,16 @@ These pylint statements are allowed in your code as long as you follow the guide
 * Do not use the tab (\t) character for indentation or for whitespace.
 * Indentation is 4 spaces
 * Close blocks with a comment line, out-indented to the block beginning (e.g., `# end for`, `# end if`).
-* No trailing spaces (i.e., no spaces at the end of a line)
-
-See [tips for configuring editors](#tips-for-configuring-editors)
 
 ## Fortran Coding Standards
-
 ### MUST
-
 * No naked `use` statements
 * No continued single-line `if` statements (i.e., all `if` statements should have a `then` if the statement is on more than one line)
 * Every namelist variable in each active namelist group is present in the namelist file. An active namelist group is one which may be read during the current run.
 * All namelist variables except for logical quantities are initialized to invalid values (integer: `-HUGE(1)`, real: `NaN`, character: `'UNSET'`).
+* Functions may _not_ have side effects.
 * Do not combine statements on a single line (i.e., avoid use of the semi-colon to combine statements).
 * Use `intent` for dummy arguments except for pointers.
-* Functions may _not_ have side effects.
-* Always use spaces instead of tabs
 * All variables of type real must have a specified kind, including literals.  For example, use `1.5_r8`, not `1.5` or `1.5D0`.
 * All character declarations must use Fortran 90+ syntax (e.g., `character(len=*)` or `character(len=CL)`).
 * All variable declarations must use Fortran 90+ syntax (i.e., must include the double colon between the attributes and the variable name).
@@ -54,13 +69,10 @@ See [tips for configuring editors](#tips-for-configuring-editors)
 * All optional arguments must be passed via keyword (e.g. use `call subroutine(x, optional_y=y)` instead of `call subroutine(x, y)` for the optional variable `optional_y`).
 
 ### SHOULD
-
 * Avoid use of preprocessor directives (e.g., `#if`, `#ifdef`). Always try for runtime variable logic instead.
 * Keep formula statements relatively short. Use temporary variables to break long formulas into easier-to-read sections.
 * Use subroutines to avoid repeated (cut and paste) code logic.
 * Avoid side effects in subroutines. Pass variables to routines instead of 'using' them from elsewhere.
-* Use comments to explain what you are doing (logic). When working with code, always check the comments to make sure they are still correct and useful.
-* Do not use comments to 'save code for later in case it might be useful'.
 * List dummy arguments one per line, however, related items may be grouped.
 * Dummy argument order should match the order in the argument list.
 * Use symbolic numerical comparison operators (e.g., `==`, `/=`, `<`, `>=`) not old character versions (e.g., `.eq.`).
@@ -72,14 +84,11 @@ See [tips for configuring editors](#tips-for-configuring-editors)
 ### Indentation and Style
 * *Scoping*: Indentation should follow scope. That is, whenever entering a new scope (e.g., `module`, `subroutine`, `if`, `do`), indent that scope relative to the scoping statement (recommended 3 spaces but each module should at least be self consistent).
 * *Continue lines*: Indent continue lines 5 spaces or align with similar lines in statement.
-* No trailing spaces (i.e., no spaces at the end of a line)
 * Use spaces to ease reading statements (e.g., before and after operators, after commas except in a dimensions list)
 * Include a space after `if`, `else`, `end`, `do`, and `while`.
 * Include a space before and after `::`
 * No space after `only`, i.e., `only:`, not `only :`.
 * When aligning code for readability, commas go immediately after a symbol (no space).
-
-See [tips for configuring editors](#tips-for-configuring-editors)
 
 ## Tips for configuring editors
 ### emacs (add to your `.emacs` file)
