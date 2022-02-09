@@ -1,6 +1,19 @@
 ## CAM documentation
 * [CAM Documentation](https://ncar.github.io/CAM/doc/build/html/index.html)
 * [Atmosphere Model Working Group (AMWG)](https://www.cesm.ucar.edu/working_groups/Atmosphere/)
+### Scientifically-Supported Compsets
+<table>
+<tr><th colspan=2>aux_cam</th><th colspan=2>prealpha</th><th colspan=2>prebeta</th><th colspan=2>untested</th></tr>
+<tr><th>Compset</th><th>Resolution</th><th>Compset</th><th>Resolution</th><th>Compset</th><th>Resolution</th><th>Compset</th><th>Resolution</th></tr>
+<tr><td>F2000climo</td><td>f09_f09_mg17</td><td>FHIST</td><td>f09_f09_mg17</td><td>FDABIP04</td><td>T85z30_T85_mg17</td><td>FWsc2010climo</td><td>f09_f09_mg17</td></tr>
+<tr><td>FSCAM</td><td>T42_T42</td><td>FWsc1850</td><td>f09_f09_mg17</td><td>FDABIP04</td><td>T85z60_T85_mg17</td><td>FCSCAM*</td><td>T42_T42</td></tr>
+<tr><td>QPC6</td><td>f19_f19_mg17</td><td>FWscHIST</td><td>f09_f09_mg17</td><td>FHS94</td><td>T85z30_T85_mg17</td><td>FWsc2000climo*</td><td>f09_f09_mg17</td></tr>
+<tr><td>QSC6</td><td>f09_f09_mg17</td><td>FHS94</td><td>T42z30_T42_mg17</td><td>FHS94</td><td>T85z60_T85_mg17</td><td></td><td></td></tr>
+<tr><td>FWHIST</td><td>f09_f09_mg17</td><td></td><td></td><td>QPC6</td><td>f09_f09_mg17</td><td></td><td></td></tr>
+<tr><td>FW1850</td><td>f09_f09_mg17</td><td></td><td></td><td>QSC6</td><td>f19_f19_mg17</td><td></td><td></td></tr>
+<tr><td>FDABIP04</td><td>T42z30_T42_mg17</td><td></td><td></td><td>FWHIST_BGC</td><td>f09_f09_mg17</td><td></td><td></td></tr>
+</table>
+*no resolutions tested for this compset
 
 ## ESCOMP/CAM code development:
 This section contains the workflows for anyone who is developing CAM -- that is, making any change to the CAM code, build method, or configuration.
