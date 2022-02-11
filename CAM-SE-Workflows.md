@@ -101,7 +101,9 @@ NOTE -- The steps above have more details in the steps below.
 
 where `#XXX` is the PR number, `<username>` is your Github username, and `<branch_name>` is the name of the branch that contains the modifications.  Please do **NOT** edit this title, as automated scripts depend on the text within the title in order to function properly.  However, you can add anything you want in the comment box below the title.
 
-19. Store the baselines on both cheyenne and izumi (run archive_baseline.sh)  Use CESM_TESTDIR to identify the location of your testing directory. 
+19. [Create a new tag](#make-a-cam-tag)
+
+20. Store the baselines on both cheyenne and izumi (run archive_baseline.sh)  Use CESM_TESTDIR to identify the location of your testing directory. 
 
 On izumi:
 
@@ -112,9 +114,6 @@ On izumi:
 On cheyenne:
 
 * env CESM_TESTDIR=/glade/scratch/YourName/aux_cam_yyyymmddsssss ./archive_baseline.sh cam6_3_XXX
-
-
-20. Create a new tag 
 
 21. Add the tag to the appropriate location on the CESM "plans" page (https://csegweb.cgd.ucar.edu/testdb/cgi-bin/tagList.cgi), if necessary.
   * Determine where the tag should be placed (which upcoming tag it should go in).  If you have questions on the proper tag, contact Chris Fischer (fischer@ucar.edu) or Cheryl Craig (cacraig@ucar.edu) and they can advise you with the appropriate tag.
