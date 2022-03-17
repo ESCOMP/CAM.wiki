@@ -107,7 +107,7 @@ where `#XXX` is the PR number, `<username>` is your Github username, and `<branc
 
 On izumi:
 
-* env CESM_TESTDIR=/scratch/cluster/YourName/aux_cam_pgi_yyyymmddsssss CAM_FC=PGI ./archive_baseline.sh cam6_3_XXX
+* env CESM_TESTDIR=/scratch/cluster/YourName/aux_cam_gnu_yyyymmddsssss CAM_FC=GNU ./archive_baseline.sh cam6_3_XXX
 
 * env CESM_TESTDIR=/scratch/cluster/YourName/aux_cam_nag_yyyymmddsssss CAM_FC=NAG ./archive_baseline.sh cam6_3_XXX
 
@@ -128,9 +128,9 @@ On cheyenne:
 
 ## Run CAM tests
   Make sure that you have merged your branch up to the HEAD of the cam_development or release branch prior to running tests. Rerun manage_externals/checkout_externals if any Externals config files have changed. If your branch is behind, merge in your testing sandbox but do not push the merge commit back to your GitHub remote. 
-* On Izumi: Run `<root>/test/system/test_driver.sh` with `CAM_FC=pgi` and `CAM_FC=nag` and `BL_TESTDIR=/fs/cgd/csm/models/atm/cam/pretag_bl/XXXX` (where XXXX is the name of the previous baseline)
+* On Izumi: Run `<root>/test/system/test_driver.sh` with `CAM_FC=gnu` and `CAM_FC=nag` and `BL_TESTDIR=/fs/cgd/csm/models/atm/cam/pretag_bl/XXXX` (where XXXX is the name of the previous baseline)
    * `env BL_TESTDIR=/fs/cgd/csm/models/atm/cam/pretag_bl/XXXX_nag CAM_FC=NAG ./test_driver.sh -f`
-   * `env BL_TESTDIR=/fs/cgd/csm/models/atm/cam/pretag_bl/XXXX_pgi CAM_FC=PGI ./test_driver.sh -f`
+   * `env BL_TESTDIR=/fs/cgd/csm/models/atm/cam/pretag_bl/XXXX_gnu CAM_FC=GNU ./test_driver.sh -f`
 * On Cheyenne: Run `<root>/test/system/test_driver.sh` (on cheyenne the command defaults to intel) and `BL_TESTDIR=/glade/p/cesm/amwg/cesm_baselines/XXXX` (where XXXX is the name of the previous baseline)
    * `env BL_TESTDIR=/glade/p/cesm/amwg/cesm_baselines/XXXX ./test_driver.sh -f`
 * Review tests (note the ONLY tests which are allowed to fail are ones expected due to changes in the commit and every one will need to be documented in the ChangeLog)
