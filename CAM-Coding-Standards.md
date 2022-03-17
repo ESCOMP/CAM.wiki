@@ -58,7 +58,7 @@ These pylint statements are allowed in your code as long as you follow the guide
 * No continued single-line `if` statements (i.e., all `if` statements should have a `then` if the statement is on more than one line)
 * Every namelist variable in each active namelist group is present in the namelist file. An active namelist group is one which may be read during the current run.
 * All namelist variables except for logical quantities are initialized to invalid values (integer: `-HUGE(1)`, real: `NaN`, character: `'UNSET'`).
-* Functions may _not_ have side effects.
+* Functions may _not_ have side effects, and should include the `pure` keyword.
 * Do not combine statements on a single line (i.e., avoid use of the semi-colon to combine statements).
 * Use `intent` for dummy arguments except for pointers.
 * All variables of type real must have a specified kind, including literals.  For example, use `1.5_r8`, not `1.5` or `1.5D0`.
@@ -72,7 +72,8 @@ These pylint statements are allowed in your code as long as you follow the guide
 * Avoid use of preprocessor directives (e.g., `#if`, `#ifdef`). Always try for runtime variable logic instead.
 * Keep formula statements relatively short. Use temporary variables to break long formulas into easier-to-read sections.
 * Use subroutines to avoid repeated (cut and paste) code logic.
-* Avoid side effects in subroutines. Pass variables to routines instead of 'using' them from elsewhere.
+* Avoid side effects in subroutines. Pass variables to routines instead of 'using' them from elsewhere.  
+* Use the `pure` keyword if a subroutine has no side effects.
 * List dummy arguments one per line, however, related items may be grouped.
 * Dummy argument order should match the order in the argument list.
 * Use symbolic numerical comparison operators (e.g., `==`, `/=`, `<`, `>=`) not old character versions (e.g., `.eq.`).
