@@ -7,6 +7,7 @@ Note that this is not a page about using parallel debuggers since availability i
 - [Stopping the model](#stopping-the-model)
 - [cam_pio_dump_field](#cam_pio_dump_field)
 - [pbuf_dump_pbuf](#pbuf_dump_pbuf)
+- [Weird Error Messages](#weird-error-messages)
 
 ## First Steps
 
@@ -93,7 +94,7 @@ or
 ## `cam_pio_dump_field`
 
 `cam_pio_dump_field` is a function which immediately writes a NetCDF file with information from a field. For example:
-``
+```
    call cam_pio_dump_field('CLD', 1, pcols, 1, pver, cld)
 ```
 will write the field, `cld`, to a file called `CLD_dump_<##>.nc` where `<##>` is a number starting at one and increasing as this call is repeated. The file simply contains the contents as a 3-dimensional array where the first two dimensions are given by the bounds (`1:pcols` and `1:pver`) and the third dimension is the MPI task number (`1:npes`).
@@ -111,3 +112,14 @@ pbuf_dump_pbuf(pbuf2d, name, num)
 where `pbuf2d` is the full pbuf, `name` is an optional name to be added to each filename, and `num` is an optional integer to be added to each filename.
 
 `pbuf_dump_pbuf` then writes a NetCDF file for each field in the pbuf for this run. The file format is the same for `cam_pio_dump_field` (see above).
+
+## Weird Error Messages
+
+### `Invalid argument  - setClock timeStep=10800s is not a divisor of runDuration=16200s`
+
+This is a common problem with short runs. This error message is a hint that there is a timing mismatch.
+The source is often that by default, the runoff model and/or the land ice model is running much less frequently than the atmosphere and the run length is not an integral multiple of the slowest component model.
+
+The solution is to choose a run length that allows an integer number of component runs for every component (e.g., `./xmlchange STOP_OPTION=nsteps,STOP_N=48` when the atmosphere timestep is 30 minutes) or turn up the run frequency of the other components (`./xmlchange ROF_NCPL=48,GLC_NCPL=48`).
+
+BTW, an easy way to get a snapshot of the various run frequencies is `./xmlquery --partial NCPL`.
