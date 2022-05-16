@@ -123,3 +123,11 @@ The source is often that by default, the runoff model and/or the land ice model 
 The solution is to choose a run length that allows an integer number of component runs for every component (e.g., `./xmlchange STOP_OPTION=nsteps,STOP_N=48` when the atmosphere timestep is 30 minutes) or turn up the run frequency of the other components (`./xmlchange ROF_NCPL=48,GLC_NCPL=48`).
 
 BTW, an easy way to get a snapshot of the various run frequencies is `./xmlquery --partial NCPL`.
+
+### ERROR: Error gathering provenance information from manage_externals.
+```
+manage_externals error message: ERROR:root:SVN returned invalid XML message
+```
+This usually happens when running `case.submit`
+
+The problem is usually a communication issue with the CGD svn server and the fix is to remote the entry for `chem_proc` from Externals_CAM.cfg
