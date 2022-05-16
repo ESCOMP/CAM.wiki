@@ -61,7 +61,7 @@ These pylint statements are allowed in your code as long as you follow the guide
 * Functions may _not_ have side effects, and should include the `pure` keyword.
 * Do not combine statements on a single line (i.e., avoid use of the semi-colon to combine statements).
 * Use `intent` for dummy arguments except for pointers.
-* All variables of type real must have a specified kind, including literals.  For example, use `1.5_r8`, not `1.5` or `1.5D0`.
+* All variables of type real must have a specified kind, including literals.  For example, use `1.5_r8`, not `1.5` or `1.5D0`. Literals must also include the decimal point.
 * All character declarations must use Fortran 90+ syntax (e.g., `character(len=*)` or `character(len=CL)`).
 * All variable declarations must use Fortran 90+ syntax (i.e., must include the double colon between the attributes and the variable name).
 * All type and procedure declarations must use Fortran 90+ syntax (i.e., must include the double colon before the type or procedure name).
