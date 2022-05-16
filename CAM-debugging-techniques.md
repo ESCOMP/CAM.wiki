@@ -130,4 +130,4 @@ manage_externals error message: ERROR:root:SVN returned invalid XML message
 ```
 This usually happens when running `case.submit`
 
-The problem is usually a communication issue with the CGD svn server and the fix is to remote the entry for `chem_proc` from Externals_CAM.cfg
+The problem is usually a communication issue with the CGD svn server and the fix is to remove the entry for `chem_proc` from Externals_CAM.cfg
