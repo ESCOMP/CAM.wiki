@@ -67,6 +67,9 @@ These pylint statements are allowed in your code as long as you follow the guide
 * All type and procedure declarations must use Fortran 90+ syntax (i.e., must include the double colon before the type or procedure name).
 * All modules should include an `implicit none` statement in the preamble (after the `use` statements). Module routines then do not need this statement.
 * All optional arguments must be passed via keyword (e.g. use `call subroutine(x, optional_y=y)` instead of `call subroutine(x, y)` for the optional variable `optional_y`).
+* Initialize local (non-paramter) variables in subroutines and functions at the top of the executable code, NOT on a variable declaration lines.
+    - Initializing a local variable on a declaration line invokes the `SAVE` attribute and is not thread safe.
+    - Local pointer variables MUST be initialized before other (non-initialization) statements. By default, use the `nullify` statement.
 
 ### SHOULD
 * Avoid use of preprocessor directives (e.g., `#if`, `#ifdef`). Always try for runtime variable logic instead.
