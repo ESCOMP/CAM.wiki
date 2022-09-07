@@ -103,6 +103,18 @@ git config --global push.default nothing
 ```
 This can help prevent you from accidentally pushing work to the wrong repository.
 
+### Configuring git on shared machines
+
+If using git on shared resources, such as on the login nodes for CISL machines, then one may find their git commands being killed by sys admins due to git spawning too many threads and thus blocking (or at least slowing down) other users.  To avoid this situation, you can limit the number of threads git spawns for various activities by setting the following git config variables:
+
+```
+git config --global --add index.threads 8
+git config --global --add grep.threads 8
+git config --global --add pack.threads 8
+```  
+
+Please note that a limit of 8 threads was chosen specifically for CISL machines.  If you are using a separate shared system you may find it beneficial to choose a different thread limit.
+
 ### git tools for Bash
 There are two helpful things you can do to streamline your use of git if you use the bash shell. These are completely optional, but improve your git experience. These are documented in the appendix of the excellent [Pro Git](https://git-scm.com/book/en/v2/Appendix-A%3A-Git-in-Other-Environments-Git-in-Bash) book.
 
