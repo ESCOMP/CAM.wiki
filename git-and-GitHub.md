@@ -5,6 +5,7 @@
     - [Set up git environment on new machine](#set-up-git-environment-on-new-machine)
         - [Required git global configuration settings](#required-git-global-configuration-settings)
         - [Recommended git global configuration settings](#recommended-git-global-configuration-settings)
+        - [Configuring git on shared machines](#configuring-git-on-shared-machines)
         - [git tools for Bash](#git-tools-for-bash)
     - [Updating your login to a GitHub token](https://github.com/ESCOMP/CAM/wiki/Updating-your-login-to-a-github-token)
 * [Working with clones](#working-with-clones)
