@@ -1,6 +1,6 @@
 ## CAM documentation
 * [CAM Documentation](https://ncar.github.io/CAM/doc/build/html/index.html)
-* [Atmosphere Model Working Group (AMWG)](https://www.cesm.ucar.edu/working_groups/Atmosphere/)
+* [Atmosphere Model Working Group (AMWG)](https://www.cesm.ucar.edu/working-groups/atmosphere/)
 * [CAM Testing](https://github.com/ESCOMP/CAM/wiki/CAM-Testing)
 
 ## ESCOMP/CAM code development:
