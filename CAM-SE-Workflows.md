@@ -80,6 +80,8 @@ NOTE -- The steps above have more details in the steps below.
         * Recognize that once a review is requested, these are the next potential tags, so be sure to act quickly on the review and re-review requests.
         * If you do not have time to fill the review request, or do not feel you have the necessary expertise, you may remove yourself from the reviewers list. Note the reason for your decision in the PR conversation section.
         * There needs to be at least two approved reviews for a PR so not everyone can abstain from a requested review.
+        * Only "Approve" a PR if the code can go in as-is with no changes.  Otherwise please select either "Comment" or "Request changes" when leaving a 
+          review.
 
 14. Make requested changes to your personal branch (following the above instructions for modifying your fork).
 
