@@ -26,6 +26,8 @@ This page describes the process once a scientist has indicated on their issue th
 
    b. You issue a PR back to their branch in the PR - you create a branch in your fork using their branch in the PR and when edits are complete you issue a PR back to their branch.
 
+   c. You work exclusively in a branch on your fork (the merge request will come from you fork/branch).  In this case make sure you add the text "Closes #XXX" where XXX is the number of the PR in the scientist's branch.
+
 2. Perform necessary cleanup (if any needed) prior to requesting additional CAM SE reviewers. In particular, you should [update your branch to the head of the PR target](https://github.com/NCAR/CAM/wiki/CAM-SE-Workflows#update-development-branch-from-cam_development-or-release-branch) (cam_development or release branch).
 
 3. Consider if a new CAM regression test needs to be added.  If so, discuss with the scientist about getting an appropriate test or modifying an existing test.
