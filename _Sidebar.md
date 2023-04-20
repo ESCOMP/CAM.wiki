@@ -15,3 +15,4 @@
 * [CAM Coding Standards](https://github.com/ESCOMP/CAM/wiki/CAM-Coding-Standards)
     * [Fortran](https://github.com/ESCOMP/CAM/wiki/CAM-Coding-Standards#fortran-coding-standards)
     * [Python](https://github.com/ESCOMP/CAM/wiki/CAM-Coding-Standards#python-coding-standards)
+* [CAM debugging techniques](https://github.com/ESCOMP/CAM/wiki/CAM-debugging-techniques)
