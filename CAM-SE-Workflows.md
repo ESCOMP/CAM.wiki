@@ -93,13 +93,13 @@ NOTE -- The steps above have more details in the steps below.
     * If multiple people are involved in a conversation, the original poster _may_ explicitly pass off responsibility for the issue to another reviewer (flag them in the conversation).
     * All issues (conversations) _should_ be resolved before a PR is merged.
 
-17. When all reviewers have approved the PR, you will need to receive notice that your commit is next in line from the scheduler (currently Cheryl Craig, and Steve Goldhaber usually fills in when she is out).  At this point, you need to:
+17. When all reviewers have approved the PR, you will need to receive notice that your commit is next in line from the scheduler (currently Cheryl Craig, and Jesse Nusbaumer or Courtney Peverley usually fill in when she is out).  At this point, you need to:
      * Make sure that your code is current with the head of the branch to which you are committing
      * Rerun manage_externals/checkout_externals if any External config files have changed
      * Run all the tests with this code base
      * Update the ChangeLog filling in the testing results and the tag name that you've been given
 
-18. At this point, your code may be merged with the appropriate upstream branch (e.g. "cam_development").  When you click the "merge" button, a dialog box will pop up with a title that will like this:
+18. If this is your first time making a tag, please check with the person who gave you your tag number that you have completed all of the steps prior to pushing the "merge" button.  At this point, your code may be merged with the appropriate upstream branch (e.g. "cam_development").  When you click the "merge" button, a dialog box will pop up with a title that will like this:
 
 `Merge pull request #XXX from <username>/<branch_name>`
 
