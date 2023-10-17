@@ -1,7 +1,7 @@
 This page contains the standard workflow for development and/or bug fixes for the NCAR Community Atmosphere Model (CAM) using Github.
 
 # Contents
-- [**How to notify NCAR of a problem or bug in CAM**](#how-to-notify-ncar-of-a-problem-or-bug-in-cam)
+- [**How to notify NCAR of a problem or bug in CAM or to ask a question**](#how-to-notify-ncar-of-a-problem-or-bug-in-cam)
 - [**How to make/store revisions to your personal CAM repository**](#how-to-makestore-revisions-to-your-personal-cam-repository-github-fork)
 - [**How to submit code changes to be included in ESCOMP/CAM**](#how-to-submit-code-changes-to-be-included-in-escompcam)
 - [**How to remove old or unused branches**](#how-to-remove-old-or-unused-branches)
@@ -9,7 +9,7 @@ This page contains the standard workflow for development and/or bug fixes for th
 ## This page is a work in progress, and will likely be edited frequently over the next several weeks/months.
  Please use any recommendations here with caution until the workflow is finalized and becomes "official".
 
-# How to notify NCAR of a problem, bug, or to request a new feature in CAM
+# How to notify NCAR of a problem, bug, ask a question or to request a new feature in CAM
 1.  First, search the [DiscussCESM forums](https://bb.cgd.ucar.edu/) to see if your problem has already been mentioned, and if a useful answer has been provided.
 
 2.  If the problem or bug hasn't been noted on the forums, then create a new topic and describe the problem or bug there.  If the problem has already been described in the forums, but hasn't received a useful answer, then please add a post to that topic indicating that you also ran into this particular problem.  Both of these options will require you to either log-in to the forums, or to register if you don't already have an account.
