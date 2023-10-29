@@ -32,7 +32,7 @@ This page describes the process once a scientist has indicated on their issue th
 
 3. Consider if a new CAM regression test needs to be added.  If so, discuss with the scientist about getting an appropriate test or modifying an existing test.
 
-4. [Run the CAM Tests](https://github.com/NCAR/CAM/wiki/CAM-SE-Workflows#run-cam-tests)
+4. [Run the CAM Tests](https://github.com/ESCOMP/CAM/wiki/CAM-SE-Workflows#run-cam-tests)
 
 5. Get the final edits back into the scientist's PR
 
