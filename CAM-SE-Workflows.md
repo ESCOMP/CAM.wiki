@@ -135,8 +135,8 @@ On cheyenne:
 * On Izumi: Run `<root>/test/system/test_driver.sh` with `CAM_FC=gnu` and `CAM_FC=nag` and `BL_TESTDIR=/fs/cgd/csm/models/atm/cam/pretag_bl/XXXX` (where XXXX is the name of the previous baseline)
    * `env BL_TESTDIR=/fs/cgd/csm/models/atm/cam/pretag_bl/XXXX_nag CAM_FC=NAG ./test_driver.sh -f`
    * `env BL_TESTDIR=/fs/cgd/csm/models/atm/cam/pretag_bl/XXXX_gnu CAM_FC=GNU ./test_driver.sh -f`
-* On Cheyenne: Run `<root>/test/system/test_driver.sh` (on cheyenne the command defaults to intel) and `BL_TESTDIR=/glade/campaign/cesm/amwg/cesm_baselines/XXXX` (where XXXX is the name of the previous baseline)
-   * `env BL_TESTDIR=/glade/campaign/cesm/amwg/cesm_baselines/XXXX ./test_driver.sh -f`
+* On Cheyenne: Run `<root>/test/system/test_driver.sh` (on cheyenne the command defaults to intel) and `BL_TESTDIR=/glade/p/cesm/amwg/cesm_baselines/XXXX` (where XXXX is the name of the previous baseline)
+   * `env BL_TESTDIR=/glade/p/cesm/amwg/cesm_baselines/XXXX ./test_driver.sh -f`
 * Review tests (note the ONLY tests which are allowed to fail are ones expected due to changes in the commit and every one will need to be documented in the ChangeLog)
    * For CESM tests, look in the aux_cam_zzz_yyyymmddsssss.log file for the --test-root location.  cd to the test-root directory and run the cs.status.aux_cam_zzz_yyyymmddsssss command.  It is useful to run grep to find the lines of interest.  For example to remove all the lines with PASS (to more easily see the anomalies) run `./cs.status.aux_cam_zzz_yyyymmddsssss | grep -v PASS`.
    * Be sure to look in aux_cam_nag_yyyymmmddsssss.log file for the output of the TR8 and TGIT tests. Fix any errors listed there.
