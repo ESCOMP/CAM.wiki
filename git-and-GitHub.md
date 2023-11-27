@@ -23,7 +23,7 @@
  - Need an introduction to version control along with git and GitHub? Try [Git and GitHub for Poets](https://www.youtube.com/watch?v=BCQHnlnPusY), a Youtube series
 - For a glossary of common terms used in git and GitHub documentation, see the [GitHub glossary](https://help.github.com/en/articles/github-glossary).
 - [GitHub's Git Handbook](https://guides.github.com/introduction/git-handbook/) offers a brief overview of git and GitHub, including example workflows and links to more in-depth resources.
-- Software Carpentry offers a [hands-on introduction to git](http://swcarpentry.github.io/git-novice/).
+- Software Carpentry offers a [hands-on introduction to git](https://swcarpentry.github.io/git-novice/).
 - A highly-regarded, comprehensive git reference is the book Pro Git (available as a [book](https://www.boulderbookstore.net/book/9781484200773) or a [free pdf](https://git-scm.com/book)).
    - The first three chapters of Pro Git, along with sections 6.1 and 6.2 on GitHub, are particularly useful if you're getting started with git. [1]
    - The site also contains [links](https://git-scm.com/doc) to git reference pages along with introductory videos on git.
@@ -86,7 +86,7 @@ You can set which editor to use for log messages, etc., with:
 ```
 git config --global core.editor <editor of your choice: emacs, vi, vim, etc>
 ```
-(See [http://swcarpentry.github.io/git-novice/02-setup](http://swcarpentry.github.io/git-novice/02-setup/) for specific settings to use for many common editor choices.)
+(See [http://swcarpentry.github.io/git-novice/02-setup](https://swcarpentry.github.io/git-novice/02-setup.html) for specific settings to use for many common editor choices.)
 
 The following setting generates better patches than the default:
 ```
