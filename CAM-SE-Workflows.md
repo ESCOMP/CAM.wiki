@@ -159,6 +159,7 @@ On derecho:
             * ./case.setup --reset
             * ./case.build
             * ./case.submit
+        * **WARNING:**  Re-doing tests this way can cause `archive_baseline.sh` to fail.  So once you are sure that all tests have been fixed using this method, please run the entire test suite again from the beginning (not with `--rerun-cesm`) in order to allow for correct baseline archiving.
 * Fix any errors and/or document expected fails
 * Make a science run, if is is required (e.g., for answer changing updates or for new tests)
 
