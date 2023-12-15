@@ -4,6 +4,7 @@ This page contains the standard workflow for development and/or bug fixes for th
 - [**How to notify NCAR of a problem or bug in CAM or to ask a question**](#how-to-notify-ncar-of-a-problem-or-bug-in-cam)
 - [**How to make/store revisions to your personal CAM repository**](#how-to-makestore-revisions-to-your-personal-cam-repository-github-fork)
 - [**How to submit code changes to be included in ESCOMP/CAM**](#how-to-submit-code-changes-to-be-included-in-escompcam)
+- [**How to add a new physics parameterization to CAM**](#how-to-add-a-new-physics-parameterization-to-cam)
 - [**How to remove old or unused branches**](#how-to-remove-old-or-unused-branches)
 
 ## This page is a work in progress, and will likely be edited frequently over the next several weeks/months.
@@ -20,6 +21,9 @@ If you are an AMP scientist or engineer who needs to create a CAM Github issue, 
 
 
 # How to make/store revisions to your personal CAM repository (GitHub fork)
+
+NOTE:  If you are developing a new physics parameterization, then please make sure to follow the instructions listed in the [section below](#how-to-add-a-new-physics-parameterization-to-cam).
+
 1. You will work on your fork in a clone.
 If you do not already have a fork of ESCOMP/CAM, create one. See [Working with clones](https://github.com/ESCOMP/Cam/wiki/git-and-GitHub#working-with-clones) for an example
 of the button used to create a fork.
