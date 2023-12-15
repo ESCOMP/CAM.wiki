@@ -168,6 +168,20 @@ where `<CAM>` is the name of the local directory in which you have cloned your C
 
 10.  Finally, if you are an NCAR Software Engineer, and need to bring in code changes to an official CAM branch yourself, then you must follow the [specialized CAM SE workflow](https://github.com/ESCOMP/CAM/wiki/CAM-SE-Workflows).
 
+# How to add a new physics parameterization to CAM
+
+CAM is currently converting its physics parameterizations to be CCPP compliant, which means if you are interested in adding a new physics process to the model there are an extra set of instructions to follow in order to ease this conversion effort.  The extra steps are as follows:
+
+1.  Make sure your physics parameterization is split into the following set of subroutines:
+
+2.  Along with the issue in ESCOMP/CAM, also add an issue to [ESCOMP/atmospheric_physics](https://github.com/ESCOMP/atmospheric_physics).
+
+3.  Create a fork of ESCOMP/atmospheric_physics, and then create a new branch in your fork where you'll add the physics parameterization subroutines you created in step 1.  Once that branch has been successfully pushed to your fork with the relevant changes then please open a PR to ESCOMP/atmospheric_physics using that branch.
+
+4.  Add the code in your fork/branch of CAM that is needed to appropriately use the new physics subroutines in your fork/branch of atmospheric_physics.  This will require you to update the `Externals_CAM.cfg` file in CAM to make sure the "atmos_phys" external is pointing to the branch on your fork.  Once this is done open a second PR to ESCOMP/CAM.
+
+If you are unclear about how to actually do any of these specific steps, please read the sections above, and note that all of the same steps that are listed for ESCOMP/CAM can also be done in ESCOMP/atmospheric_physics.
+
 # How to remove old or unused branches
 
 Once your modifications have been merged into the official CAM repo, you may have no more use for the local fork branch created to develop those modifications.  In that case, you can remove the branch both from your local cloned repo and your GitHub CAM fork:
