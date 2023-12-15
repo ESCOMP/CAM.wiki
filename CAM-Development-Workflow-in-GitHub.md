@@ -22,7 +22,7 @@ If you are an AMP scientist or engineer who needs to create a CAM Github issue, 
 
 # How to make/store revisions to your personal CAM repository (GitHub fork)
 
-NOTE:  If you are developing a new physics parameterization, then please make sure to follow the instructions listed in the [section below](#how-to-add-a-new-physics-parameterization-to-cam).
+NOTE:  If you are developing a new physics parameterization, then please make sure to also do these same steps for the [ESCOMP/atmospheric_physics](https://github.com/ESCOMP/atmospheric_physics) repo, and to follow the instructions listed below in the [physics parameterization section](#how-to-add-a-new-physics-parameterization-to-cam).
 
 1. You will work on your fork in a clone.
 If you do not already have a fork of ESCOMP/CAM, create one. See [Working with clones](https://github.com/ESCOMP/Cam/wiki/git-and-GitHub#working-with-clones) for an example
@@ -111,6 +111,8 @@ Note that the master list of CAM tests is in `<CAMROOT>/cime_config/testdefs/tes
 # How to submit code changes to be included in ESCOMP/CAM
 (i.e., opening and managing a Pull Request)
 
+NOTE:  If you are developing a new physics parameterization, then please make sure to also do these same steps for the [ESCOMP/atmospheric_physics](https://github.com/ESCOMP/atmospheric_physics) repo, and to follow the instructions listed below in the [physics parameterization section](#how-to-add-a-new-physics-parameterization-to-cam).
+
 1.  Update the ChangeLog describing the code changes made, as well as the results of the CAM tests.  The ChangeLog itself can be found in your local branch and/or fork here:
 
 ```
@@ -176,7 +178,13 @@ where `<CAM>` is the name of the local directory in which you have cloned your C
 
 CAM is currently converting its physics parameterizations to be CCPP compliant, which means if you are interested in adding a new physics process to the model there are an extra set of instructions to follow in order to ease this conversion effort.  The extra steps are as follows:
 
-1.  Make sure your physics parameterization is split into the following set of subroutines:
+1.  Make sure your physics parameterization (named `XXX` here) is split into the following set of subroutines:
+
+    - `XXX_init`           -> Optional subroutine for any code that should be run only once at model initialization (e.g. reading namelists).
+    - `XXX_timestep_init`  -> Optional subroutine for any code that should be run at the beginning of a physics timestep (e.g. reading a file).
+    - `XXX_run`            -> **Required** subroutine for the core physics code (e.g. the calculation of state tendencies).
+    - `XXX_timestep_final` -> Optional subroutine for any code that should run at the end of the a physics timestep (e.g. setting surface quantities for coupling).
+    - `XXX_final`          -> Optional subroutine for any code that should be run only once at model finalization (e.g. deallocation of variables). 
 
 2.  Along with the issue in ESCOMP/CAM, also add an issue to [ESCOMP/atmospheric_physics](https://github.com/ESCOMP/atmospheric_physics).
 
