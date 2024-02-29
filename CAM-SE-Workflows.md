@@ -107,17 +107,13 @@ where `#XXX` is the PR number, `<username>` is your Github username, and `<branc
 
 19. [Create a new tag](#make-a-cam-tag)
 
-20. Store the baselines on both cheyenne and izumi (run archive_baseline.sh)  Use CESM_TESTDIR to identify the location of your testing directory. 
+20. Store the baselines on both derecho and izumi (run archive_baseline.sh)  Use CESM_TESTDIR to identify the location of your testing directory. 
 
 On izumi:
 
 * env CESM_TESTDIR=/scratch/cluster/YourName/aux_cam_gnu_yyyymmddsssss CAM_FC=GNU ./archive_baseline.sh cam6_3_XXX
 
 * env CESM_TESTDIR=/scratch/cluster/YourName/aux_cam_nag_yyyymmddsssss CAM_FC=NAG ./archive_baseline.sh cam6_3_XXX
-
-On cheyenne:
-
-* env CESM_TESTDIR=/glade/scratch/YourName/aux_cam_yyyymmddsssss ./archive_baseline.sh cam6_3_XXX
 
 On derecho:
 
@@ -140,8 +136,6 @@ On derecho:
 * On Izumi: Run `<root>/test/system/test_driver.sh` with `CAM_FC=gnu` and `CAM_FC=nag` and `BL_TESTDIR=/fs/cgd/csm/models/atm/cam/pretag_bl/XXXX` (where XXXX is the name of the previous baseline)
    * `env BL_TESTDIR=/fs/cgd/csm/models/atm/cam/pretag_bl/XXXX_nag CAM_FC=NAG ./test_driver.sh -f`
    * `env BL_TESTDIR=/fs/cgd/csm/models/atm/cam/pretag_bl/XXXX_gnu CAM_FC=GNU ./test_driver.sh -f`
-* On Cheyenne: Run `<root>/test/system/test_driver.sh` (on cheyenne the command defaults to intel) and `BL_TESTDIR=/glade/p/cesm/amwg/cesm_baselines/XXXX` (where XXXX is the name of the previous baseline)
-   * `env BL_TESTDIR=/glade/p/cesm/amwg/cesm_baselines/XXXX ./test_driver.sh -f`
 * On Derecho: Run `<root>/test/system/test_driver.sh` (on derecho the command defaults to intel) and `BL_TESTDIR=/glade/campaign/cesm/community/amwg/cam_baselines/XXXX` (where XXXX is the name of the previous baseline)
    * `env BL_TESTDIR=/glade/campaign/cesm/community/amwg/cam_baselines/XXXX ./test_driver.sh -f`
 * Review tests (note the ONLY tests which are allowed to fail are ones expected due to changes in the commit and every one will need to be documented in the ChangeLog)
