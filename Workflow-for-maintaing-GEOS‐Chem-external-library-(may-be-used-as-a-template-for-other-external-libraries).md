@@ -17,7 +17,7 @@
       1. Harvard will review and merge PR into "cesm/release" and test on derecho
       1. Harvard will give NCAR the new hash via a PR into ESCOMP/CAM
    1. If fix can wait weeks to months:
-      1. Update will be brought in with next version release (see #5)
+      1. Update will be brought in with next version release (see #4)
 1. If a science bug is identified by someone at NCAR
    1. NCAR will open an issue on GEOS-Chem GitHub with label “CESM” 
    1. Will discuss on GitHub:
@@ -27,7 +27,7 @@
       1. Harvard will review and merge PR into "cesm/release" and test on derecho
       1. Harvard will give NCAR the new _hash_ via a PR into ESCOMP/CAM
    1. If fix can wait weeks to months:
-      1. Update will be brought in with next version release (see #5)
+      1. Update will be brought in with next version release (see #4)
 1. For each new GEOS-Chem version we would like to bring into CAM:
    1. Harvard will open an issue in ESCOMP/CAM announcing the new GEOS-Chem version
    1. Harvard will make the updates using latest cam_development
