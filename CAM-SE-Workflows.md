@@ -141,7 +141,17 @@ On derecho:
 * Review tests (note the ONLY tests which are allowed to fail are ones expected due to changes in the commit and every one will need to be documented in the ChangeLog)
    * For CESM tests, look in the aux_cam_zzz_yyyymmddsssss.log file for the --test-root location.  cd to the test-root directory and run the cs.status.aux_cam_zzz_yyyymmddsssss command.  It is useful to run grep to find the lines of interest.  For example to remove all the lines with PASS (to more easily see the anomalies) run `./cs.status.aux_cam_zzz_yyyymmddsssss | grep -v PASS`.
    * Be sure to look in aux_cam_nag_yyyymmmddsssss.log file for the output of the TR8 and TGIT tests. Fix any errors listed there.
-* If need to rerun CESM testing for computer glitches without rerunning all of the tests which passed
+* If most tests pass, but a few tests had errors due to machine glitches, then the following procedure can be followed. _**Do not use this process if you needed to make any code changes.  In that case, you must re-run the entire test suite**_
+   * Temporarily edit the cime_config/testdefs/testlist.xml file to contain tests with a new name (in this example it will be aux_run_failing) and add tests for all the failed tests.  This changed file should only be used for your testing and not saved to github.
+   * use the --cesm flag for test_driver.sh.  For example: env CESM_TESTDIR=/full/path/from/test-root CAM_FC=NAG BL_TESTDIR=/fs/cgd/csm/models/atm/cam/pretag_bl/XXXX_nag ./test_driver.sh -f --cesm aux_run_failing
+   * when these tests all pass, you will need to run two archive baselines for this machine/compiler
+       * archive the main aux_cam runs to cam6_3_XXX
+       * archive the aux_run_failing to a temporary unique name (in this example temp_failed_reruns)
+       * go into /fs/cgd/csm/models/atm/cam/pretag_bl/cam6_3_XXX_compiler and rm the files in the directories of the tests which failed
+       * cp the contents of each subdirectory in temp_failed_reruns into the appropriate directory in cam6_3_XXX_compiler
+       * when done, remove the temporary directory (temp_failed_reruns)
+
+* Alternate way to rerun for failed tests - see warning at end of this description) If need to rerun CESM testing for computer glitches without rerunning all of the tests which passed
    * Find the directory and ID for the tests by inspecting the aux_cam_zzz_yyyymmddsssss.log file for the --test-root location and the --test-id respectively.
    * Set CESM_TESTDIR to the full path of the test-root
    * Set the qualifier for the --rerun-cesm to the test-id
