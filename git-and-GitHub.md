@@ -267,3 +267,36 @@ git has a command, `difftool`, that can run a graphical tool on each file that i
 ```
   yes | git difftool <tag> [ <tag2> ]
 ```
+## Complete modifications needed for using the graphical tool diffmerge for "git difftool"  and "git mergetool"
+There is a tool called diffmerge which enables both side-by-side comparison of edited files in git as well as providing a three way-pane for editing  merge conflicts 
+
+To use the differencing tool say:
+`git difftool`
+
+If after a 
+`git merge`
+the git command says there are conflicts, then you may say
+`git mergetool`
+to allow you to resolve the conflicts and complete the merge.  The mergetool with diffmerge properly installed will display three panes.  From left to right these panes are:  Code being merged in / Merged code / Your code.  The panes are opened in a visual editor, and any changes you make in the middle pane, may be saved by selecting the save icon at the top of the screen and then exiting the window.  This will finalize the merge for that particular file.
+
+The following modifications may be copy/pasted into the user's .gitconfig file which resides in the home directory.  Since the potential for making an editing mistake is possible, it is recommended that a copy be made of the .gitconfig file prior to these edits in case an error is discovered.
+```
+[diff]
+        tool = diffmerge
+        algorithm = histogram
+[difftooldiffmerge]
+        cmd = diffmerge \"$LOCAL\" \"$REMOTE\"
+[difftool "diffmerge"]
+        cmd = diffmerge \"$LOCAL\" \"$REMOTE\"
+[difftool]
+        prompt = false
+[push]
+        default = simple
+[merge]
+        tool = diffmerge
+        ff = false
+[mergetool "diffmerge"]
+        cmd = /usr/bin/diffmerge --merge --result=$MERGED $REMOTE $BASE $LOCAL
+[mergetool]
+        keepBackup = false
+```
