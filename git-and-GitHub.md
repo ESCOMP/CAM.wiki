@@ -16,6 +16,7 @@
 * [Updating your branch to latest cam_development](#updating-your-branch-to-latest-cam_development)
 * [Comparing differences using git diff](#comparing-differences-using-git-diff)
     - [Configuring and using a graphical difference tool](#configuring-and-using-a-graphical-difference-tool)
+    - [Complete modifications needed for using the graphical tool diffmerge for "git difftool"  and "git mergetool"](#Complete-modifications-needed-for-using-the-graphical-tool-diffmerge-for-"git-difftool"-and-"git-mergetool")
 
 # Getting started with git:
 
@@ -267,7 +268,7 @@ git has a command, `difftool`, that can run a graphical tool on each file that i
 ```
   yes | git difftool <tag> [ <tag2> ]
 ```
-## Complete modifications needed for using the graphical tool diffmerge for "git difftool"  and "git mergetool"
+## Complete modifications needed for using the graphical tool diffmerge for "git difftool"  and "git mergetool":
 There is a tool called diffmerge which enables both side-by-side comparison of edited files in git as well as providing a three way-pane for editing  merge conflicts 
 
 To use the differencing tool say:
