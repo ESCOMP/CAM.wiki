@@ -16,7 +16,7 @@
 * [Updating your branch to latest cam_development](#updating-your-branch-to-latest-cam_development)
 * [Comparing differences using git diff](#comparing-differences-using-git-diff)
     - [Configuring and using a graphical difference tool](#configuring-and-using-a-graphical-difference-tool)
-    - [Complete modifications needed for using the graphical tool diffmerge for "git difftool"  and "git mergetool"](#Complete-modifications-needed-for-using-the-graphical-tool-diffmerge-for-"git-difftool"-and-"git-mergetool")
+    - [Complete modifications needed for using the graphical tool diffmerge for "git difftool"  and "git mergetool"](#complete-modifications-needed-for-using-the-graphical-tool-diffmerge-for-git-difftool--and-git-mergetool)
 
 # Getting started with git:
 
