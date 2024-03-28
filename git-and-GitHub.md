@@ -271,12 +271,12 @@ git has a command, `difftool`, that can run a graphical tool on each file that i
 ## Complete modifications needed for using the graphical tool diffmerge for "git difftool"  and "git mergetool":
 There is a tool called diffmerge which enables both side-by-side comparison of edited files in git as well as providing a three way-pane for editing  merge conflicts 
 
-To use the differencing tool say:
+To use the differencing tool type:
 `git difftool`
 
 If after a 
 `git merge`
-the git command says there are conflicts, then you may say
+the git command says there are conflicts, then you may type
 `git mergetool`
 to allow you to resolve the conflicts and complete the merge.  The mergetool with diffmerge properly installed will display three panes.  From left to right these panes are:  Code being merged in / Merged code / Your code.  The panes are opened in a visual editor, and any changes you make in the middle pane, may be saved by selecting the save icon at the top of the screen and then exiting the window.  This will finalize the merge for that particular file.
 
