@@ -269,7 +269,7 @@ git has a command, `difftool`, that can run a graphical tool on each file that i
   yes | git difftool <tag> [ <tag2> ]
 ```
 ## Complete modifications needed for using the graphical tool diffmerge for "git difftool"  and "git mergetool":
-There is a tool called diffmerge which enables both side-by-side comparison of edited files in git as well as providing a three way-pane for editing  merge conflicts 
+There is a tool called diffmerge which enables both side-by-side comparison of edited files in git as well as providing a three way-pane for editing  merge conflicts.  This tool is available for download at:  https://sourcegear.com/diffmerge/.  It has been installed on izumi and derecho by the system administrators in public areas, so you don't need to download it for those machines. 
 
 To use the differencing tool type:
 `git difftool`
