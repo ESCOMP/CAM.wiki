@@ -299,7 +299,7 @@ The following modifications may be copy/pasted into the user's .gitconfig file w
         tool = diffmerge
         ff = false
 [mergetool "diffmerge"]
-        cmd = /usr/bin/diffmerge --merge --result=$MERGED $REMOTE $BASE $LOCAL
+        cmd = diffmerge --merge --result=$MERGED $REMOTE $BASE $LOCAL
 [mergetool]
         keepBackup = false
 ```
