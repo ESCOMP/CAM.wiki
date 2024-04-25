@@ -19,6 +19,7 @@ The links below should help you to learn and use git. If you cannot find an answ
 * [How to set-up your git development environment](https://github.com/ESCOMP/Cam/wiki/git-and-GitHub#how-to-set-up-your-git-development-environment)
 * [Working with clones and remotes](https://github.com/ESCOMP/Cam/wiki/git-and-GitHub#working-with-clones)
 * [Updating your branch with cam_development](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub#updating-your-branch-to-latest-cam_development)
+* [Complete modifications needed for using the graphical tool diffmerge for git difftool and git mergetool](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub#complete-modifications-needed-for-using-the-graphical-tool-diffmerge-for-git-difftool--and-git-mergetool)
 
 ## Additional CAM resources
 * [CAM debugging techniques](https://github.com/ESCOMP/CAM/wiki/CAM-debugging-techniques)
