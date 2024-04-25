@@ -280,6 +280,8 @@ the git command says there are conflicts, then you may type
 `git mergetool`
 to allow you to resolve the conflicts and complete the merge.  The mergetool with diffmerge properly installed will display three panes.  From left to right these panes are:  Code being merged in / Merged code / Your code.  The panes are opened in a visual editor, and any changes you make in the middle pane, may be saved by selecting the save icon at the top of the screen and then exiting the window.  This will finalize the merge for that particular file.
 
+For a presentation which can be used as a tutorial, you may refer to:  [Presentation on diffmerge tool for git](https://docs.google.com/presentation/d/1BqrbnpZjjaODVjAtLUCfj-OeBC_4jTPa/edit#slide=id.g2c48a8cae8d_0_75)
+
 The following modifications may be copy/pasted into the user's .gitconfig file which resides in the home directory.  Since the potential for making an editing mistake is possible, it is recommended that a copy be made of the .gitconfig file prior to these edits in case an error is discovered.
 ```
 [diff]
