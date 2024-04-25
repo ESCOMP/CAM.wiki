@@ -283,6 +283,9 @@ to allow you to resolve the conflicts and complete the merge.  The mergetool wit
 For a presentation which can be used as a tutorial, you may refer to:  [Presentation on diffmerge tool for git](https://docs.google.com/presentation/d/1BqrbnpZjjaODVjAtLUCfj-OeBC_4jTPa/edit#slide=id.g2c48a8cae8d_0_75)
 
 The following modifications may be copy/pasted into the user's .gitconfig file which resides in the home directory.  Since the potential for making an editing mistake is possible, it is recommended that a copy be made of the .gitconfig file prior to these edits in case an error is discovered.
+
+If you have problems, check out the tips at the bottom of this page
+
 ```
 [diff]
         tool = diffmerge
@@ -303,3 +306,8 @@ The following modifications may be copy/pasted into the user's .gitconfig file w
 [mergetool]
         keepBackup = false
 ```
+
+Useful tips:
+ * On derecho, if you get an error message about diffmerge not being loaded, make sure you are using ncarenv/23.09 or newer (to check say "module list")
+ * If you do not get a response when clicking on the "git mergetool" window, make sure you find the "conflict" popup and hit "exit" on it
+ * If your git mergetool gives blank windows and says: "Files are identical or equivalent under the current RuleSet", hit OK and then go to the File dropdown menu and select "Reload".  This filled in the blank windows for the user with this error.
