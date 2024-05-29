@@ -86,6 +86,7 @@ These pylint statements are allowed in your code as long as you follow the guide
 * Module names should conform to their filename (i.e., the module name should be the filename without the `.F90`).
 * Functions _should_ use the `pure` attribute. If they cannot, the reason should be included as a comment in the function's preamble.
 * All functions and subroutines should avoid un-necessary statements (e.g. a blank `return` at the end of a subroutine).
+* `use` statements should be brought in at the smallest scope possible (e.g. inside individual subroutines instead of at the module level).
 
 ### Indentation and Style
 * *Scoping*: Indentation should follow scope. That is, whenever entering a new scope (e.g., `module`, `subroutine`, `if`, `do`), indent that scope relative to the scoping statement (recommended 3 spaces but each module should at least be self consistent).
