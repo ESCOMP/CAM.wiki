@@ -95,7 +95,7 @@ NOTE -- The steps above have more details in the steps below.
 
 17. When all reviewers have approved the PR, you will need to receive notice that your commit is next in line from the scheduler (currently Cheryl Craig, and Jesse Nusbaumer or Courtney Peverley usually fill in when she is out).  At this point, you need to:
      * Make sure that your code is current with the head of the branch to which you are committing
-     * Rerun manage_externals/checkout_externals if any External config files have changed
+     * Rerun `bin/git-fleximod update` if any External config files have changed
      * [Run all the tests with this code base](https://github.com/ESCOMP/CAM/wiki/CAM-SE-Workflows#run-cam-tests)
      * Update the ChangeLog filling in the testing results, today's date and the tag name that you've been given and push it back to your branch
 
@@ -132,7 +132,7 @@ On derecho:
   
 
 ## Run CAM tests
-  Make sure that you have merged your branch up to the HEAD of the cam_development or release branch prior to running tests. Rerun manage_externals/checkout_externals if any Externals config files have changed. If your branch is behind, merge in your testing sandbox but do not push the merge commit back to your GitHub remote. 
+  Make sure that you have merged your branch up to the HEAD of the cam_development or release branch prior to running tests. Rerun `bin/git-fleximod update` if any Externals config files have changed. If your branch is behind, merge in your testing sandbox but do not push the merge commit back to your GitHub remote. 
 * On Izumi: Run `<root>/test/system/test_driver.sh` with `CAM_FC=gnu` and `CAM_FC=nag` and `BL_TESTDIR=/fs/cgd/csm/models/atm/cam/pretag_bl/XXXX` (where XXXX is the name of the previous baseline)
    * `env BL_TESTDIR=/fs/cgd/csm/models/atm/cam/pretag_bl/XXXX_nag CAM_FC=NAG ./test_driver.sh -f`
    * `env BL_TESTDIR=/fs/cgd/csm/models/atm/cam/pretag_bl/XXXX_gnu CAM_FC=GNU ./test_driver.sh -f`
