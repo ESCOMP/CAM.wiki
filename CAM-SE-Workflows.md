@@ -10,6 +10,7 @@ This page describes the process once a scientist has indicated on their issue th
 - [Handle a pull request to cam_development](#handle-a-pull-request-to-cam_development)
 - [Make a code change in release branch and cam_development](#make-a-code-change-in-release-branch-and-cam_development)
 - [Update development branch from cam_development or release branch](#update-development-branch-from-cam_development-or-release-branch)
+- [Updating directories for git-fleximod](#updating-directories-for-git-fleximod)
 - [Create a new release](#create-a-new-release)
 
 ## CAM SE scheduler duties
@@ -86,6 +87,8 @@ NOTE -- The steps above have more details in the steps below.
           review.
 
 14. Make requested changes to your personal branch (following the above instructions for modifying your fork).
+
+IMPORTANT NOTE for git-fleximod:  Now is a good time to make sure that any externals which have been updated (as seen with a `git status`) have been `git add`ed to the commit. See [Updating directories for git-fleximod](#updating-directories-for-git-fleximod) for more information. 
 
 15. Notify reviewers that you are ready for a re-review. Click on the two arrows to the right of the reviewers name on the github PR page.   Note that while they _may_ receive automated emails from GitHub as you push changes, requesting re-review is a necessary step to indicate you have completed your modifications. 
     * If the PR appears to be ready but there are still pending reviews, first notify those reviewers and ask for an expedited review. If the reviewer is not available, the acting scheduler can decide to eliminate that review so the PR can proceed.
@@ -197,5 +200,26 @@ git merge ESCOMP/cam_development
 ```
 
 For more on `git merge`, see the description from the [Pro Git book](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) or the [manual page](https://git-scm.com/docs/git-merge).
+
+## Updating directories for git-fleximod
+
+When you update externals, there is an additional step you need to make now that we are using git-fleximod.  In addition to committing the .gitmodules file, you also need to commit the directories which are used for the modified externals (after you run git-fleximod).  Without this step, subsequent "git status" messages will say that the directory has been modified.  This doesn't cause an error, but is just a nuisance message (which can lead to confusion).
+
+You will see the directories that need to be committed after you run "bin/git-fleximod update" and do a "git status"
+
+------------
+
+Example:
+
+If you updated .gitmodules with a new tag for src/atmos_phys, `git status` will report 
+
+    modified:   src/atmos_phys (new commits)
+
+Then you will need to: 
+ 
+   `git add src/atmos_phys`
+
+You may periodically see directories for external components which are not part of CAM (i.e. CTSM or CICE) with this same message and these will reside in the components directory.  Do NOT add these directories, only commit ones which start with the `src` directory.  
+
 
 ## Create a new release
