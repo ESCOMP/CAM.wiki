@@ -124,7 +124,7 @@ The solution is to choose a run length that allows an integer number of componen
 
 BTW, an easy way to get a snapshot of the various run frequencies is `./xmlquery --partial NCPL`.
 
-### ERROR: Error gathering provenance information from manage_externals.
+### ERROR: Error gathering provenance information from manage_externals (OLDER VERSIONS OF CAM ONLY)
 ```
 manage_externals error message: ERROR:root:SVN returned invalid XML message
 ```
