@@ -39,7 +39,7 @@ git fetch --tags ESCOMP
 git branch update_Popeye ESCOMP/cam_development
 git checkout update_Popeye
 git push -u YourGitID update_Popeye
-./manage_externals/checkout_externals
+bin/git-fleximod update
 cd src/physics/Popeye
 git remote add YourGitID https://github.com/YourGitID/Popeye
 git fetch YourGitID
