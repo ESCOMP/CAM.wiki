@@ -120,9 +120,9 @@ On izumi:
 
 On derecho:
 
-* env CESM_TESTDIR=/glade/derecho/scratch/YourName/aux_cam_yyyymmddsssss CAM_FC=INTEL ./archive_baseline.sh cam6_3_XXX
+* env CESM_TESTDIR=/glade/derecho/scratch/YourName/aux_cam_intel_yyyymmddsssss CAM_FC=INTEL ./archive_baseline.sh cam6_4_XXX
 
-* env CESM_TESTDIR=/glade/derecho/scratch/YourName/aux_cam_yyyymmddsssss CAM_FC=NVHPC ./archive_baseline.sh cam6_3_XXX
+* env CESM_TESTDIR=/glade/derecho/scratch/YourName/aux_cam_nvhpc_yyyymmddsssss CAM_FC=NVHPC ./archive_baseline.sh cam6_4_XXX
 
 21. Add the tag to the appropriate location on the CESM "plans" page (https://csegweb.cgd.ucar.edu/testdb/cgi-bin/tagList.cgi), if necessary.
   * Determine where the tag should be placed (which upcoming tag it should go in).  If you have questions on the proper tag, contact Chris Fischer (fischer@ucar.edu) or Cheryl Craig (cacraig@ucar.edu) and they can advise you with the appropriate tag.
