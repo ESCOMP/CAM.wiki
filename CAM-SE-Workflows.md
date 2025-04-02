@@ -167,7 +167,7 @@ On derecho:
 * Update ChangeLog to reflect all changes since previous tag on branch
 * Commit to branch and push to proper remote
 * Open a pull request from your branch to the correct branch on ESCOMP.
-* After pull request has been merged (see [below](https://github.com/ESCOMP/CAM/wiki/CAM-SE-Workflows#handle-a-pull-request-to-cam_development)A), make an annotated tag with the ChangeLog summary as the tag commit message
+* After pull request has been merged (see [Handle a pull request to cam_development](https://github.com/ESCOMP/CAM/wiki/CAM-SE-Workflows#handle-a-pull-request-to-cam_development)), make an annotated tag with the ChangeLog summary as the tag commit message
     1. Clone https://github.com/ESCOMP/CAM or update an existing clone with `git fetch <escomp_remote> <branch_name>`.
     2. Find the PR merge commit (`<merge_commit>`) for the tag:
         - In the ESCOMP/CAM clone, find the merge commit with `git log --oneline -1 <escomp_remote>/<branch_name>` where the merge commit is the first field in the output.
