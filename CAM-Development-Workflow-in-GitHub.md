@@ -17,6 +17,10 @@ This page contains the standard workflow for development and/or bug fixes for th
 
 3.  If the problem or bug is found to be in need of fixing, then a GitHub issue will be created and added to CAM's issue list, and will remain open and searchable until the problem or bug has been fixed by an NCAR AMP scientist or software engineer.  If you already have the fix or solution on your own personal GitHub fork, then please notify the scientist or engineer so that your fix can be implemented into CAM itself (see "How to make/store revisions to your personal CAM repository" below).
 
+4. **SPECIAL NOTE FOR Artificial Intelligence (AI) GENERATED ISSUES:**  If AI is used to generate an issue:
+* The issue must clearly state that AI was used to discover/author the issue
+* The person using the AI tool to identify bugs must also make the additional step of creating a run to demonstrate the bug is real and is not an AI hallucination.  The details on how to recreate that run should be included in the issue when it is opened.
+
 If you are an AMP scientist or engineer who needs to create a CAM Github issue, then instructions for doing so can be found [here](#adding-an-issue-to-the-cam-git-repository).
 
 
