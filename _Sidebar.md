@@ -4,7 +4,7 @@
 
 **CAM Documentation**
 
-* [CAM Documentation](https://ncar.github.io/CAM/doc/build/html/index.html)
+* [CAM Documentation](https://ncar.github.io/CAM)
 * [Atmosphere Model Working Group (AMWG)](https://www.cesm.ucar.edu/working-groups/atmosphere/)
 
 **CAM Model Development**
